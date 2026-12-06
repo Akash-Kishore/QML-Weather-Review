@@ -1,0 +1,1626 @@
+{
+  "raw_rows": 596418,
+  "approved": 596418,
+  "nonfinite": 0,
+  "qualified": 28,
+  "duplicate_rows": 0,
+  "conflicting_timestamps": 0,
+  "usable_fine_grid": 596286,
+  "clean_off_fine_grid": 2,
+  "cadence_months": [
+    {
+      "month": "2008-01",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1481,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2008-02",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1389,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2008-03",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1479,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2008-04",
+      "mode_minutes": 30.0,
+      "mode_share": 0.9984076433121019,
+      "short_intervals": 1256,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2008-05",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1479,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2008-06",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1434,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2008-07",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1488,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2008-08",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1488,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2008-09",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1440,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2008-10",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1482,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2008-11",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1437,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2008-12",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1485,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2009-01",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1439,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2009-02",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1344,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2009-03",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1343,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2009-04",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1440,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2009-05",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1485,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2009-06",
+      "mode_minutes": 30.0,
+      "mode_share": 1.0,
+      "short_intervals": 1343,
+      "assigned_minutes": 30
+    },
+    {
+      "month": "2009-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.6582163875056587,
+      "short_intervals": 2209,
+      "assigned_minutes": 0
+    },
+    {
+      "month": "2009-08",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2009-09",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2009-10",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9939106901217862,
+      "short_intervals": 2956,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2009-11",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9723396081444488,
+      "short_intervals": 2603,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2009-12",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9986541049798116,
+      "short_intervals": 2972,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2010-01",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9973723723723724,
+      "short_intervals": 2664,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2010-02",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2688,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2010-03",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9922033898305085,
+      "short_intervals": 2950,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2010-04",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9993045897079277,
+      "short_intervals": 2876,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2010-05",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2010-06",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2010-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9935723951285521,
+      "short_intervals": 2956,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2010-08",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9969429347826086,
+      "short_intervals": 2944,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2010-09",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996526571726294,
+      "short_intervals": 2879,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2010-10",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2010-11",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996524157108099,
+      "short_intervals": 2877,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2010-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2971,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2011-01",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996275605214152,
+      "short_intervals": 2685,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2011-02",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2591,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2011-03",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9972135144548938,
+      "short_intervals": 2871,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2011-04",
+      "mode_minutes": 15.0,
+      "mode_share": 0.997205728257073,
+      "short_intervals": 2863,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2011-05",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9983147960903269,
+      "short_intervals": 2967,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2011-06",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996404171161453,
+      "short_intervals": 2781,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2011-07",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2011-08",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2011-09",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2687,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2011-10",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2011-11",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996138996138996,
+      "short_intervals": 2590,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2011-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2012-01",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2012-02",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9978401727861771,
+      "short_intervals": 2778,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2012-03",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9720962678758284,
+      "short_intervals": 2867,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2012-04",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9876630243214664,
+      "short_intervals": 2837,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2012-05",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9726643598615917,
+      "short_intervals": 2890,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2012-06",
+      "mode_minutes": 15.0,
+      "mode_share": 0.8981255093724532,
+      "short_intervals": 2454,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2012-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9939148073022313,
+      "short_intervals": 2958,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2012-08",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9938775510204082,
+      "short_intervals": 2940,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2012-09",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9965156794425087,
+      "short_intervals": 2870,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2012-10",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9973045822102425,
+      "short_intervals": 2968,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2012-11",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996526571726294,
+      "short_intervals": 2879,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2012-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2970,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2013-01",
+      "mode_minutes": 15.0,
+      "mode_share": 0.994942196531792,
+      "short_intervals": 2768,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2013-02",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9958893871449925,
+      "short_intervals": 2676,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2013-03",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9986541049798116,
+      "short_intervals": 2972,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2013-04",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9944075498077595,
+      "short_intervals": 2861,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2013-05",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9616749467707594,
+      "short_intervals": 2818,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2013-06",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9835596854896355,
+      "short_intervals": 2798,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2013-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996636394214599,
+      "short_intervals": 2973,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2013-08",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2013-09",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9926419060967063,
+      "short_intervals": 2854,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2013-10",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2013-11",
+      "mode_minutes": 15.0,
+      "mode_share": 0.999652052887961,
+      "short_intervals": 2874,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2013-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2014-01",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9945945945945946,
+      "short_intervals": 2960,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2014-02",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9881407804131599,
+      "short_intervals": 2614,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2014-03",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9945891105850524,
+      "short_intervals": 2957,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2014-04",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2014-05",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9979777553083923,
+      "short_intervals": 2967,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2014-06",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9958056623558197,
+      "short_intervals": 2861,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2014-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9829683698296837,
+      "short_intervals": 2877,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2014-08",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2014-09",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996276991809382,
+      "short_intervals": 2686,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2014-10",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2014-11",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2014-12",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996637525218561,
+      "short_intervals": 2974,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2015-01",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9921581997954313,
+      "short_intervals": 2933,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2015-02",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9992553983618764,
+      "short_intervals": 2686,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2015-03",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2015-04",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9975601254792611,
+      "short_intervals": 2869,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2015-05",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2015-06",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2015-07",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2015-08",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9989909182643795,
+      "short_intervals": 2973,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2015-09",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9993048314216197,
+      "short_intervals": 2877,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2015-10",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2015-11",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9759178839320963,
+      "short_intervals": 2533,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2015-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2016-01",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2783,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2016-02",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996406755300036,
+      "short_intervals": 2783,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2016-03",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9851097178683386,
+      "short_intervals": 2552,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2016-04",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2016-05",
+      "mode_minutes": 15.0,
+      "mode_share": 0.996614759647935,
+      "short_intervals": 2954,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2016-06",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9979123173277662,
+      "short_intervals": 2874,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2016-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2016-08",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2016-09",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9832740213523131,
+      "short_intervals": 2810,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2016-10",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2016-11",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2016-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2017-01",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2971,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2017-02",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2688,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2017-03",
+      "mode_minutes": 15.0,
+      "mode_share": 0.991869918699187,
+      "short_intervals": 2952,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2017-04",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2017-05",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2017-06",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9950790861159929,
+      "short_intervals": 2845,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2017-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9986178299930891,
+      "short_intervals": 2894,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2017-08",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2857,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2017-09",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9989015012815818,
+      "short_intervals": 2731,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2017-10",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9989844278943805,
+      "short_intervals": 2954,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2017-11",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2871,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2017-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2018-01",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2018-02",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2688,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2018-03",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2018-04",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2851,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2018-05",
+      "mode_minutes": 15.0,
+      "mode_share": 0.997979797979798,
+      "short_intervals": 2970,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2018-06",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996526571726294,
+      "short_intervals": 2879,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2018-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996637525218561,
+      "short_intervals": 2974,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2018-08",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9814814814814815,
+      "short_intervals": 2916,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2018-09",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9940600978336828,
+      "short_intervals": 2862,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2018-10",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9779766001376462,
+      "short_intervals": 2906,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2018-11",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2018-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2019-01",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996539792387543,
+      "short_intervals": 2890,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2019-02",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2688,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2019-03",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996636394214599,
+      "short_intervals": 2973,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2019-04",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9908867858394672,
+      "short_intervals": 2853,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2019-05",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9697811740187565,
+      "short_intervals": 2879,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2019-06",
+      "mode_minutes": 15.0,
+      "mode_share": 0.950849963045085,
+      "short_intervals": 2706,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2019-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9897154610901612,
+      "short_intervals": 2917,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2019-08",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996632996632997,
+      "short_intervals": 2970,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2019-09",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9915819010873378,
+      "short_intervals": 2851,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2019-10",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9616508400292184,
+      "short_intervals": 2738,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2019-11",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2019-12",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9993275050437121,
+      "short_intervals": 2974,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2020-01",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2969,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2020-02",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2558,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2020-03",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2020-04",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996524157108099,
+      "short_intervals": 2877,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2020-05",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2020-06",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2020-07",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2020-08",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2020-09",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2020-10",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2020-11",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2020-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2021-01",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2021-02",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2688,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2021-03",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996636394214599,
+      "short_intervals": 2973,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2021-04",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2021-05",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2021-06",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2021-07",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2021-08",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2021-09",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2021-10",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2021-11",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2021-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2022-01",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9989840839823908,
+      "short_intervals": 2953,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2022-02",
+      "mode_minutes": 15.0,
+      "mode_share": 0.999609375,
+      "short_intervals": 2560,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2022-03",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2893,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2022-04",
+      "mode_minutes": 15.0,
+      "mode_share": 0.999652052887961,
+      "short_intervals": 2874,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2022-05",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2022-06",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2022-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9993270524899058,
+      "short_intervals": 2972,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2022-08",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9989909182643795,
+      "short_intervals": 2973,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2022-09",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2873,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2022-10",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2022-11",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2022-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2023-01",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996418338108882,
+      "short_intervals": 2792,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2023-02",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9988755622188905,
+      "short_intervals": 2668,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2023-03",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9989909182643795,
+      "short_intervals": 2973,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2023-04",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2875,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2023-05",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2971,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2023-06",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2023-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9986527450319973,
+      "short_intervals": 2969,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2023-08",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996636394214599,
+      "short_intervals": 2973,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2023-09",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2023-10",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996638655462184,
+      "short_intervals": 2975,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2023-11",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2864,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2023-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2024-01",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9983153638814016,
+      "short_intervals": 2968,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2024-02",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9978300180831826,
+      "short_intervals": 2765,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2024-03",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2024-04",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996510816468946,
+      "short_intervals": 2866,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2024-05",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2024-06",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9993050729673384,
+      "short_intervals": 2878,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2024-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9986541049798116,
+      "short_intervals": 2972,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2024-08",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2024-09",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2024-10",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9989909182643795,
+      "short_intervals": 2973,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2024-11",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2880,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2024-12",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2025-01",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9929906542056075,
+      "short_intervals": 2568,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2025-02",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2683,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2025-03",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996637525218561,
+      "short_intervals": 2974,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2025-04",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9979108635097493,
+      "short_intervals": 2872,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2025-05",
+      "mode_minutes": 15.0,
+      "mode_share": 1.0,
+      "short_intervals": 2976,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2025-06",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9989543394911119,
+      "short_intervals": 2869,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2025-07",
+      "mode_minutes": 15.0,
+      "mode_share": 0.995249406175772,
+      "short_intervals": 2947,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2025-08",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9969532836831415,
+      "short_intervals": 2954,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2025-09",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996526571726294,
+      "short_intervals": 2879,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2025-10",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9993275050437121,
+      "short_intervals": 2974,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2025-11",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996526571726294,
+      "short_intervals": 2879,
+      "assigned_minutes": 15
+    },
+    {
+      "month": "2025-12",
+      "mode_minutes": 15.0,
+      "mode_share": 0.9996466431095407,
+      "short_intervals": 2830,
+      "assigned_minutes": 15
+    }
+  ],
+  "station_id": "USGS-05480500",
+  "series_id": "ca8101189d2f4c34b759e13f5a706b7c",
+  "unit": "ft",
+  "site_change_excluded_utc_days": [
+    "2009-07-14",
+    "2009-07-15"
+  ],
+  "archive_vintage": {
+    "first": "2026-12-05T02:16:24.853975+00:00",
+    "last": "2026-12-05T02:17:24.537327+00:00"
+  },
+  "splits": {
+    "train": {
+      "scheduled_issues": 87576,
+      "complete_hourly_history": 73263,
+      "eligible": 70857,
+      "first": "2008-01-04T00:00:00+00:00",
+      "last": "2017-12-30T23:00:00+00:00",
+      "years": {
+        "2008": 6703,
+        "2009": 6551,
+        "2010": 8057,
+        "2011": 7590,
+        "2012": 5450,
+        "2013": 7037,
+        "2014": 6896,
+        "2015": 7837,
+        "2016": 7584,
+        "2017": 7152
+      },
+      "cadences": {
+        "15": 60363,
+        "30": 10494
+      },
+      "issue_sha256": "c5502e1e5e3b051fe9571df074e9262d21902a15c7f6d4f0b3fcce5061a93f44"
+    },
+    "adapt": {
+      "scheduled_issues": 729,
+      "complete_hourly_history": 601,
+      "eligible": 588,
+      "first": "2018-01-01T00:00:00+00:00",
+      "last": "2019-12-30T00:00:00+00:00",
+      "years": {
+        "2018": 324,
+        "2019": 264
+      },
+      "cadences": {
+        "15": 588
+      },
+      "issue_sha256": "64454d2f52c85305c26463d8d6a726607d130216e0450530a6e639d05fd712f6"
+    },
+    "select": {
+      "scheduled_issues": 4344,
+      "complete_hourly_history": 4069,
+      "eligible": 4020,
+      "first": "2020-01-01T00:00:00+00:00",
+      "last": "2020-06-29T23:00:00+00:00",
+      "years": {
+        "2020": 4020
+      },
+      "cadences": {
+        "15": 4020
+      },
+      "issue_sha256": "38a6016aa2837929e6359cc98f522346484957130c4e3e5c680feb5ca3381284"
+    },
+    "calibrate": {
+      "scheduled_issues": 4392,
+      "complete_hourly_history": 4392,
+      "eligible": 4392,
+      "first": "2020-07-01T00:00:00+00:00",
+      "last": "2020-12-30T23:00:00+00:00",
+      "years": {
+        "2020": 4392
+      },
+      "cadences": {
+        "15": 4392
+      },
+      "issue_sha256": "77da779698a654b835b742258403a6079306b94e6e354fe294ff49d5e0653c21"
+    },
+    "test": {
+      "scheduled_issues": 43800,
+      "complete_hourly_history": 40533,
+      "eligible": 39955,
+      "first": "2021-01-01T00:00:00+00:00",
+      "last": "2025-12-27T13:00:00+00:00",
+      "years": {
+        "2021": 8757,
+        "2022": 7903,
+        "2023": 8150,
+        "2024": 8222,
+        "2025": 6923
+      },
+      "cadences": {
+        "15": 39955
+      },
+      "issue_sha256": "3e856aed4fac5c293a39a7d6ad240300f8eaac784a5d2add983fdd6cf9ae5904"
+    }
+  },
+  "station_key": "fort_dodge",
+  "reviewed_utc": "2026-12-05T02:21:57.259301+00:00",
+  "audit_count_failures": {},
+  "before_score_test_access": "timestamps, quality masks, and eligible issue counts only; no targets computed"
+}

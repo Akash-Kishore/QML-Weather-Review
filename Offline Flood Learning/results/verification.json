@@ -1,0 +1,13 @@
+{
+  "equal_summary_values": true,
+  "equal_prediction_and_state_arrays": 110,
+  "independent_arm_loss_checks": 46,
+  "primary_bootstrap_day_lengths": [
+    14,
+    7,
+    28
+  ],
+  "triage_ap_recomputed": true,
+  "nominal_reference_reproduced": true,
+  "blocked_refresh_confirmed": true
+}

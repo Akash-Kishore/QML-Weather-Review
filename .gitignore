@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+Candidate B/raw/fort_dodge/station_history.pdf
+local-*/
+local-*.json

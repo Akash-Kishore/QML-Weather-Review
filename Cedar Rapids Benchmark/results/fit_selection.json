@@ -1,0 +1,262 @@
+{
+  "selection_records": [
+    {
+      "model": "ridge",
+      "alpha": 0.01,
+      "validation_mae_ft": 0.22259336903523047
+    },
+    {
+      "model": "ridge",
+      "alpha": 1,
+      "validation_mae_ft": 0.22259367968754862
+    },
+    {
+      "model": "ridge",
+      "alpha": 100,
+      "validation_mae_ft": 0.2226246022614357
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "max_leaf_nodes": 15,
+      "max_iter": 100,
+      "validation_mae_ft": 0.19810167147215654
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "max_leaf_nodes": 15,
+      "max_iter": 200,
+      "validation_mae_ft": 0.20116059893896351
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "max_leaf_nodes": 31,
+      "max_iter": 100,
+      "validation_mae_ft": 0.19980978991974138
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "max_leaf_nodes": 31,
+      "max_iter": 200,
+      "validation_mae_ft": 0.20230260535694036
+    },
+    {
+      "model": "fourier",
+      "lr": 0.003,
+      "steps": 300,
+      "seed_validation_mae_ft": [
+        0.1894544739967558,
+        0.19214922422695022
+      ],
+      "validation_mae_ft": 0.190801849111853
+    },
+    {
+      "model": "fourier",
+      "lr": 0.003,
+      "steps": 600,
+      "seed_validation_mae_ft": [
+        0.1898905910150883,
+        0.1922414808607417
+      ],
+      "validation_mae_ft": 0.191066035937915
+    },
+    {
+      "model": "fourier",
+      "lr": 0.003,
+      "steps": 900,
+      "seed_validation_mae_ft": [
+        0.1885861354313294,
+        0.1890745395873669
+      ],
+      "validation_mae_ft": 0.18883033750934813
+    },
+    {
+      "model": "fourier",
+      "lr": 0.003,
+      "steps": 1200,
+      "seed_validation_mae_ft": [
+        0.18533941912103674,
+        0.18567686590408064
+      ],
+      "validation_mae_ft": 0.1855081425125587
+    },
+    {
+      "model": "fourier",
+      "lr": 0.01,
+      "steps": 300,
+      "seed_validation_mae_ft": [
+        0.18499438733952991,
+        0.19029034853109555
+      ],
+      "validation_mae_ft": 0.18764236793531275
+    },
+    {
+      "model": "fourier",
+      "lr": 0.01,
+      "steps": 600,
+      "seed_validation_mae_ft": [
+        0.1831563699108462,
+        0.186452116329908
+      ],
+      "validation_mae_ft": 0.18480424312037708
+    },
+    {
+      "model": "fourier",
+      "lr": 0.01,
+      "steps": 900,
+      "seed_validation_mae_ft": [
+        0.18904077407852848,
+        0.18443628033015047
+      ],
+      "validation_mae_ft": 0.18673852720433948
+    },
+    {
+      "model": "fourier",
+      "lr": 0.01,
+      "steps": 1200,
+      "seed_validation_mae_ft": [
+        0.18583259612949607,
+        0.18609644501067235
+      ],
+      "validation_mae_ft": 0.18596452057008422
+    },
+    {
+      "model": "ideal_quantum",
+      "lr": 0.003,
+      "steps": 300,
+      "seed_validation_mae_ft": [
+        0.23330463035548596,
+        0.22996417569939687
+      ],
+      "validation_mae_ft": 0.23163440302744143
+    },
+    {
+      "model": "ideal_quantum",
+      "lr": 0.003,
+      "steps": 600,
+      "seed_validation_mae_ft": [
+        0.22259092591368373,
+        0.2227259035978546
+      ],
+      "validation_mae_ft": 0.22265841475576917
+    },
+    {
+      "model": "ideal_quantum",
+      "lr": 0.003,
+      "steps": 900,
+      "seed_validation_mae_ft": [
+        0.2184760987283198,
+        0.2210940234186048
+      ],
+      "validation_mae_ft": 0.2197850610734623
+    },
+    {
+      "model": "ideal_quantum",
+      "lr": 0.003,
+      "steps": 1200,
+      "seed_validation_mae_ft": [
+        0.21725957408662042,
+        0.2136322126749996
+      ],
+      "validation_mae_ft": 0.21544589338081
+    },
+    {
+      "model": "ideal_quantum",
+      "lr": 0.01,
+      "steps": 300,
+      "seed_validation_mae_ft": [
+        0.2192499363001504,
+        0.2223169295566103
+      ],
+      "validation_mae_ft": 0.22078343292838037
+    },
+    {
+      "model": "ideal_quantum",
+      "lr": 0.01,
+      "steps": 600,
+      "seed_validation_mae_ft": [
+        0.21629237922637887,
+        0.21909295915865346
+      ],
+      "validation_mae_ft": 0.21769266919251617
+    },
+    {
+      "model": "ideal_quantum",
+      "lr": 0.01,
+      "steps": 900,
+      "seed_validation_mae_ft": [
+        0.21569162430138827,
+        0.2202889090961973
+      ],
+      "validation_mae_ft": 0.2179902666987928
+    },
+    {
+      "model": "ideal_quantum",
+      "lr": 0.01,
+      "steps": 1200,
+      "seed_validation_mae_ft": [
+        0.214751979719581,
+        0.2133369911144753
+      ],
+      "validation_mae_ft": 0.21404448541702814
+    }
+  ],
+  "chosen": {
+    "ridge": {
+      "model": "ridge",
+      "alpha": 0.01,
+      "validation_mae_ft": 0.22259336903523047
+    },
+    "hist_gradient_boosting": {
+      "model": "hist_gradient_boosting",
+      "max_leaf_nodes": 15,
+      "max_iter": 100,
+      "validation_mae_ft": 0.19810167147215654
+    },
+    "fourier": {
+      "model": "fourier",
+      "lr": 0.01,
+      "steps": 600,
+      "seed_validation_mae_ft": [
+        0.1831563699108462,
+        0.186452116329908
+      ],
+      "validation_mae_ft": 0.18480424312037708
+    },
+    "ideal_quantum": {
+      "model": "ideal_quantum",
+      "lr": 0.01,
+      "steps": 1200,
+      "seed_validation_mae_ft": [
+        0.214751979719581,
+        0.2133369911144753
+      ],
+      "validation_mae_ft": 0.21404448541702814
+    }
+  },
+  "normalization": {
+    "feature_mean": [
+      5.186907477346097,
+      -0.00012501713844121205,
+      -0.0006134938737862874,
+      0.3973235363771205
+    ],
+    "feature_scale": [
+      1.958402201863193,
+      0.16727131763321573,
+      0.4491538368712077,
+      0.6161325421640992
+    ],
+    "residual_mean_ft": 0.1667360929339765,
+    "residual_sd_ft": 0.3580733327847711
+  },
+  "software": {
+    "Python": "3.13.18",
+    "NumPy": "2.1.3",
+    "pandas": "2.2.3",
+    "SciPy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "PyTorch": "2.14.0+cpu"
+  },
+  "cpu_threads": 2,
+  "development_fit_seconds": 75.01300629999969
+}

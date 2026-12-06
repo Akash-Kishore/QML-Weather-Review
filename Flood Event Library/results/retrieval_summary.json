@@ -1,0 +1,239 @@
+{
+  "library_event_ids": [
+    "CIDI4-20160615T1200-quiet",
+    "CIDI4-20160815T1200-quiet",
+    "CIDI4-20160925T1200-active",
+    "CIDI4-20161015T1200-quiet",
+    "CIDI4-20170615T1200-quiet",
+    "CIDI4-20170815T1200-quiet",
+    "CIDI4-20171015T1200-quiet",
+    "CIDI4-20180614T1445-active",
+    "CIDI4-20180815T1200-quiet",
+    "CIDI4-20180904T1100-active",
+    "CIDI4-20180923T2000-active",
+    "CIDI4-20190315T1200-active",
+    "CIDI4-20190525T1800-active",
+    "CIDI4-20190615T1200-quiet",
+    "CIDI4-20190815T1200-quiet",
+    "CIDI4-20191015T1200-quiet",
+    "CIDI4-20200615T1200-quiet",
+    "CIDI4-20200623T1730-active",
+    "CIDI4-20200815T1200-quiet",
+    "CIDI4-20201015T1200-quiet"
+  ],
+  "query_events_by_site": {
+    "CIDI4": [
+      "CIDI4-20210615T1200-quiet",
+      "CIDI4-20210815T1200-quiet",
+      "CIDI4-20211015T1200-quiet",
+      "CIDI4-20220615T1200-quiet",
+      "CIDI4-20220815T1200-quiet",
+      "CIDI4-20221015T1200-quiet",
+      "CIDI4-20230615T1200-quiet",
+      "CIDI4-20230815T1200-quiet",
+      "CIDI4-20231015T1200-quiet",
+      "CIDI4-20240525T0000-active",
+      "CIDI4-20240615T1200-quiet",
+      "CIDI4-20240628T0815-active",
+      "CIDI4-20240815T1200-quiet",
+      "CIDI4-20241015T1200-quiet",
+      "CIDI4-20250615T1200-quiet",
+      "CIDI4-20250803T0215-active",
+      "CIDI4-20251015T1200-quiet"
+    ],
+    "DEWI4": [
+      "DEWI4-20210310T0615-active",
+      "DEWI4-20210411T1545-active",
+      "DEWI4-20210615T1200-quiet",
+      "DEWI4-20210815T1200-quiet",
+      "DEWI4-20210905T1200-active",
+      "DEWI4-20211015T1200-quiet",
+      "DEWI4-20220423T1800-active",
+      "DEWI4-20220504T0315-active",
+      "DEWI4-20220615T1200-quiet",
+      "DEWI4-20220626T0315-active",
+      "DEWI4-20220815T1200-quiet",
+      "DEWI4-20221015T1200-quiet",
+      "DEWI4-20230615T1200-quiet",
+      "DEWI4-20230815T1200-quiet",
+      "DEWI4-20231015T1200-quiet",
+      "DEWI4-20240403T1600-active",
+      "DEWI4-20240510T1800-active",
+      "DEWI4-20240525T0115-active",
+      "DEWI4-20240615T1200-quiet",
+      "DEWI4-20240629T1445-active",
+      "DEWI4-20240815T1200-quiet",
+      "DEWI4-20241015T1200-quiet",
+      "DEWI4-20250428T1830-active",
+      "DEWI4-20250615T1200-quiet",
+      "DEWI4-20250712T1800-active",
+      "DEWI4-20250731T0600-active",
+      "DEWI4-20250828T1330-active",
+      "DEWI4-20251015T1200-quiet"
+    ],
+    "CRRI4": [
+      "CRRI4-20240623T0915-active"
+    ]
+  },
+  "selection": {
+    "selected": "raw",
+    "grid_precision_at_k": {
+      "raw": 0.5555555555555556,
+      "dtw": 0.5555555555555556,
+      "blend": 0.5555555555555556,
+      "shrinkage": 0.3333333333333333
+    },
+    "validation_queries": 6
+  },
+  "exact_control": {
+    "11": {
+      "max_abs_readout_error": 2.220446049250313e-15,
+      "max_abs_imaginary_part": 4.758235682963043e-16,
+      "review_lists_equal": true,
+      "review_lists_checked": 46
+    },
+    "23": {
+      "max_abs_readout_error": 1.7763568394002505e-15,
+      "max_abs_imaginary_part": 3.9198675998970727e-16,
+      "review_lists_equal": true,
+      "review_lists_checked": 46
+    },
+    "37": {
+      "max_abs_readout_error": 2.3314683517128287e-15,
+      "max_abs_imaginary_part": 4.4222004297454086e-16,
+      "review_lists_equal": true,
+      "review_lists_checked": 46
+    }
+  },
+  "library_build_s": 31.371709200000623,
+  "primary_paired_contrasts_vs_tuned_classical": {
+    "fourier_11": {
+      "groups": 10,
+      "mean_precision_delta": 0.16666666666666666,
+      "percentile_95_interval": [
+        0.0,
+        0.3333333333333333
+      ]
+    },
+    "no_cnot_11": {
+      "groups": 10,
+      "mean_precision_delta": -0.16666666666666666,
+      "percentile_95_interval": [
+        -0.3333333333333333,
+        0.0
+      ]
+    },
+    "hqcnn_11": {
+      "groups": 10,
+      "mean_precision_delta": -0.16666666666666666,
+      "percentile_95_interval": [
+        -0.3,
+        -0.03333333333333333
+      ]
+    },
+    "exact_hqcnn_11": {
+      "groups": 10,
+      "mean_precision_delta": -0.16666666666666666,
+      "percentile_95_interval": [
+        -0.3,
+        -0.03333333333333333
+      ]
+    },
+    "fourier_23": {
+      "groups": 10,
+      "mean_precision_delta": 0.03333333333333333,
+      "percentile_95_interval": [
+        -0.06666666666666667,
+        0.13333333333333333
+      ]
+    },
+    "no_cnot_23": {
+      "groups": 10,
+      "mean_precision_delta": -0.13333333333333333,
+      "percentile_95_interval": [
+        -0.2666666666666667,
+        0.0
+      ]
+    },
+    "hqcnn_23": {
+      "groups": 10,
+      "mean_precision_delta": -0.06666666666666667,
+      "percentile_95_interval": [
+        -0.19999999999999998,
+        0.06666666666666667
+      ]
+    },
+    "exact_hqcnn_23": {
+      "groups": 10,
+      "mean_precision_delta": -0.06666666666666667,
+      "percentile_95_interval": [
+        -0.19999999999999998,
+        0.06666666666666667
+      ]
+    },
+    "fourier_37": {
+      "groups": 10,
+      "mean_precision_delta": -0.1,
+      "percentile_95_interval": [
+        -0.19999999999999998,
+        0.0
+      ]
+    },
+    "no_cnot_37": {
+      "groups": 10,
+      "mean_precision_delta": -0.13333333333333333,
+      "percentile_95_interval": [
+        -0.2666666666666667,
+        0.0
+      ]
+    },
+    "hqcnn_37": {
+      "groups": 10,
+      "mean_precision_delta": 0.0,
+      "percentile_95_interval": [
+        -0.1,
+        0.1
+      ]
+    },
+    "exact_hqcnn_37": {
+      "groups": 10,
+      "mean_precision_delta": 0.0,
+      "percentile_95_interval": [
+        -0.1,
+        0.1
+      ]
+    },
+    "raw": {
+      "groups": 10,
+      "mean_precision_delta": 0.0,
+      "percentile_95_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "dtw": {
+      "groups": 10,
+      "mean_precision_delta": 0.0,
+      "percentile_95_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "residual_rule": {
+      "groups": 10,
+      "mean_precision_delta": -0.03333333333333333,
+      "percentile_95_interval": [
+        -0.26666666666666666,
+        0.19999999999999998
+      ]
+    },
+    "tuned_classical": {
+      "groups": 10,
+      "mean_precision_delta": 0.0,
+      "percentile_95_interval": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

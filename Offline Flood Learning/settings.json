@@ -1,0 +1,19 @@
+{
+  "prior_replay": "../Iowa Flood Replay",
+  "first_residual_year": 2010,
+  "prototype_limit_per_class": 24,
+  "prototype_separation_days": 3,
+  "boosts": [1.0, 0.5],
+  "assessment_tail_fraction": 0.25,
+  "map_seeds": [11, 23, 37],
+  "planned_updates": {
+    "historical": {"train": ["2008-01-01", "2018-01-01"], "calibrate": ["2019-01-01", "2021-01-01"], "evaluate": ["2021-01-01", "2026-01-01"]},
+    "before_2024": {"train": ["2008-01-01", "2021-01-01"], "calibrate": ["2021-01-01", "2024-01-01"], "evaluate": ["2024-01-01", "2025-01-01"]},
+    "after_2024": {"train": ["2008-01-01", "2021-01-01"], "calibrate": ["2022-01-01", "2025-01-01"], "evaluate": ["2025-01-01", "2026-01-01"]}
+  },
+  "archive_lag_hours": 3,
+  "timing_issues": 48,
+  "timing_repeats": 3,
+  "threads": 2,
+  "tolerance": 1e-12
+}

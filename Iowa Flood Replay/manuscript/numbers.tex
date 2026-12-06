@@ -1,0 +1,64 @@
+\newcommand{\CleanTree}{0.00127}
+\newcommand{\CleanFourier}{0.00248}
+\newcommand{\CleanQuantum}{0.00273}
+\newcommand{\JuneTree}{16.75}
+\newcommand{\JuneFourier}{10.75}
+\newcommand{\JuneQuantum}{11.75}
+\newcommand{\FalseTree}{171}
+\newcommand{\FalseQuantum}{266}
+\newcommand{\WallTree}{0.77}
+\newcommand{\WallFourier}{1.71}
+\newcommand{\WallQuantum}{4.71}
+\newcommand{\Crest}{17.12}
+\newcommand{\CrestUtc}{2024-06-27 10:30}
+\newcommand{\TestCount}{39,955}
+\newcommand{\TestPos}{717}
+\newcommand{\BelowPos}{78}
+\newcommand{\EventCount}{336}
+\newcommand{\LagQuantum}{7.75}
+\newcommand{\NoiseLead}{20.75--21.75}
+\newcommand{\NoiseQFalse}{815--826}
+\newcommand{\NoiseTFalse}{183--205}
+\newcommand{\OutageAvailability}{93.9--94.9\%}
+\newcommand{\BiasBefore}{0.00313}
+\newcommand{\BiasAfter}{0.00288}
+\newcommand{\ShotLow}{0.0146--0.0157}
+\newcommand{\ShotHigh}{0.0076--0.0082}
+\newcommand{\PrimaryDelta}{$+0.000253$}
+\newcommand{\PrimaryCI}{$[-0.000026, +0.000682]$}
+\newcommand{\SplitRows}{%
+Model fitting & 2008--2017 & 70,857 & 1,140\\
+Model selection & 2018 & 7,786 & 932\\
+Recalibration & 2019--2020 & 14,831 & 538\\
+Full test & 2021--2025 & 39,955 & 717\\
+Disaster replay & 20 June--3 July 2024 & 336 & 282\\
+}
+\newcommand{\AccuracyRows}{%
+Stage logistic & 0.00209 & 0.0077 & 0.984 & 0.0561 & 9.75 & 68\\
+Boosted trees & 0.00127 & 0.0060 & 0.987 & 0.0390 & 16.75 & 171\\
+Fourier pool & 0.00248 & 0.0111 & 0.984 & 0.0833 & 10.75 & 244\\
+HQCNN pool & 0.00273 & 0.0121 & 0.983 & 0.0927 & 11.75 & 266\\
+No-CNOT pool & 0.00213 & 0.0099 & 0.982 & 0.0847 & 10.75 & 221\\
+}
+\newcommand{\StageRows}{%
+Action & 2024-06-22 13:00 & 9 & 274.75\\
+Minor & 2024-06-23 05:45 & 10.5 & 258\\
+Moderate & 2024-06-26 18:45 & 16 & 43\\
+Major & 2024-06-27 06:00 & 17 & 12.25\\
+}
+\newcommand{\StressRows}{%
+Nominal & 100.0 & 1.269 & 2.475 & 2.728\\
+Delay 1 h & 99.9 & 1.308 & 2.526 & 2.777\\
+Delay 3 h & 99.8 & 1.470 & 2.671 & 2.908\\
+8 h outage & 93.9--94.9 & 1.288--1.402 & 2.250--2.700 & 2.468--2.908\\
+Noise 0.15 ft & 100.0 & 1.468--1.552 & 3.100--3.129 & 3.040--3.130\\
+Bias +0.25 ft & 100.0 & 1.338 & 2.578 & 2.810\\
+Bias -0.25 ft & 100.0 & 2.115 & 2.844 & 3.126\\
+}
+\newcommand{\TimingRows}{%
+Stage logistic & 0.036 & 0.34 & 0.39\\
+Boosted trees & 0.414 & 0.77 & 0.89\\
+Fourier pool & 2.282 & 1.71 & 2.06\\
+HQCNN pool & 5.769 & 4.71 & 5.34\\
+No-CNOT pool & 5.051 & 4.64 & 5.26\\
+}

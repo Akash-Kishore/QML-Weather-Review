@@ -1,0 +1,44 @@
+{
+  "sites": {
+    "CIDI4": {"basin": "Cedar", "role": "development", "local": "05464500", "upstream": "05464000", "minor_ft": 12, "first_year": 2016},
+    "CRRI4": {"basin": "Little Sioux", "role": "geographic_holdout", "local": "06606600", "upstream": "06605850", "minor_ft": 19, "first_year": 2017},
+    "DEWI4": {"basin": "Wapsipinicon", "role": "geographic_holdout", "local": "05422000", "upstream": "05421740", "minor_ft": 11, "first_year": 2021},
+    "FODI4": {"basin": "Des Moines", "role": "regression", "local": "05480500", "upstream": "05476750", "minor_ft": 10.5, "first_year": 2024}
+  },
+  "last_year": 2025,
+  "development_end": "2021-01-01T00:00:00Z",
+  "holdout_start": "2021-03-01T00:00:00Z",
+  "season_start": "03-01",
+  "season_end_exclusive": "11-01",
+  "forecast_lead_hours": [18, 30],
+  "match_observation_minutes": 30,
+  "minimum_point_pairs": 2,
+  "error_threshold_fraction_of_minor": 0.05,
+  "quiet_separation_hours": 168,
+  "episode_merge_hours": 120,
+  "regional_storm_link_hours": 168,
+  "review_k": 3,
+  "map_seeds": [11, 23, 37],
+  "bootstrap_seed": 90521,
+  "bootstrap_replicates": 5000,
+  "minimum_signature_groups": 5,
+  "minimum_forecast_positive_test_groups": 15,
+  "minimum_forecast_positive_calibration_groups": 8,
+  "threads": 2,
+  "precision_gain_margin": 0.10,
+  "offline_cost_budget_seconds": 60,
+  "weather_samples": [
+    {"initialization": "2016-09-22T00:00:00Z", "site": "CIDI4"},
+    {"initialization": "2019-03-14T00:00:00Z", "site": "CRRI4"},
+    {"initialization": "2019-05-28T00:00:00Z", "site": "CIDI4"},
+    {"initialization": "2024-06-22T00:00:00Z", "site": "CRRI4"},
+    {"initialization": "2024-06-22T00:00:00Z", "site": "FODI4"},
+    {"initialization": "2024-06-22T00:00:00Z", "site": "DEWI4"}
+  ],
+  "reports": {
+    "cedar_2016": {"sites": ["CIDI4"], "start": "2016-09-18", "end_inclusive": "2016-10-04", "url": "https://www.weather.gov/dvn/summary_09272016"},
+    "cedar_2019": {"sites": ["CIDI4"], "start": "2019-05-25", "end_inclusive": "2019-06-08", "url": "https://www.weather.gov/dvn/summary_lateMay-earlyJuneFlooding"},
+    "little_sioux_2024": {"sites": ["CRRI4"], "start": "2024-06-20", "end_inclusive": "2024-07-06", "url": "https://pubs.usgs.gov/publication/ofr20261066/full"},
+    "des_moines_2024": {"sites": ["FODI4"], "start": "2024-06-20", "end_inclusive": "2024-07-06", "url": "https://www.weather.gov/dmx/202406-HeavyRainfall-RecordRiverFlooding"}
+  }
+}

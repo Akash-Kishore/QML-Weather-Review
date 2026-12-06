@@ -1,0 +1,34 @@
+\newcommand{\PilotN}{41,697}
+\newcommand{\PilotFit}{79,968}
+\newcommand{\PilotSelect}{16,963}
+\newcommand{\PilotCal}{8,632}
+\newcommand{\PilotGate}{+0.1300}
+\newcommand{\PilotBQ}{+0.0876}
+\newcommand{\PilotBQInterval}{0.0643 to 0.1129}
+\newcommand{\PilotRows}{
+C1, full GRU & 4,707 & -0.3113 & 0.169 & 78.1 & 0.436 \\
+C3, four-feature head & 4,755 & -0.3281 & 0.191 & 83.8 & 0.504 \\
+C4, matched classical map & 4,783 & -0.2302 & 0.211 & 79.6 & 0.568 \\
+MLP capacity control & 4,879 & -0.4167 & 0.164 & 78.6 & 0.412 \\
+A, ungated circuit diagnostic & 4,783 & -0.1146 & 0.225 & 69.7 & 0.509 \\
+\midrule
+B0, frozen reference & 0 & -0.3113 & 0.169 & 78.1 & 0.436 \\
+B4, four coefficients & 4 & -0.4212 & 0.157 & 78.3 & 0.385 \\
+B8, eight coefficients & 8 & -0.4546 & 0.155 & 79.0 & 0.371 \\
+BQ, four-angle adapter & 4 & -0.3669 & 0.163 & 78.0 & 0.407 \\
+}
+\newcommand{\PilotACOne}{+0.1966}
+\newcommand{\PilotACOneInterval}{0.1465 to 0.2481}
+\newcommand{\PilotACFour}{+0.1155}
+\newcommand{\PilotACFourInterval}{0.0702 to 0.1607}
+\newcommand{\PilotCThreeTest}{-0.0168}
+\newcommand{\PilotCThreeInterval}{-0.0454 to 0.0100}
+\newcommand{\PilotBQZero}{-0.0556}
+\newcommand{\PilotBQZeroInterval}{-0.0637 to -0.0474}
+\newcommand{\PilotShotN}{1,738}
+\newcommand{\PilotShotDelta}{+0.5647}
+\newcommand{\PilotShotLoc}{0.131}
+\newcommand{\PilotAbstract}{A follow-up Cedar Rapids GRU pilot missed its validation compression gate. In a separate diagnostic, the circuit-minus-classical difference in mean negative log likelihood was \PilotACFour{} nats.}
+\newcommand{\PilotFindings}{The average raw validation C3-minus-C1 difference was \PilotGate{} nats, above the \(+0.10\)-nat pilot tolerance. The gate stopped Candidate A. To see how the circuit behaved despite that result, we fit it separately at the same budget and scored it as an ungated diagnostic. In that diagnostic, calibrated A minus C1 was \PilotACOne{} nats (14-day block interval \PilotACOneInterval{}), and A minus C4 was \PilotACFour{} nats (\PilotACFourInterval{}). Calibrated C3 minus C1 was \PilotCThreeTest{} nats on test (\PilotCThreeInterval{}). The validation gate and calibrated test contrast answer different questions. The small run and reused evaluation years constrain generalization and practical conclusions.
+
+On the \PilotShotN{} once-daily issues, replacing ideal readouts with 256 simulated shots per basis changed Candidate A's mean calibrated NLL by \PilotShotDelta{} nats relative to its exact forecasts. The mean absolute change in predicted location was \PilotShotLoc{} ft. The diagnostic preserved exact-trained weights and calibration.}

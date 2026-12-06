@@ -1,0 +1,961 @@
+{
+  "settings_sha256": "82c76ca6766efb6748fcac63ffdee85408097d17c8b21976b592de0ee89dfe5f",
+  "protocol_sha256": "6815b922a1449852bd17a477d5cd05fbd1f23a024ae486d8d316221f1017c0c7",
+  "source_manifest_sha256": "e8be82db1f73bb9079a7841f21bf8197845d20f3a3d3c8c581d2a5498a09cd95",
+  "pinned_source_files": 103,
+  "events": [
+    {
+      "event_id": "CIDI4-20160315T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20160315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CIDI4-20160615T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20160615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20160815T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20160815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20160925T1200-active",
+      "cohort": "library",
+      "storm_group": "storm-20160925T1200",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20161015T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20161015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20170315T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20170315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CIDI4-20170615T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20170615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20170815T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20170815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20171015T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20171015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20180315T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20180315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CIDI4-20180614T1445-active",
+      "cohort": "library",
+      "storm_group": "storm-20180614T1445",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20180815T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20180815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20180904T1100-active",
+      "cohort": "library",
+      "storm_group": "storm-20180904T1100",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20180923T2000-active",
+      "cohort": "library",
+      "storm_group": "storm-20180922T0200",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20190315T1200-active",
+      "cohort": "library",
+      "storm_group": "storm-20190313T1845",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20190525T1800-active",
+      "cohort": "library",
+      "storm_group": "storm-20190525T1800",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20190615T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20190615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20190815T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20190815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20191015T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20191015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20200315T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20200315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CIDI4-20200615T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20200615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20200623T1730-active",
+      "cohort": "library",
+      "storm_group": "storm-20200623T1730",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20200815T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20200815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20201015T1200-quiet",
+      "cohort": "library",
+      "storm_group": "quiet-20201015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20210315T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "storm-20210310T0615",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance",
+        "quiet_overlaps_regional_storm"
+      ]
+    },
+    {
+      "event_id": "CIDI4-20210615T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20210615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20210815T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20210815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20211015T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20211015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20220315T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20220315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CIDI4-20220615T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20220615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20220815T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20220815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20221015T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20221015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20230315T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "storm-20230228T0600",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance",
+        "quiet_overlaps_regional_storm"
+      ]
+    },
+    {
+      "event_id": "CIDI4-20230615T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20230615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20230815T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20230815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20231015T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20231015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20240315T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20240315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CIDI4-20240525T0000-active",
+      "cohort": "temporal",
+      "storm_group": "storm-20240525T0000",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20240615T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20240615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20240628T0815-active",
+      "cohort": "temporal",
+      "storm_group": "storm-20240623T0545",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20240708T1800-active",
+      "cohort": "temporal",
+      "storm_group": "storm-20240623T0545",
+      "kind": "false_guidance",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20240815T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20240815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20241015T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20241015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20250315T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20250315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "gage_coverage_below_90pct",
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CIDI4-20250615T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20250615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20250803T0215-active",
+      "cohort": "temporal",
+      "storm_group": "storm-20250731T0600",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CIDI4-20250815T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "storm-20250731T0600",
+      "kind": "quiet",
+      "exclusions": [
+        "quiet_overlaps_regional_storm"
+      ]
+    },
+    {
+      "event_id": "CIDI4-20251015T1200-quiet",
+      "cohort": "temporal",
+      "storm_group": "quiet-20251015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "CRRI4-20170315T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20170315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "gage_coverage_below_90pct",
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20170615T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20170615T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20170815T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20170815T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "gage_coverage_below_90pct",
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20171015T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20171015T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20180315T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20180315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20180615T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "storm-20180614T1445",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance",
+        "quiet_overlaps_regional_storm"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20180626T1630-active",
+      "cohort": "coverage_only",
+      "storm_group": "storm-20180626T1630",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CRRI4-20180815T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20180815T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20180922T0200-active",
+      "cohort": "coverage_only",
+      "storm_group": "storm-20180922T0200",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CRRI4-20181015T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "storm-20180922T0200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance",
+        "quiet_overlaps_regional_storm"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20190313T1845-active",
+      "cohort": "coverage_only",
+      "storm_group": "storm-20190313T1845",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CRRI4-20190615T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20190615T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20190815T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20190815T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20191015T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20191015T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20200315T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20200315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20200615T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20200615T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20200815T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20200815T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "gage_coverage_below_90pct",
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20201015T1200-quiet",
+      "cohort": "coverage_only",
+      "storm_group": "quiet-20201015T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20210315T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "storm-20210310T0615",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance",
+        "quiet_overlaps_regional_storm"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20210615T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20210615T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20210815T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20210815T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20211015T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20211015T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20220315T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20220315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20220615T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20220615T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20220815T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20220815T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20221015T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20221015T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20230315T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "storm-20230228T0600",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance",
+        "quiet_overlaps_regional_storm"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20230615T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20230615T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "gage_coverage_below_90pct",
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20230815T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20230815T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20231015T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20231015T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20240315T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20240315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20240615T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20240615T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20240623T0915-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20240623T0545",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "CRRI4-20240815T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20240815T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20241015T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20241015T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20250315T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20250315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20250615T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20250615T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20250815T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "storm-20250731T0600",
+      "kind": "quiet",
+      "exclusions": [
+        "gage_coverage_below_90pct",
+        "insufficient_paired_guidance",
+        "quiet_overlaps_regional_storm"
+      ]
+    },
+    {
+      "event_id": "CRRI4-20251015T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20251015T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "DEWI4-20210310T0615-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20210310T0615",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20210411T1545-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20210411T1545",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20210615T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20210615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20210815T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20210815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20210905T1200-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20210905T1200",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20211015T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20211015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20220315T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20220315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "DEWI4-20220423T1800-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20220423T1800",
+      "kind": "false_guidance",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20220504T0315-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20220504T0315",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20220615T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20220615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20220626T0315-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20220626T0315",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20220815T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20220815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20221015T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20221015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20230228T0600-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20230228T0600",
+      "kind": "observed_flood",
+      "exclusions": [
+        "season_boundary"
+      ]
+    },
+    {
+      "event_id": "DEWI4-20230615T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20230615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20230815T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20230815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20231015T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20231015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20240315T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20240315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "DEWI4-20240403T1600-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20240403T1600",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20240510T1800-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20240510T1800",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20240525T0115-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20240525T0000",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20240615T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20240615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20240629T1445-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20240623T0545",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20240815T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20240815T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20241015T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20241015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20250315T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20250315T1200",
+      "kind": "quiet",
+      "exclusions": [
+        "insufficient_paired_guidance"
+      ]
+    },
+    {
+      "event_id": "DEWI4-20250428T1830-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20250428T1830",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20250615T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20250615T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20250712T1800-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20250712T1800",
+      "kind": "false_guidance",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20250731T0600-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20250731T0600",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20250828T1330-active",
+      "cohort": "geographic",
+      "storm_group": "storm-20250828T1330",
+      "kind": "observed_flood",
+      "exclusions": []
+    },
+    {
+      "event_id": "DEWI4-20251015T1200-quiet",
+      "cohort": "geographic",
+      "storm_group": "quiet-20251015T1200",
+      "kind": "quiet",
+      "exclusions": []
+    },
+    {
+      "event_id": "FODI4-20240623T0545-active",
+      "cohort": "regression",
+      "storm_group": "storm-20240623T0545",
+      "kind": "observed_flood",
+      "exclusions": [
+        "season_boundary"
+      ]
+    }
+  ]
+}

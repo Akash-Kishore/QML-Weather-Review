@@ -1,0 +1,15 @@
+{
+  "issues": 41693,
+  "changed_targets": 2681,
+  "mean_peak_change_ft": 0.0008672918715371874,
+  "max_peak_change_ft": 0.120000000000001,
+  "frozen_prediction_mae_ft": {
+    "current_persistence": 0.0944491881131125,
+    "ridge": 0.16875374205653743,
+    "hist_gradient_boosting": 0.1364408978384036,
+    "fourier": 0.12049647349290235,
+    "ideal_quantum": 0.12735073385935736
+  },
+  "ideal_minus_fourier_mae_ft": 0.006854260366455006,
+  "off_quarter_grid_approved_raw": 0
+}

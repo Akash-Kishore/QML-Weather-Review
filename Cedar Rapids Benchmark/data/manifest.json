@@ -1,0 +1,272 @@
+[
+  {
+    "year": 2008,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2008-01-01T00%3A00%3A00Z%2F2008-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:08.418436+00:00",
+    "rows": 26665,
+    "first_utc": "2008-01-01T00:00:00+00:00",
+    "last_utc": "2008-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 26665
+    },
+    "qualifiers": {
+      "nan": 26665
+    },
+    "sha256_gzip": "05d16f314379382bfa4dc910c25bac00b32296100f60c66e240ac1231445ea1d"
+  },
+  {
+    "year": 2009,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2009-01-01T00%3A00%3A00Z%2F2009-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:09.028520+00:00",
+    "rows": 34176,
+    "first_utc": "2009-01-01T00:00:00+00:00",
+    "last_utc": "2009-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 34176
+    },
+    "qualifiers": {
+      "nan": 34176
+    },
+    "sha256_gzip": "93224761ca9a790c7d5a293271ece53aa48282b6891c796baf99a9481911dd54"
+  },
+  {
+    "year": 2010,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2010-01-01T00%3A00%3A00Z%2F2010-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:14.751408+00:00",
+    "rows": 34560,
+    "first_utc": "2010-01-01T00:00:00+00:00",
+    "last_utc": "2010-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 34560
+    },
+    "qualifiers": {
+      "nan": 34560
+    },
+    "sha256_gzip": "99a1a2b3d4ef9bd0ea19f1e0330a7f0dd9fd68d055adf286ab4f84e5eff66b9c"
+  },
+  {
+    "year": 2011,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2011-01-01T00%3A00%3A00Z%2F2011-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:15.878546+00:00",
+    "rows": 35036,
+    "first_utc": "2011-01-01T00:00:00+00:00",
+    "last_utc": "2011-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 35036
+    },
+    "qualifiers": {
+      "nan": 35036
+    },
+    "sha256_gzip": "176515afe05bc3214e073f2d8228ac85f9a34fe6344290181f0606af02659032"
+  },
+  {
+    "year": 2012,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2012-01-01T00%3A00%3A00Z%2F2012-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:20.622574+00:00",
+    "rows": 35017,
+    "first_utc": "2012-01-01T00:00:00+00:00",
+    "last_utc": "2012-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 35017
+    },
+    "qualifiers": {
+      "nan": 35017
+    },
+    "sha256_gzip": "36f8ce9349678369ebeb3585f4175e978c7c05a0c4dec50b488c2ea4f63d199b"
+  },
+  {
+    "year": 2013,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2013-01-01T00%3A00%3A00Z%2F2013-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:21.459595+00:00",
+    "rows": 34925,
+    "first_utc": "2013-01-01T00:00:00+00:00",
+    "last_utc": "2013-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 34925
+    },
+    "qualifiers": {
+      "nan": 34925
+    },
+    "sha256_gzip": "1b4caa43c28db392f788ff39a80c72ea5cdaa7669dbde5cf2e14010b6c8ae89b"
+  },
+  {
+    "year": 2014,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2014-01-01T00%3A00%3A00Z%2F2014-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:26.851878+00:00",
+    "rows": 33296,
+    "first_utc": "2014-01-01T00:00:00+00:00",
+    "last_utc": "2014-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 33296
+    },
+    "qualifiers": {
+      "nan": 33296
+    },
+    "sha256_gzip": "64ab62687b1676ab45717b5f8486d631822d53852c9e343bd1c6171c7a9237e2"
+  },
+  {
+    "year": 2015,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2015-01-01T00%3A00%3A00Z%2F2015-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:28.646265+00:00",
+    "rows": 34452,
+    "first_utc": "2015-01-01T00:00:00+00:00",
+    "last_utc": "2015-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 34452
+    },
+    "qualifiers": {
+      "nan": 34452
+    },
+    "sha256_gzip": "b372d222f50ad6ccaf432dd20f523d85980f873501f73e389f6946d977c1e5e3"
+  },
+  {
+    "year": 2016,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2016-01-01T00%3A00%3A00Z%2F2016-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:33.401363+00:00",
+    "rows": 34739,
+    "first_utc": "2016-01-01T00:00:00+00:00",
+    "last_utc": "2016-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 34739
+    },
+    "qualifiers": {
+      "nan": 34739
+    },
+    "sha256_gzip": "7987392a99abee8bb92736183643da8b7bba9d5757bebb5cf58dc75dacc3feca"
+  },
+  {
+    "year": 2017,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2017-01-01T00%3A00%3A00Z%2F2017-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:35.809481+00:00",
+    "rows": 35019,
+    "first_utc": "2017-01-01T00:00:00+00:00",
+    "last_utc": "2017-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 35019
+    },
+    "qualifiers": {
+      "nan": 35019
+    },
+    "sha256_gzip": "6385acc1771433e612a7f10cc1392ae7e1e2db7bcdf1aaa88be8cf2a25daf88b"
+  },
+  {
+    "year": 2018,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2018-01-01T00%3A00%3A00Z%2F2018-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:40.994712+00:00",
+    "rows": 35039,
+    "first_utc": "2018-01-01T00:00:00+00:00",
+    "last_utc": "2018-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 35039
+    },
+    "qualifiers": {
+      "nan": 35039
+    },
+    "sha256_gzip": "53e7abc20d4f0885dffb288501ec0c06e0798c53fa4aaea6defc11a6cca88a40"
+  },
+  {
+    "year": 2019,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2019-01-01T00%3A00%3A00Z%2F2019-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:42.594509+00:00",
+    "rows": 34711,
+    "first_utc": "2019-01-01T00:00:00+00:00",
+    "last_utc": "2019-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 34711
+    },
+    "qualifiers": {
+      "nan": 34711
+    },
+    "sha256_gzip": "7d43a656de55a7a5a5a6c881c950d141495e0a2c8d16782db45bb83fa299fcf9"
+  },
+  {
+    "year": 2020,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2020-01-01T00%3A00%3A00Z%2F2020-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:46.852449+00:00",
+    "rows": 35114,
+    "first_utc": "2020-01-01T00:00:00+00:00",
+    "last_utc": "2020-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 35114
+    },
+    "qualifiers": {
+      "nan": 35114
+    },
+    "sha256_gzip": "7580429d757291df1c49f62b7c3bbb2a0bb4e93240f640e12af68f0e68075d87"
+  },
+  {
+    "year": 2021,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2021-01-01T00%3A00%3A00Z%2F2021-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:49.619005+00:00",
+    "rows": 35039,
+    "first_utc": "2021-01-01T00:00:00+00:00",
+    "last_utc": "2021-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 35039
+    },
+    "qualifiers": {
+      "nan": 35039
+    },
+    "sha256_gzip": "4c3447a5379f1ee2e882caaabe55cb617acbe97480c3d27fd77d3245e9d1da4d"
+  },
+  {
+    "year": 2022,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2022-01-01T00%3A00%3A00Z%2F2022-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:33:53.567733+00:00",
+    "rows": 35007,
+    "first_utc": "2022-01-01T00:00:00+00:00",
+    "last_utc": "2022-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 35007
+    },
+    "qualifiers": {
+      "nan": 35007
+    },
+    "sha256_gzip": "baaa1f09c17ec48e85d530ce16e5b790c4532fbca7b0e688bbe82f9240e3db52"
+  },
+  {
+    "year": 2023,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2023-01-01T00%3A00%3A00Z%2F2023-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:34:00.377422+00:00",
+    "rows": 35017,
+    "first_utc": "2023-01-01T00:00:00+00:00",
+    "last_utc": "2023-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 35017
+    },
+    "qualifiers": {
+      "nan": 35017
+    },
+    "sha256_gzip": "c1396c057ef80c1c345cf3d85105f2d19a9ea99cb0f1bb3aeff0fcf73e421209"
+  },
+  {
+    "year": 2024,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2024-01-01T00%3A00%3A00Z%2F2024-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:34:05.159540+00:00",
+    "rows": 35117,
+    "first_utc": "2024-01-01T00:00:00+00:00",
+    "last_utc": "2024-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 35117
+    },
+    "qualifiers": {
+      "nan": 35117
+    },
+    "sha256_gzip": "1edd59f2a7d41ec1cdd469b72ff08b748acadcfa4b0c769ac3a93eef09dd0ff2"
+  },
+  {
+    "year": 2025,
+    "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05464500&parameter_code=00065&time_series_id=dce20396189a49b5aa1c3b0cc6e76899&datetime=2025-01-01T00%3A00%3A00Z%2F2025-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+    "retrieved_utc": "2026-12-02T00:34:10.113641+00:00",
+    "rows": 33402,
+    "first_utc": "2025-01-01T00:00:00+00:00",
+    "last_utc": "2025-12-31T23:45:00+00:00",
+    "approval_status": {
+      "Approved": 33402
+    },
+    "qualifiers": {
+      "nan": 33402
+    },
+    "sha256_gzip": "8e8b0294be3653dd36e299b6554cabb2e1e95058672aa4180f360ef2a02ee45f"
+  }
+]

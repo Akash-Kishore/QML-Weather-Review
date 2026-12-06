@@ -1,0 +1,8 @@
+A seed 11 | best 600 | validation NLL 0.63468
+A seed 23 | best 600 | validation NLL 0.75539
+A seed 37 | best 400 | validation NLL 0.68045
+mode  seed  selected_updates  calibration_scale       nll   mae_ft  coverage80  width80_ft
+   A    11               600           0.534058 -0.254413 0.186506    0.693095    0.370757
+   A    23               600           0.752426  0.036171 0.266573    0.705662    0.635027
+   A    37               400           0.614040 -0.125686 0.222396    0.691321    0.519780
+[{'comparison': 'A minus C1', 'delta_nll': 0.19664459603849868, 'interval_14d': [0.1465332243596106, 0.24811255549117966], 'paired_seed_effects': [-0.014552807430019106, 0.3467248580318526, 0.2577617375136604]}, {'comparison': 'A minus C4', 'delta_nll': 0.11552697617542174, 'interval_14d': [0.07015984175866515, 0.16074249868004403], 'paired_seed_effects': [0.11478367950481327, 0.1462416050210392, 0.0855556440004122]}, {'comparison': 'A minus MLP', 'delta_nll': 0.30207789212035213, 'interval_14d': [0.24950369070442088, 0.3547621855295871], 'paired_seed_effects': [0.23965835237588584, 0.4679183635742864, 0.19865696041088685]}]

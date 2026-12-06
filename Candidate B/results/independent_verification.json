@@ -1,0 +1,39 @@
+{
+  "row_nll_max_abs": 3.552713678800501e-15,
+  "reported_metrics_max_abs": 2.220446049250313e-16,
+  "central_quantile_cdf_max_abs": 2.914335439641036e-15,
+  "paired_means_max_abs": 2.4424906541753444e-15,
+  "block_intervals_max_abs": 4.440892098500626e-16,
+  "replay_seed": 11,
+  "replay_base_max_abs": 0.0,
+  "replay_heads_max_abs": 0.0,
+  "replay_selection_and_calibration_exact": true,
+  "replay_predictions_max_abs": 0.0,
+  "replay_scores_and_contrasts_byte_equal": true,
+  "shared_labels_actually_used": {
+    "11": {
+      "32": 32,
+      "128": 128,
+      "384": 384
+    },
+    "23": {
+      "32": 32,
+      "128": 128,
+      "384": 384
+    },
+    "37": {
+      "32": 32,
+      "128": 128,
+      "384": 384
+    }
+  },
+  "numeric_tolerances": {
+    "equivalence_raw_abs": 1e-05,
+    "basis_abs": 1e-06,
+    "jacobian_abs": 1e-09,
+    "roundtrip_abs": 1e-11,
+    "replay_abs": 1e-06
+  },
+  "test_access_after_freeze": true,
+  "passed": true
+}

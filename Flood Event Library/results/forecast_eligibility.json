@@ -1,0 +1,120 @@
+{
+  "transfer_status": "blocked_by_independent_event_count",
+  "eligibility_counts": [
+    {
+      "split": "cedar_fit_2016_2018",
+      "gage_episodes": 4,
+      "independent_positive_group_proxies": 4,
+      "event_ids": [
+        "CIDI4-20160925T1200-active",
+        "CIDI4-20180614T1445-active",
+        "CIDI4-20180904T1100-active",
+        "CIDI4-20180923T2000-active"
+      ],
+      "group_ids": [
+        "storm-20160925T1200",
+        "storm-20180614T1445",
+        "storm-20180904T1100",
+        "storm-20180922T0200"
+      ]
+    },
+    {
+      "split": "cedar_calibration_2019_2020",
+      "gage_episodes": 3,
+      "independent_positive_group_proxies": 3,
+      "event_ids": [
+        "CIDI4-20190315T1200-active",
+        "CIDI4-20190525T1800-active",
+        "CIDI4-20200623T1730-active"
+      ],
+      "group_ids": [
+        "storm-20190313T1845",
+        "storm-20190525T1800",
+        "storm-20200623T1730"
+      ]
+    },
+    {
+      "split": "cedar_temporal_2021_2025",
+      "gage_episodes": 3,
+      "independent_positive_group_proxies": 3,
+      "event_ids": [
+        "CIDI4-20240525T0000-active",
+        "CIDI4-20240628T0815-active",
+        "CIDI4-20250803T0215-active"
+      ],
+      "group_ids": [
+        "storm-20240525T0000",
+        "storm-20240623T0545",
+        "storm-20250731T0600"
+      ]
+    },
+    {
+      "split": "wapsipinicon_test_2021_2025",
+      "gage_episodes": 12,
+      "independent_positive_group_proxies": 12,
+      "event_ids": [
+        "DEWI4-20210310T0615-active",
+        "DEWI4-20210411T1545-active",
+        "DEWI4-20210905T1200-active",
+        "DEWI4-20220504T0315-active",
+        "DEWI4-20220626T0315-active",
+        "DEWI4-20240403T1600-active",
+        "DEWI4-20240510T1800-active",
+        "DEWI4-20240525T0115-active",
+        "DEWI4-20240629T1445-active",
+        "DEWI4-20250428T1830-active",
+        "DEWI4-20250731T0600-active",
+        "DEWI4-20250828T1330-active"
+      ],
+      "group_ids": [
+        "storm-20210310T0615",
+        "storm-20210411T1545",
+        "storm-20210905T1200",
+        "storm-20220504T0315",
+        "storm-20220626T0315",
+        "storm-20240403T1600",
+        "storm-20240510T1800",
+        "storm-20240525T0000",
+        "storm-20240623T0545",
+        "storm-20250428T1830",
+        "storm-20250731T0600",
+        "storm-20250828T1330"
+      ]
+    },
+    {
+      "split": "little_sioux_stress_2021_2025",
+      "gage_episodes": 1,
+      "independent_positive_group_proxies": 1,
+      "event_ids": [
+        "CRRI4-20240623T0915-active"
+      ],
+      "group_ids": [
+        "storm-20240623T0545"
+      ]
+    }
+  ],
+  "failed_count_gates": [
+    {
+      "split": "cedar_calibration_2019_2020",
+      "observed": 3,
+      "minimum": 8
+    },
+    {
+      "split": "wapsipinicon_test_2021_2025",
+      "observed": 12,
+      "minimum": 15
+    }
+  ],
+  "candidate_scores_generated": false,
+  "point_guidance_issue_time": "Archived HML product issued timestamp",
+  "verified_downstream_receipt_time": false,
+  "eligible_quiet_control_counts": {
+    "CIDI4": 27,
+    "DEWI4": 14
+  },
+  "possible_transfer_inputs": "Archived, same-issue HML trajectories only if product-issue timing suffices for the intended use",
+  "issue_time_features_used": [],
+  "live_cpu_latency_measured": false,
+  "offline_training_measured": false,
+  "distillation_status": "teacher advantage unestablished"
+}

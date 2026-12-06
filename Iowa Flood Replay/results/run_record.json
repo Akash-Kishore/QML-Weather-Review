@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-12-05T04:14:36.107111+00:00",
+  "prototype_seal": "57ee0de05950bf9f2e0591c9553b1ca050df849b7909c3fb80f77d3f832560e1",
+  "code": {
+    "replay.py": "6785881c3658a4905a4b8945b8593b0a80d8158c993fc3ed0788d811440f716d",
+    "settings.json": "c04cc6fd2c03c340b6e77ca11bb78ba90a3f6f6feaef52162db3c9a1b90e4727",
+    "protocol.md": "ea16465f1464d8e4ac592372c79ada9a450ffb4af97e699e5bf4da01832058c4"
+  },
+  "python": {
+    "python": "3.13.18",
+    "os": "Windows-11-10.0.26300-SP0",
+    "device": "cpu",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1",
+    "torch": "2.14.0+cpu",
+    "joblib": "1.4.2"
+  },
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "threads": 2
+}

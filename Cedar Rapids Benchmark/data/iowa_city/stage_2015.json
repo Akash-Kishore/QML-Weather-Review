@@ -1,0 +1,15 @@
+{
+  "year": 2015,
+  "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-05454500&parameter_code=00065&time_series_id=e304080d80614c4ba146b4a8b24b4f22&datetime=2015-01-01T00%3A00%3A00Z%2F2015-12-31T23%3A59%3A59Z&f=csv&limit=45000",
+  "retrieved_utc": "2026-12-02T00:39:25.268716+00:00",
+  "rows": 35038,
+  "first_utc": "2015-01-01T00:00:00+00:00",
+  "last_utc": "2015-12-31T23:45:00+00:00",
+  "approval_status": {
+    "Approved": 35038
+  },
+  "qualifiers": {
+    "nan": 35038
+  },
+  "sha256_gzip": "732b543a5a632d83af5c316822564c58e1f7df8d16c5fe45837e85b5fa8befb5"
+}

@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-05T02:22:07.815627+00:00",
+  "sha256": {
+    "acquire.py": "dacb5f572fa73d76db1b9b67f568b170b01599f9c8e8b568ffd2f8710f2578ba",
+    "config.json": "128bd9b62272848883a2b4179c0b9e335094edc75455702ea262a2ebf72f656b",
+    "data.py": "7c375de5b32ae4e5bf90f734bf599d62b26919bdcb1bcd8ac9aabe7dc4dd2b9b",
+    "derived/adapt.npz": "d3582d2621d215219f20bbdb41c7a834c1973e30e0cce8070493f8b3508e9a80",
+    "derived/adaptation_samples.csv": "839605771537e4c390f7525e9b00b885cb7ed32357f5992649bc9930c2f66bbe",
+    "derived/calibrate.npz": "f80bbe38bbbf6a6fdee14fa8421b72ca50cfcc2e7ffa7870c4ff14253e8c796c",
+    "derived/fort_dodge_audit.json": "af0d5938dca498ee6bb19757d219122a10d3b9aebf9c349089244203df8c21ff",
+    "derived/raw_hashes.json": "1dd810d0eed6c7b879cd29a917d18e77e2c5535e9c3a605c334bc1678a9bf41d",
+    "derived/select.npz": "541ce9d645b0f6b6cb7b927031f508bb6e72be92bcf160a5e196c3a040cfe4e1",
+    "derived/station_decision.json": "a99cc4108e5d50e41fc4e38d64366d32b30c3b44f32c902bb8656468a50d567e",
+    "derived/train.npz": "4074a48ea79a112de6913f4a9e3ac6e17e5bc635964a19ba53feda50584ae530",
+    "model.py": "673b12cd89cd7c348e57d85417c805be0bd07cb9b4e36d98acae052759b7a281",
+    "protocol.md": "31b4da0d02bf672309479fa2293083e7d15ae2bc9751f1315a651309fc0b4909",
+    "reused/feature_maps.py": "46199e5b078ab062ecf412d45b476577eabd3e50193b02fdcf6fb2b5725be9f9",
+    "reused/hindcast_data.py": "e659ef65265fd68f571e6b2f7854984b1e0ee91d70955d8440e43a4e393ca49b",
+    "reused/proposal_pilot.py": "316be49f2c4ed42309e28191a6e07ed6d491b500e6e41b11f47c28c4b50510d1",
+    "reused/run_hindcast.py": "6e8ac25b1f088973841c4bf237c0934b9296621f07cb68334654a6ed7b5f2dca",
+    "run.py": "9424be6c7f88a582e424cd02a8e203d23b209f43689d1f1a445e3cb2dc3ee5a5",
+    "score.py": "b66757fde039df46f48a99c7b0ded2d249c1020b0351909a0e9b4f0564990779"
+  }
+}

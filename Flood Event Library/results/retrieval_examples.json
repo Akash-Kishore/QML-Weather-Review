@@ -1,0 +1,509 @@
+[
+  {
+    "example": "Strong retrieval",
+    "query": {
+      "event_id": "DEWI4-20210310T0615-active",
+      "site": "DEWI4",
+      "basin": "Wapsipinicon",
+      "cohort": "geographic",
+      "season": 2021,
+      "anchor_utc": "2021-03-10T06:15:00+00:00",
+      "last_active_utc": "2021-03-20T12:00:00+00:00",
+      "verification_start_utc": "2021-03-09T06:15:00+00:00",
+      "verification_end_utc": "2021-03-21T12:00:00+00:00",
+      "kind": "observed_flood",
+      "local_usgs_site": "05422000",
+      "upstream_usgs_site": "05421740",
+      "stage_units": "ft",
+      "threshold_ft": 11,
+      "first_observed_exceedance_utc": "2021-03-10T06:15:00+00:00",
+      "peak_observed_ft": 11.59,
+      "peak_observed_utc": "2021-03-13T03:15:00+00:00",
+      "local_coverage_fraction": 1.0,
+      "largest_empty_hour_bins": 0,
+      "archive_gaps_ge_3h": [],
+      "forecast_archive": "hml/DEWI4-2021.csv.gz",
+      "forecast_version_key": "station + archived issue UTC + valid UTC",
+      "forecast_build_id": null,
+      "forecast_delivery_utc": null,
+      "paired_distinct_issues": 35,
+      "first_archived_above_stage_issue_near_onset_utc": "2021-03-09T14:37:00+00:00",
+      "first_archived_above_stage_lead_near_onset_h": 15.633333333333333,
+      "paired_mean_observed_minus_forecast_ft": -0.22029411764705897,
+      "paired_mae_ft": 0.2688235294117649,
+      "paired_rows": 68,
+      "observed_failure_signatures": {
+        "overforecast": {
+          "paired_points": 11,
+          "distinct_issues": 6,
+          "example_issue": "2021-03-11T02:34:00+00:00",
+          "example_valid": "2021-03-12T06:00:00+00:00",
+          "example_error_observed_minus_forecast_ft": -0.5800000000000001
+        }
+      },
+      "antecedent_and_upstream": {
+        "local_antecedent_median_7d_ft": 8.25,
+        "upstream_antecedent_median_7d_ft": 5.98,
+        "local_max_12h_rise_ft_and_end": [
+          0.8800000000000008,
+          "2021-03-08T18:00:00+00:00"
+        ],
+        "upstream_max_12h_rise_ft_and_end": [
+          1.1600000000000001,
+          "2021-03-10T08:00:00+00:00"
+        ],
+        "upstream_rise_precedes_local": false,
+        "rise_end_lag_hours": -38.0,
+        "local_sampled_fraction": 1.0,
+        "upstream_sampled_fraction": 1.0
+      },
+      "precipitation": [],
+      "event_report_ids": [],
+      "regression_context": null,
+      "cause_status": "unresolved",
+      "warning_status": "unverified",
+      "exclusions": [],
+      "storm_group": "storm-20210310T0615"
+    },
+    "raw_precision_numerator": 3,
+    "raw_review_list": [
+      {
+        "rank": 1,
+        "event": "CIDI4 2019-05-25",
+        "event_id": "CIDI4-20190525T1800-active",
+        "signatures": [
+          "overforecast",
+          "underforecast"
+        ],
+        "shares_query_signature": true
+      },
+      {
+        "rank": 2,
+        "event": "CIDI4 2020-06-23",
+        "event_id": "CIDI4-20200623T1730-active",
+        "signatures": [
+          "overforecast",
+          "underforecast"
+        ],
+        "shares_query_signature": true
+      },
+      {
+        "rank": 3,
+        "event": "CIDI4 2018-09-04",
+        "event_id": "CIDI4-20180904T1100-active",
+        "signatures": [
+          "overforecast",
+          "underforecast"
+        ],
+        "shares_query_signature": true
+      }
+    ],
+    "relevant_candidates": [
+      "CIDI4-20160925T1200-active",
+      "CIDI4-20180614T1445-active",
+      "CIDI4-20180904T1100-active",
+      "CIDI4-20180923T2000-active",
+      "CIDI4-20190315T1200-active",
+      "CIDI4-20190525T1800-active",
+      "CIDI4-20200623T1730-active"
+    ],
+    "relevant_candidates_by_signature": {
+      "overforecast": [
+        "CIDI4-20160925T1200-active",
+        "CIDI4-20180614T1445-active",
+        "CIDI4-20180904T1100-active",
+        "CIDI4-20180923T2000-active",
+        "CIDI4-20190315T1200-active",
+        "CIDI4-20190525T1800-active",
+        "CIDI4-20200623T1730-active"
+      ]
+    },
+    "matching_fourier_seed_11_review_list": [
+      "CIDI4-20190525T1800-active",
+      "CIDI4-20200623T1730-active",
+      "CIDI4-20180904T1100-active"
+    ]
+  },
+  {
+    "example": "Weak retrieval",
+    "query": {
+      "event_id": "DEWI4-20240629T1445-active",
+      "site": "DEWI4",
+      "basin": "Wapsipinicon",
+      "cohort": "geographic",
+      "season": 2024,
+      "anchor_utc": "2024-06-29T14:45:00+00:00",
+      "last_active_utc": "2024-07-18T12:00:00+00:00",
+      "verification_start_utc": "2024-06-28T14:45:00+00:00",
+      "verification_end_utc": "2024-07-19T12:00:00+00:00",
+      "kind": "observed_flood",
+      "local_usgs_site": "05422000",
+      "upstream_usgs_site": "05421740",
+      "stage_units": "ft",
+      "threshold_ft": 11,
+      "first_observed_exceedance_utc": "2024-06-29T14:45:00+00:00",
+      "peak_observed_ft": 11.88,
+      "peak_observed_utc": "2024-07-05T08:00:00+00:00",
+      "local_coverage_fraction": 1.0,
+      "largest_empty_hour_bins": 0,
+      "archive_gaps_ge_3h": [],
+      "forecast_archive": "hml/DEWI4-2024.csv.gz",
+      "forecast_version_key": "station + archived issue UTC + valid UTC",
+      "forecast_build_id": null,
+      "forecast_delivery_utc": null,
+      "paired_distinct_issues": 44,
+      "first_archived_above_stage_issue_near_onset_utc": "2024-06-28T15:07:00+00:00",
+      "first_archived_above_stage_lead_near_onset_h": 23.633333333333333,
+      "paired_mean_observed_minus_forecast_ft": -0.08523255813953493,
+      "paired_mae_ft": 0.24360465116279076,
+      "paired_rows": 86,
+      "observed_failure_signatures": {
+        "overforecast": {
+          "paired_points": 8,
+          "distinct_issues": 4,
+          "example_issue": "2024-06-29T02:08:00+00:00",
+          "example_valid": "2024-06-30T00:00:00+00:00",
+          "example_error_observed_minus_forecast_ft": -0.8300000000000001
+        }
+      },
+      "antecedent_and_upstream": {
+        "local_antecedent_median_7d_ft": 9.1,
+        "upstream_antecedent_median_7d_ft": 9.77,
+        "local_max_12h_rise_ft_and_end": [
+          0.5899999999999999,
+          "2024-06-27T01:00:00+00:00"
+        ],
+        "upstream_max_12h_rise_ft_and_end": [
+          0.379999999999999,
+          "2024-06-28T19:00:00+00:00"
+        ],
+        "upstream_rise_precedes_local": false,
+        "rise_end_lag_hours": -42.0,
+        "local_sampled_fraction": 1.0,
+        "upstream_sampled_fraction": 1.0
+      },
+      "precipitation": [],
+      "event_report_ids": [],
+      "regression_context": null,
+      "cause_status": "unresolved",
+      "warning_status": "unverified",
+      "exclusions": [],
+      "storm_group": "storm-20240623T0545"
+    },
+    "raw_precision_numerator": 1,
+    "raw_review_list": [
+      {
+        "rank": 1,
+        "event": "CIDI4 2019-05-25",
+        "event_id": "CIDI4-20190525T1800-active",
+        "signatures": [
+          "overforecast",
+          "underforecast"
+        ],
+        "shares_query_signature": true
+      },
+      {
+        "rank": 2,
+        "event": "CIDI4 2016-06-15",
+        "event_id": "CIDI4-20160615T1200-quiet",
+        "signatures": [],
+        "shares_query_signature": false
+      },
+      {
+        "rank": 3,
+        "event": "CIDI4 2019-10-15",
+        "event_id": "CIDI4-20191015T1200-quiet",
+        "signatures": [],
+        "shares_query_signature": false
+      }
+    ],
+    "relevant_candidates": [
+      "CIDI4-20160925T1200-active",
+      "CIDI4-20180614T1445-active",
+      "CIDI4-20180904T1100-active",
+      "CIDI4-20180923T2000-active",
+      "CIDI4-20190315T1200-active",
+      "CIDI4-20190525T1800-active",
+      "CIDI4-20200623T1730-active"
+    ],
+    "relevant_candidates_by_signature": {
+      "overforecast": [
+        "CIDI4-20160925T1200-active",
+        "CIDI4-20180614T1445-active",
+        "CIDI4-20180904T1100-active",
+        "CIDI4-20180923T2000-active",
+        "CIDI4-20190315T1200-active",
+        "CIDI4-20190525T1800-active",
+        "CIDI4-20200623T1730-active"
+      ]
+    },
+    "matching_fourier_seed_11_review_list": [
+      "CIDI4-20190525T1800-active",
+      "CIDI4-20180904T1100-active",
+      "CIDI4-20200615T1200-quiet"
+    ]
+  },
+  {
+    "example": "False guidance without a same-tag analogue",
+    "query": {
+      "event_id": "DEWI4-20220423T1800-active",
+      "site": "DEWI4",
+      "basin": "Wapsipinicon",
+      "cohort": "geographic",
+      "season": 2022,
+      "anchor_utc": "2022-04-23T18:00:00+00:00",
+      "last_active_utc": "2022-04-24T00:00:00+00:00",
+      "verification_start_utc": "2022-04-22T18:00:00+00:00",
+      "verification_end_utc": "2022-04-25T00:00:00+00:00",
+      "kind": "false_guidance",
+      "local_usgs_site": "05422000",
+      "upstream_usgs_site": "05421740",
+      "stage_units": "ft",
+      "threshold_ft": 11,
+      "first_observed_exceedance_utc": null,
+      "peak_observed_ft": 9.48,
+      "peak_observed_utc": "2022-04-25T00:00:00+00:00",
+      "local_coverage_fraction": 1.0,
+      "largest_empty_hour_bins": 0,
+      "archive_gaps_ge_3h": [],
+      "forecast_archive": "hml/DEWI4-2022.csv.gz",
+      "forecast_version_key": "station + archived issue UTC + valid UTC",
+      "forecast_build_id": null,
+      "forecast_delivery_utc": null,
+      "paired_distinct_issues": 7,
+      "first_archived_above_stage_issue_near_onset_utc": null,
+      "first_archived_above_stage_lead_near_onset_h": null,
+      "paired_mean_observed_minus_forecast_ft": -0.9891666666666663,
+      "paired_mae_ft": 1.0041666666666662,
+      "paired_rows": 12,
+      "observed_failure_signatures": {
+        "overforecast": {
+          "paired_points": 6,
+          "distinct_issues": 3,
+          "example_issue": "2022-04-22T01:36:00+00:00",
+          "example_valid": "2022-04-23T00:00:00+00:00",
+          "example_error_observed_minus_forecast_ft": -1.330000000000001
+        },
+        "false_guidance_signal": {
+          "paired_points": 3,
+          "distinct_issues": 2,
+          "example_issue": "2022-04-22T15:01:00+00:00",
+          "example_valid": "2022-04-23T18:00:00+00:00",
+          "observed_max_ft": 9.48
+        }
+      },
+      "antecedent_and_upstream": {
+        "local_antecedent_median_7d_ft": 7.7,
+        "upstream_antecedent_median_7d_ft": 7.16,
+        "local_max_12h_rise_ft_and_end": [
+          0.8100000000000005,
+          "2022-04-23T17:00:00+00:00"
+        ],
+        "upstream_max_12h_rise_ft_and_end": [
+          1.1399999999999997,
+          "2022-04-23T23:00:00+00:00"
+        ],
+        "upstream_rise_precedes_local": false,
+        "rise_end_lag_hours": -6.0,
+        "local_sampled_fraction": 1.0,
+        "upstream_sampled_fraction": 1.0
+      },
+      "precipitation": [],
+      "event_report_ids": [],
+      "regression_context": null,
+      "cause_status": "unresolved",
+      "warning_status": "unverified",
+      "exclusions": [],
+      "storm_group": "storm-20220423T1800"
+    },
+    "raw_precision_numerator": 1,
+    "raw_review_list": [
+      {
+        "rank": 1,
+        "event": "CIDI4 2019-05-25",
+        "event_id": "CIDI4-20190525T1800-active",
+        "signatures": [
+          "overforecast",
+          "underforecast"
+        ],
+        "shares_query_signature": true
+      },
+      {
+        "rank": 2,
+        "event": "CIDI4 2016-06-15",
+        "event_id": "CIDI4-20160615T1200-quiet",
+        "signatures": [],
+        "shares_query_signature": false
+      },
+      {
+        "rank": 3,
+        "event": "CIDI4 2019-10-15",
+        "event_id": "CIDI4-20191015T1200-quiet",
+        "signatures": [],
+        "shares_query_signature": false
+      }
+    ],
+    "relevant_candidates": [
+      "CIDI4-20160925T1200-active",
+      "CIDI4-20180614T1445-active",
+      "CIDI4-20180904T1100-active",
+      "CIDI4-20180923T2000-active",
+      "CIDI4-20190315T1200-active",
+      "CIDI4-20190525T1800-active",
+      "CIDI4-20200623T1730-active"
+    ],
+    "relevant_candidates_by_signature": {
+      "false_guidance_signal": [],
+      "overforecast": [
+        "CIDI4-20160925T1200-active",
+        "CIDI4-20180614T1445-active",
+        "CIDI4-20180904T1100-active",
+        "CIDI4-20180923T2000-active",
+        "CIDI4-20190315T1200-active",
+        "CIDI4-20190525T1800-active",
+        "CIDI4-20200623T1730-active"
+      ]
+    },
+    "matching_fourier_seed_11_review_list": [
+      "CIDI4-20190525T1800-active",
+      "CIDI4-20160615T1200-quiet",
+      "CIDI4-20180904T1100-active"
+    ]
+  },
+  {
+    "example": "Opposite signed errors within one episode",
+    "query": {
+      "event_id": "DEWI4-20240403T1600-active",
+      "site": "DEWI4",
+      "basin": "Wapsipinicon",
+      "cohort": "geographic",
+      "season": 2024,
+      "anchor_utc": "2024-04-03T16:00:00+00:00",
+      "last_active_utc": "2024-04-05T00:00:00+00:00",
+      "verification_start_utc": "2024-04-02T16:00:00+00:00",
+      "verification_end_utc": "2024-04-06T00:00:00+00:00",
+      "kind": "observed_flood",
+      "local_usgs_site": "05422000",
+      "upstream_usgs_site": "05421740",
+      "stage_units": "ft",
+      "threshold_ft": 11,
+      "first_observed_exceedance_utc": "2024-04-03T16:00:00+00:00",
+      "peak_observed_ft": 11.6,
+      "peak_observed_utc": "2024-04-04T08:15:00+00:00",
+      "local_coverage_fraction": 1.0,
+      "largest_empty_hour_bins": 0,
+      "archive_gaps_ge_3h": [],
+      "forecast_archive": "hml/DEWI4-2024.csv.gz",
+      "forecast_version_key": "station + archived issue UTC + valid UTC",
+      "forecast_build_id": null,
+      "forecast_delivery_utc": null,
+      "paired_distinct_issues": 13,
+      "first_archived_above_stage_issue_near_onset_utc": "2024-04-03T02:28:00+00:00",
+      "first_archived_above_stage_lead_near_onset_h": 13.533333333333333,
+      "paired_mean_observed_minus_forecast_ft": 0.002272727272726982,
+      "paired_mae_ft": 0.45318181818181796,
+      "paired_rows": 22,
+      "observed_failure_signatures": {
+        "underforecast": {
+          "paired_points": 3,
+          "distinct_issues": 2,
+          "example_issue": "2024-04-02T14:43:00+00:00",
+          "example_valid": "2024-04-03T12:00:00+00:00",
+          "example_error_observed_minus_forecast_ft": 1.8499999999999996
+        },
+        "overforecast": {
+          "paired_points": 2,
+          "distinct_issues": 2,
+          "example_issue": "2024-04-05T00:38:00+00:00",
+          "example_valid": "2024-04-06T00:00:00+00:00",
+          "example_error_observed_minus_forecast_ft": -0.7400000000000002
+        }
+      },
+      "antecedent_and_upstream": {
+        "local_antecedent_median_7d_ft": 6.07,
+        "upstream_antecedent_median_7d_ft": 5.53,
+        "local_max_12h_rise_ft_and_end": [
+          2.58,
+          "2024-04-03T09:00:00+00:00"
+        ],
+        "upstream_max_12h_rise_ft_and_end": [
+          0.5500000000000007,
+          "2024-04-02T21:00:00+00:00"
+        ],
+        "upstream_rise_precedes_local": true,
+        "rise_end_lag_hours": 12.0,
+        "local_sampled_fraction": 1.0,
+        "upstream_sampled_fraction": 1.0
+      },
+      "precipitation": [],
+      "event_report_ids": [],
+      "regression_context": null,
+      "cause_status": "unresolved",
+      "warning_status": "unverified",
+      "exclusions": [],
+      "storm_group": "storm-20240403T1600"
+    },
+    "raw_precision_numerator": 2,
+    "raw_review_list": [
+      {
+        "rank": 1,
+        "event": "CIDI4 2019-05-25",
+        "event_id": "CIDI4-20190525T1800-active",
+        "signatures": [
+          "overforecast",
+          "underforecast"
+        ],
+        "shares_query_signature": true
+      },
+      {
+        "rank": 2,
+        "event": "CIDI4 2016-06-15",
+        "event_id": "CIDI4-20160615T1200-quiet",
+        "signatures": [],
+        "shares_query_signature": false
+      },
+      {
+        "rank": 3,
+        "event": "CIDI4 2018-06-14",
+        "event_id": "CIDI4-20180614T1445-active",
+        "signatures": [
+          "overforecast"
+        ],
+        "shares_query_signature": true
+      }
+    ],
+    "relevant_candidates": [
+      "CIDI4-20160925T1200-active",
+      "CIDI4-20180614T1445-active",
+      "CIDI4-20180904T1100-active",
+      "CIDI4-20180923T2000-active",
+      "CIDI4-20190315T1200-active",
+      "CIDI4-20190525T1800-active",
+      "CIDI4-20200623T1730-active"
+    ],
+    "relevant_candidates_by_signature": {
+      "overforecast": [
+        "CIDI4-20160925T1200-active",
+        "CIDI4-20180614T1445-active",
+        "CIDI4-20180904T1100-active",
+        "CIDI4-20180923T2000-active",
+        "CIDI4-20190315T1200-active",
+        "CIDI4-20190525T1800-active",
+        "CIDI4-20200623T1730-active"
+      ],
+      "underforecast": [
+        "CIDI4-20160925T1200-active",
+        "CIDI4-20180904T1100-active",
+        "CIDI4-20180923T2000-active",
+        "CIDI4-20190315T1200-active",
+        "CIDI4-20190525T1800-active",
+        "CIDI4-20200623T1730-active"
+      ]
+    },
+    "matching_fourier_seed_11_review_list": [
+      "CIDI4-20190525T1800-active",
+      "CIDI4-20160615T1200-quiet",
+      "CIDI4-20180614T1445-active"
+    ]
+  }
+]

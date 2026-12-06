@@ -1,0 +1,77 @@
+\newcommand{\Issues}{39,955}
+\newcommand{\Positives}{717}
+\newcommand{\Below}{39,316}
+\newcommand{\BelowPos}{78}
+\newcommand{\EpisodeCount}{3}
+\newcommand{\Outcome}{did not resolve which pool had lower Brier loss}
+\newcommand{\StageLevel}{10.5}
+\newcommand{\Effect}{$ +0.253 \times 10^{-3} $}
+\newcommand{\Bounds}{$ [-0.026,\ +0.682] \times 10^{-3} $}
+\newcommand{\HQBrier}{0.00273}
+\newcommand{\FBrier}{0.00248}
+\newcommand{\AnchorBrier}{0.00127}
+\newcommand{\NoCnotBrier}{0.00213}
+\newcommand{\StageBrier}{0.00209}
+\newcommand{\BelowHQ}{0.00146}
+\newcommand{\BelowFourier}{0.00148}
+\newcommand{\BelowAnchor}{0.00112}
+\newcommand{\BelowEffect}{$ -0.023 \times 10^{-3} $}
+\newcommand{\BelowCI}{$ [-0.112,\ +0.052] \times 10^{-3} $}
+\newcommand{\AnchorFalse}{171}
+\newcommand{\FourierFalse}{244}
+\newcommand{\HQFalse}{266}
+\newcommand{\StageFalse}{68}
+\newcommand{\StageTrue}{37}
+\newcommand{\AnchorTrue}{63}
+\newcommand{\NominalAnchor}{0.00127}
+\newcommand{\LagAnchor}{0.00131}
+\newcommand{\LagCount}{39,923}
+\newcommand{\DailyCount}{1,667}
+\newcommand{\PositiveYear}{2024}
+\newcommand{\SeedPoint}{+0.506, +0.236, +0.038}
+\newcommand{\VerifiedArrays}{45}
+\newcommand{\DevelopmentRows}{%
+Train & 2008--2017 & 70,857 & 1,140\\
+Select & 2018 & 7,786 & 932\\
+Calibrate & 2019--2020 & 14,831 & 538\\
+Test & 2021--2025 & 39,955 & 717\\
+}
+\newcommand{\ScoreRows}{%
+Stage-only logistic & 0.00209 & 0.0077 & 0.984 & 0.00154\\
+Boosted trees & 0.00127 & 0.0060 & 0.987 & 0.00112\\
+Raw patch & 0.00728 & 0.0225 & 0.766 & 0.00339\\
+Fourier patch & 0.00620 & 0.0199 & 0.847 & 0.00275\\
+HQCNN patch & 0.00721 & 0.0228 & 0.807 & 0.00272\\
+No-CNOT patch & 0.00503 & 0.0178 & 0.892 & 0.00251\\
+Raw-patch pool & 0.00275 & 0.0121 & 0.982 & 0.00164\\
+Fourier pool & 0.00248 & 0.0111 & 0.984 & 0.00148\\
+HQCNN pool & 0.00273 & 0.0121 & 0.983 & 0.00146\\
+No-CNOT pool & 0.00213 & 0.0099 & 0.982 & 0.00139\\
+}
+\newcommand{\AlertRows}{%
+Stage-only logistic & 37 & 68 & 3\\
+Boosted trees & 63 & 171 & 3\\
+Raw-patch pool & 63 & 315 & 3\\
+Fourier pool & 63 & 244 & 3\\
+HQCNN pool & 64 & 266 & 3\\
+}
+\newcommand{\EpisodeRows}{%
+2024-05-04 21:30 & 24 & 15.5 & 22.5 & 21.5\\
+2024-05-23 08:45 & 24 & 23.75 & 22.75 & 23.75\\
+2024-06-23 05:45 & 24 & 16.75 & 10.75 & 11.75\\
+}
+\newcommand{\ContrastRows}{%
+Primary, 14 days & +0.253 & [-0.026, +0.682]\\
+Primary, 7 days & +0.253 & [-0.012, +0.606]\\
+Primary, 28 days & +0.253 & [-0.027, +0.683]\\
+Fourier pool $-$ tree anchor & +1.206 & [+0.186, +2.699]\\
+HQCNN pool $-$ tree anchor & +1.459 & [+0.237, +3.308]\\
+HQCNN pool $-$ no-CNOT pool & +0.601 & [+0.086, +1.384]\\
+HQCNN pool $-$ raw-patch pool & -0.023 & [-0.248, +0.259]\\
+HQCNN patch $-$ Fourier patch & +1.010 & [-0.005, +2.654]\\
+}
+\newcommand{\SeedRows}{%
+11 & +0.506 & [-0.002, +1.260]\\
+23 & +0.236 & [-0.030, +0.629]\\
+37 & +0.038 & [-0.238, +0.359]\\
+}

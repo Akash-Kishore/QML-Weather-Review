@@ -1,0 +1,29 @@
+{
+  "stations": {
+    "fort_dodge": {
+      "id": "USGS-05480500", "name": "Des Moines River at Fort Dodge, Iowa", "series": "ca8101189d2f4c34b759e13f5a706b7c", "raw": "raw/fort_dodge",
+      "history_url": "https://streamstats.usgs.gov/gagePages/IA/05480500_stats.pdf", "exclude_utc_days": ["2009-07-14", "2009-07-15"]
+    },
+    "iowa_city": {
+      "id": "USGS-05454500", "name": "Iowa River at Iowa City, Iowa", "series": "e304080d80614c4ba146b4a8b24b4f22", "raw": "raw/iowa_city",
+      "archive": "Cedar Rapids Benchmark/data/iowa_city", "history_url": "https://waterdata.usgs.gov/monitoring-location/USGS-05454500/"
+    }
+  },
+  "usgs": {"endpoint": "https://api.waterdata.usgs.gov/ogcapi/v1/collections", "parameter": "00065", "statistic": "00011", "unit": "ft", "approval": "Approved", "workers": 2, "row_limit": 45000, "metadata_limit": 30, "timeout_seconds": [20, 120], "attempts": 3},
+  "splits": {
+    "train": ["2008-01-01", "2018-01-01"], "adapt": ["2018-01-01", "2020-01-01"],
+    "select": ["2020-01-01", "2020-07-01"], "calibrate": ["2020-07-01", "2021-01-01"], "test": ["2021-01-01", "2026-01-01"]
+  },
+  "windows": {"history_hours": 72, "horizon_hours": 24, "issue_minutes": 60, "adapt_hour_utc": 0, "fraction": 0.95, "max_missing_minutes": 45, "grid_minutes": 15, "candidate_native_minutes": [15, 30, 60], "cadence_majority": 0.80, "cadence_min_intervals": 100},
+  "audit_min_cases": {"train": 10000, "select": 2000, "calibrate": 2000, "test": 10000},
+  "seeds": [11, 23, 37], "budgets": [32, 128, 384],
+  "backend": {"device": "cpu", "float": "float32", "circuit": "complex64", "score": "float64", "intra_threads": 2, "interop_threads": 1, "blas_threads": 1, "batch_inference": 512},
+  "base": {"updates": 600, "batch": 128, "lr": 0.003, "weight_decay": 0.0001, "clip": 1.0},
+  "adapter": {"updates": 250, "batch": 128, "lr": 0.02, "basis_seed": 31415, "bq_scales": [0.01, 0.03, 0.1], "angle_init": [-0.1, 0.1], "classical_scale": 1.0, "ridge_grid": [0.0, 0.01, 0.1]},
+  "calibration": {"log_bounds": [-2, 2], "xatol": 1e-9, "central_coverage": 0.8},
+  "statistics": {"primary_budget": 128, "reference_budget": 384, "margin_nats": null, "primary_block_days": 14, "sensitivity_days": [7, 28], "draws": 5000, "seed": 78431, "alpha": 0.05},
+  "tolerances": {"equivalence_raw_abs": 0.00001, "basis_abs": 0.000001, "jacobian_abs": 0.000000001, "roundtrip_abs": 0.00000000001, "replay_abs": 0.000001},
+  "storage": {"c_project_cap_bytes": 10000000000, "d_project_cap_bytes": 50000000000, "project_d_start_bytes": 609848222, "known_project_c_start_bytes": 13988, "projected_new_bytes": 536870912, "start_c_free_bytes": 26565705728, "start_d_free_bytes": 253950877696},
+  "paths": {"derived": "derived", "frozen": "frozen", "results": "results", "replay": "replay", "manuscript": "manuscript", "deliverables": "deliverables", "temporary": "work", "prior_project": "Cedar Rapids Benchmark"},
+  "timing": {"start_utc": "2026-12-05T02:13:00Z", "limit_hours": 8, "audit_hours": 1}
+}

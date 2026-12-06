@@ -1,0 +1,244 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A Parameter-Matched Test of Four-Qubit and Fourier Feature Maps for 24-Hour River-Stage Forecasting},pdfauthor={Akash Kishore}}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\graphicspath{{./}}
+\input{numbers.tex}
+\input{proposal_numbers.tex}
+\input{metrics_rows.tex}
+\input{sensitivity_rows.tex}
+\input{shot_rows.tex}
+\input{ablation_rows.tex}
+\title{A Parameter-Matched Test of Four-Qubit and Fourier Feature Maps for 24-Hour River-Stage Forecasting}
+\author{Akash Kishore}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Forecasting the next day's maximum river stage provides a narrow test of whether a quantum feature map adds predictive value. We compared an ideal four-qubit circuit with a trainable Fourier map in historical hindcasts at Cedar Rapids and Iowa City. Each map had 25 fitted parameters including its regression head, shared four lagged stage inputs, and used the same tuning grid. The forecast target was the maximum recorded stage strictly after issuance through 24 hours later. Models were trained through 2017, calibrated in 2020, and evaluated on 2021--2025 observations. Hyperparameters were selected at Cedar Rapids and carried to Iowa City, where weights were refitted locally. Across \CedarTest{} and \IowaTest{} eligible hourly issues, the circuit had higher mean absolute error than the Fourier map by \CedarDelta{} ft (95\% moving-block interval \CedarLower{} to \CedarUpper{}) and \IowaDelta{} ft (\IowaLower{} to \IowaUpper{}), respectively. At Iowa City, current-stage persistence had the lowest mean absolute error overall. The comparative result persisted under daily thinning, one hour of observation delay, and equal optimizer update counts. Removing the circuit's CNOT gates increased error at both sites, while finite-shot inference further increased error relative to ideal inference. \PilotAbstract{} The results favor retaining classical controls when testing quantum models for hydrologic forecasting.
+\end{abstract}
+
+\section{Introduction}
+
+A next-day river-stage forecast can inform when to look more closely at a rising river. A forecast at one gage still addresses a narrower question than predicting inundation or estimating flood impacts. It also presents a demanding baseline problem. Consecutive stage observations are highly dependent, and a method that retains the current level can be competitive when the river is changing slowly. Hydrologic forecast comparisons are sensitive to the choice of reference \citep{pappenberger2015}. Large-sample rainfall--runoff and flood studies have established the value of trained classical models in other settings \citep{kratzert2018,nearing2024}. Their discharge targets, forcing inputs, and validation regimes differ from the local stage-only task studied here.
+
+A hydrologic application can motivate a quantum architecture without identifying its contribution to prediction. For example, the Wupper River Quantum-Train study reports fewer fitted parameters for a quantum-assisted LSTM and higher error for both of its reported continuous scores \citep{lin2024}. In a separate wind-downscaling study, some quantum--classical variants improved average validation scores, while the classical comparator led on the four reported mean metrics in a later-period stress test \citep{wang2026}. These studies motivate matched comparisons with time held out from development. We use the earlier work as context because the tasks, models, and error scales differ.
+
+We test a specific question: given four stage predictors and 25 fitted parameters, how does an ideal four-qubit feature map compare with a trainable Fourier feature map in forecasting the 24-hour maximum observed stage? Fourier functions provide a natural control for periodic angle encodings \citep{schuld2021}. The study varies the feature map while holding the input variables, output width, fitted parameter count, regression head, training loss, and hyperparameter search grid fixed. The two representations still have distinct function classes. Alongside that contrast, current-stage persistence, the trailing maximum, ridge regression, and gradient boosting establish the practical error scale. We repeat the procedure at a second station with hyperparameters determined entirely at the first station.
+
+\section{Data and forecasting task}
+
+\subsection{Observations and screening}
+
+We obtained USGS continuous gage height (parameter 00065, feet) for Cedar River at Cedar Rapids (05464500) and Iowa River at Iowa City (05454500) for January 2008 through December 2025 \citep{usgsapi,usgscedar,usgsiowa}. Iowa City provides a second river in the same region, with flow regulated by Coralville Lake. We archived the provider's returned rows, including approvals, qualifiers and modification timestamps. We retained finite, approved, unqualified readings on the working grid. We specified the 15-minute grid at Cedar Rapids. After inspecting cadence at Iowa City, we specified a fixed 30-minute grid that also covers the early half-hour record. Later quarter-hour observations between half-hour grid points were omitted from the primary Iowa City series. A separate diagnostic adds those measurements back to the test target.
+
+\begin{table}[!htbp]
+\centering
+\caption{Archive counts and eligible forecast issues. Iowa City's selection period remained unused for fitting and hyperparameter selection. Grid slots span the requested calendar dates whether observed or missing.}
+\label{tab:data}
+\small
+\begin{tabular}{lrr}
+\toprule
+ & Cedar Rapids & Iowa City \\
+\midrule
+Grid interval (minutes) & 15 & 30 \\
+Source rows & \CedarRaw & \IowaRaw \\
+Rows outside working grid & \CedarOffGrid & \IowaOffGrid \\
+Valid grid slots & \CedarValid & \IowaValid \\
+Expected grid slots & \CedarExpected & \IowaExpected \\
+Eligible training issues, 2008--2017 & \CedarTrain & \IowaTrain \\
+Eligible selection issues, 2018--2019 & \CedarSelect & \IowaSelect \\
+Eligible calibration issues, 2020 & \CedarCal & \IowaCal \\
+Eligible test issues, 2021--2025 & \CedarTest & \IowaTest \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{data_coverage.pdf}
+\caption{Annual completeness on each station's working grid. The calendar bands show the data partitions. Cedar Rapids has incomplete coverage early in 2008. The counts of eligible forecasts are lower than raw coverage alone would imply because each forecast requires compatible input and outcome windows.}
+\label{fig:coverage}
+\end{figure}
+
+\subsection{Forecast issuance and inclusion}
+
+At each whole UTC hour \(t\), the verifying outcome is
+\[
+ y_t = \max_{t<s\leq t+24\,\mathrm{h}} H(s),
+\]
+over retained gage readings. This target is the sampled maximum over a future window. The four inputs are \(H(t)\), \(H(t)-H(t-6\,\mathrm{h})\), \(H(t)-H(t-24\,\mathrm{h})\), and the maximum over the preceding 72 hours through \(t\) minus \(H(t)\). The inclusion rule requires all three individual readings, at least 95\% of scheduled readings in each of the 24- and 72-hour input windows, at least 95\% of scheduled outcome readings, and the outcome endpoint. The outcome criterion amounts to 92 of 96 scheduled readings at Cedar Rapids and 46 of 48 at Iowa City. Each window permits at most 45 minutes of consecutive missing scheduled observations. We use a common issue set for all models and leave gaps unfilled.
+
+Targets crossing a partition boundary are excluded. Lagged observations from before a boundary can feed later issues because their timestamps precede the issue. The evaluation uses the retrospective approved archive. Modification timestamps do not reconstruct the observation vintages or receipt delays that would have been known at issue time. Consequently, the experiment measures hindcast skill using timestamp-available information from the current archive.
+
+\section{Models and evaluation}
+
+\subsection{A common residual forecasting model}
+
+The persistence references predict the current stage and the preceding 24-hour maximum. All fitted methods predict \(y_t-H(t)\) and then add the issue-stage. Ridge and histogram gradient boosting provide linear and nonlinear references using the same four features. We center and scale the four inputs on training data and use the hyperbolic tangent of the resulting values for both feature maps. Both feature-map regressors share an affine head from eight features to a scalar. We train on centered, scaled residuals and convert predictions to feet before scoring.
+
+The Fourier map projects a bounded input \(u\in[-1,1]^4\) through a trainable \(4\times4\) matrix \(A\). Its output is the concatenation \([\sin(\pi Au),\cos(\pi Au)]\) with componentwise trigonometric functions. The sixteen entries in \(A\) and nine head parameters give 25 fitted parameters.
+
+For the four-qubit map, let \(E(u)=\bigotimes_{j=1}^{4}R_y(\pi u_j)\). Each of two blocks applies \(E(u)\), then independent trainable \(R_z\) and \(R_y\) rotations on each qubit, then controlled-NOT gates in order \(1\to2,\;3\to4,\;2\to3,\;4\to1\). The initial state is \(\lvert0000\rangle\). The outputs are the real expectation values of \(X_j\) and \(Z_j\) for \(j=1,\ldots,4\) on the final state. The circuit fits 16 rotation angles and the shared form of nine-parameter affine head. This implementation computes all 16 complex amplitudes and differentiates the simulator on a CPU.
+
+\subsection{Selection and calibration}
+
+For ridge we searched penalties \(0.01,1,100\). For boosting we crossed 15 and 31 maximum leaf nodes with 100 and 200 iterations. We disabled internal early stopping. Both feature maps used Adam with 192 randomly sampled training issues per update and Huber loss on standardized residuals with transition at one. The two learning rates were 0.003 and 0.01. Validation compared checkpoints at 300, 600, 900, and 1,200 updates across the same two seeds (11 and 23). We retained the minimum average validation MAE for each map. The selected settings at Cedar Rapids were ridge \(\alpha=0.01\), boosting with 15 maximum leaves and 100 iterations, Fourier at 0.01 and 600 updates, and the circuit at 0.01 and 1,200 updates. We fit each selected map using seeds 11, 23, 37, 53, and 71, pairing the initialization seed and batch sequence across maps. All Iowa City settings came from Cedar Rapids, with local weights and normalization fitted to Iowa City training data.
+
+To assess probabilistic performance with a common procedure, we compute the 0.1, 0.5, and 0.9 empirical quantiles of 2020 forecast residuals for each fitted predictor. Adding these offsets to later point forecasts defines an 80\% interval and associated median. MAE and RMSE are computed on the original point predictions. Weighted interval score (WIS), central coverage, and interval width use the shifted quantiles \citep{bracher2021}. A single set of residual shifts provides marginal calibration. Its quality can change with season, stage, and time period.
+
+\subsection{Paired inference and robustness checks}
+
+The primary statistic is the mean, across forecast issues and seed pairs, of the difference between circuit and Fourier absolute error. Positive values favor Fourier. We sample overlapping blocks of UTC days with replacement and recompute the ratio of summed loss differences to the number of retained issues. The main interval uses 14-day blocks and 3,000 bootstrap draws, with 7 and 28 days as sensitivities \citep{kuensch1989}. These intervals characterize temporal sampling variability at a site conditional on the fitted seed set. We report seed-level contrasts separately. Averaging scores across seeds preserves each seed's forecast, while averaging predictions would define a different forecasting system.
+
+We additionally score by calendar year, at 00:00 UTC only, on high-stage windows above a training-derived cutoff (the 90th percentile, with ties included), and under approximately 90\% and 98\% outcome completeness. We group high-stage issues into episodes separated by more than 48 hours. The one-hour latency sensitivity uses only readings through \(t-1\) hour while retaining the original target window, fitted weights, and a common issue intersection. At Iowa City, a further diagnostic restores available quarter-hour readings to the outcome and keeps the 30-minute-input predictions frozen.
+
+For finite-shot sensitivity, we sample full four-qubit outcomes jointly in the \(X\) and \(Z\) measurement bases with 128, 256, or 512 shots per basis at 00:00 UTC. We keep the exact-trained circuit and head weights fixed. Two exploratory comparisons were specified after scoring the Cedar Rapids primary result. We refit Fourier with the circuit's 1,200-update budget and omit all CNOTs from the circuit in a separate refit while retaining its nominal parameter count and optimization settings.
+
+\subsection{Implementation checks}
+
+For each station we compared 64 randomly selected windows with direct timestamp-indexed calculations. Perturbing future readings altered the target and left the issue-time features invariant. We tested boundary purges and verified the station, parameter, unit, and checksums for downloaded files. The circuit's amplitudes and expectations agreed with a separate dense-matrix implementation to within \(6\times10^{-16}\) on five double-precision inputs. Automatic derivatives agreed with central finite differences within \(3\times10^{-11}\) in the diagnostic objective. The circuit and Fourier models have 25 trainable entries each. The analysis bundle includes code, fitted feature-map weights, and forecasts with their issue timestamps.
+
+\section{Results}
+
+\subsection{The Fourier comparator leads the circuit at both gages}
+
+Fourier yielded the lowest MAE at Cedar Rapids (\CedarFourierMAE{} ft), followed by histogram gradient boosting and the circuit (\CedarQuantumMAE{} ft). The paired circuit-minus-Fourier difference was \CedarDelta{} ft, a \CedarRel\% increase relative to Fourier. The 14-day interval extended from \CedarLower{} to \CedarUpper{} ft, and every matched seed pair favored Fourier. The resulting error gap is small on the scale of river stage. A threshold for operationally meaningful differences was outside the study design.
+
+At Iowa City the circuit's MAE exceeded Fourier's by \IowaDelta{} ft (\IowaRel\%), with a 14-day interval from \IowaLower{} to \IowaUpper{} ft. Four of the five seed pairs favored Fourier. Current-stage persistence had the lowest overall MAE, \IowaPersistenceMAE{} ft, while Fourier had the lowest RMSE among the tested models. This distinction matters for interpreting the local forecast: gains at some larger errors can coexist with higher average absolute error than an extremely simple reference. Table~\ref{tab:metrics} separates the metrics.
+
+\begin{table}[!htbp]
+\centering
+\caption{Held-out forecast scores. Errors, WIS and interval width are in feet. Coverage is the percentage of verifying values inside the nominal 80\% interval. Each feature-map score averages the corresponding scores of five fits.}
+\label{tab:metrics}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Site & Forecast & MAE & RMSE & WIS & Coverage (\%) & Width \\
+\midrule
+\metricsrows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.96\linewidth]{paired_contrast.pdf}
+\caption{Paired circuit-minus-Fourier MAE and moving-block 95\% intervals. The filled markers show the primary 14-day calculation. Each interval draws on the same corresponding site-specific held-out issue set.}
+\label{fig:contrast}
+\end{figure}
+
+\subsection{Sensitivity to calendar year, high stages, and sampling}
+
+The circuit's mean error exceeded Fourier's in each test year at both stations (Fig.~\ref{fig:annual}). Daily thinning retained \CedarDaily{} Cedar Rapids and \IowaDaily{} Iowa City issues and preserved the direction of the matched comparison. It also persisted after applying each completeness rule or using one-hour-delayed observations (Table~\ref{tab:sensitivity}). At Iowa City, restoring observed quarter-hour readings changed \IowaExtraPeakN{} of \IowaTest{} verifying peaks. The average target increase was \IowaExtraMean{} ft, the largest was \IowaExtraMax{} ft, and the paired MAE difference was \IowaExtraDelta{} ft using the original forecasts.
+
+The high-stage cutoffs were \CedarHighFt{} ft at Cedar Rapids and \IowaHighFt{} ft at Iowa City. Fourier had lower conditional MAE than the circuit at both sites. The \CedarHighN{} high-stage issues at Cedar Rapids span \CedarEpisodes{} separated episodes. At Iowa City the \IowaHighN{} exceedance issues span just \IowaEpisodes{} episodes. The latter is a narrow test of large stages, despite the number of hourly observations. We therefore interpret the high-stage rankings as descriptive.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{annual_errors.pdf}
+\caption{Calendar-year MAE for the two matched feature maps and current-stage persistence. All models at a station and year were evaluated on the same eligible issues. The year-to-year variation is material relative to the primary average difference.}
+\label{fig:annual}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Sensitivity MAE in feet on common eligible issues. The delayed and undelayed comparisons are paired on the same intersection. The high-stage group is defined by observed outcomes and describes conditional performance.}
+\label{tab:sensitivity}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Site & Comparison set & Issues & Persistence & Fourier & Circuit \\
+\midrule
+\sensitivityrows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Interval forecasts, shot sensitivity, and fitted-budget controls}
+
+Fourier had the lowest WIS at Cedar Rapids and the narrowest mean interval among the feature maps. At Iowa City, persistence had the lowest WIS and the two feature-map interval forecasts both covered about 89\% of test outcomes at a nominal 80\%. Broad marginal coverage is compatible with limited sharpness and calibration drift. The calibration fits do not establish conditional coverage during high stage or flood events.
+
+At each simulated shot budget, finite-shot MAE was higher than the corresponding ideal MAE on the once-daily issues (Table~\ref{tab:shots}). Increasing the sample size decreased the mean absolute perturbation in predictions at both sites. In the separate equal-update diagnostic, Fourier retained its lower MAE at 1,200 updates (Table~\ref{tab:ablation}). Removing the CNOTs increased MAE relative to the original circuit at both sites. The intervention changes the circuit's representation beyond its parameter count. It supports the use of a circuit-structure control in future comparisons.
+
+\begin{table}[!htbp]
+\centering
+\caption{Inference-only shot sensitivity. The ideal and sampled forecasts share the same exact-trained weights and are scored on the same 00:00 UTC issues. All error columns use feet.}
+\label{tab:shots}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Site & Shots/basis & Ideal MAE & Sampled MAE & Mean absolute change \\
+\midrule
+\shotrows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Exploratory refits. Each row compares the indicated variant with the original 1,200-update circuit; a negative difference favors the variant. Intervals use 14-day blocks.}
+\label{tab:ablation}
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Site & Variant & MAE (ft) & Difference (ft) & 95\% interval (ft) \\
+\midrule
+\ablationrows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\input{proposal_section.tex}
+
+\section{Discussion}
+
+This comparison requires the two feature maps to explain the same held-out observations with the same short stage history. Across both stations, Fourier had a modest average MAE advantage over the ideal circuit. The result is consistent under changes in bootstrap block length, the issue schedule, completeness, and observation delay. It persisted with an equal number of optimization updates. Yet both feature maps lost to current-stage persistence on Iowa City's overall MAE. Including this reference guards against mistaking a win within a narrow architecture comparison for a gain over a usable local benchmark.
+
+The experiment controls the number of fitted values and the search grid. It leaves the functional form, frequency spectrum, effective flexibility, optimization geometry, and cost distinct. The CNOT ablation changes the output functions of the circuit, so the resulting change in MAE cannot quantify entanglement as an isolated causal factor. The exact simulator and the inference-only shot check isolate two idealized settings. Device noise, transpilation, queue time, and hardware training all fall outside these observations.
+
+The GRU follow-up moves the comparison from point error to a fitted predictive density. The four-feature retention gate is a separate question from the fit of the quantum circuit. The frozen-head experiment confirms the feasibility of materializing the four-angle adapter and exposes the importance of the linear controls: improvement over the unadapted head does not establish an advantage over classical adaptation. The 600-update budget and three seeds make this a local diagnostic of the proposed architecture.
+
+Several features of the data limit the interpretation. The same-time gage reading is a particularly informative anchor, and we restrict inputs to local stage history. Issue hours share verifying observations, and forecasts within an episode share much of the same river behavior. The moving-block intervals allow for some local dependence, with assumptions that become less credible under strong shifts between years. The replication fits fresh weights at a second gage using the first site's selected settings. The rivers share a region and test calendar, and two local fits cannot establish broad geographic generalization. Iowa City's high-stage diagnostics draw on only two episodes. A prospective operational evaluation would also need original data vintages, forecast latency records, and comparisons with an operational system at matched issuance times. The study evaluates gage height as a point hazard indicator. Consequences depend on inundation, exposure and vulnerability, which require separate models and data.
+
+\section{Conclusion}
+
+At Cedar Rapids and Iowa City, a 25-parameter Fourier feature map yielded lower average absolute error than a 25-parameter ideal four-qubit map on a retrospective 24-hour maximum-stage forecast. A persistence forecast led on MAE at Iowa City. These results support testing quantum feature maps alongside task-relevant classical comparators and reporting error differences at the level of the forecast target. They provide a reproducible point of comparison for more extensive evaluations across basins and observation regimes.
+
+\section*{Data, code, and disclosure}
+
+The source observations are publicly available from the USGS Water Data APIs \citep{usgsapi}. Retrieval manifests record the station, time series, query window, and data checksum. The accompanying analysis bundle contains the scripts, fixed analysis specifications, fitted feature-map weights, and scored predictions. The quantum calculations used ideal statevectors or simulated measurement shots. Generative AI assisted with code development, execution, analysis, manuscript drafting, and editing.
+
+\begin{thebibliography}{12}
+\bibitem[Bracher et~al.(2021)]{bracher2021}
+Bracher J, Ray EL, Gneiting T, Reich NG (2021). Evaluating epidemic forecasts in an interval format. \emph{PLoS Computational Biology} 17, e1008618. \url{https://doi.org/10.1371/journal.pcbi.1008618}.
+\bibitem[Kratzert et~al.(2018)]{kratzert2018}
+Kratzert F, Klotz D, Brenner C, Schulz K, Herrnegger M (2018). Rainfall--runoff modelling using Long Short-Term Memory (LSTM) networks. \emph{Hydrology and Earth System Sciences} 22, 6005--6022. \url{https://doi.org/10.5194/hess-22-6005-2018}.
+\bibitem[K\"unsch(1989)]{kuensch1989}
+K\"unsch HR (1989). The jackknife and the bootstrap for general stationary observations. \emph{Annals of Statistics} 17, 1217--1241. \url{https://doi.org/10.1214/aos/1176347265}.
+\bibitem[Lin et~al.(2024)]{lin2024}
+Lin C-HA, Liu C-Y, Chen K-C (2024). Quantum-Train long short-term memory: Application on flood prediction problem. \emph{IEEE International Conference on Quantum Computing and Engineering}, vol.\ 2, 268--273. \url{https://doi.org/10.1109/QCE60285.2024.10290}. The descriptive comparison uses the accessible preprint, \url{https://arxiv.org/abs/2407.08617}.
+\bibitem[Nearing et~al.(2024)]{nearing2024}
+Nearing G, Cohen D, Dube V, et al.\ (2024). Global prediction of extreme floods in ungauged watersheds. \emph{Nature} 627, 559--563. \url{https://doi.org/10.1038/s41586-024-07145-1}.
+\bibitem[Pappenberger et~al.(2015)]{pappenberger2015}
+Pappenberger F, Ramos M-H, Cloke HL, et al.\ (2015). How do I know if my forecasts are better? Using benchmarks in hydrological ensemble prediction. \emph{Journal of Hydrology} 522, 697--713. \url{https://doi.org/10.1016/j.jhydrol.2015.01.024}.
+\bibitem[Schuld et~al.(2021)]{schuld2021}
+Schuld M, Sweke R, Meyer JJ (2021). Effect of data encoding on the expressive power of variational quantum-machine-learning models. \emph{Physical Review A} 103, 032430. \url{https://doi.org/10.1103/PhysRevA.103.032430}.
+\bibitem[U.S. Geological Survey(2026a)]{usgsapi}
+U.S. Geological Survey (2026a). USGS Water Data APIs, OGC API version 1, continuous observations. \url{https://api.waterdata.usgs.gov/docs/ogcapi}.
+\bibitem[U.S. Geological Survey(2026b)]{usgscedar}
+U.S. Geological Survey (2026b). Cedar River at Cedar Rapids, Iowa. Monitoring location USGS-05464500. \url{https://waterdata.usgs.gov/monitoring-location/USGS-05464500/}.
+\bibitem[U.S. Geological Survey(2026c)]{usgsiowa}
+U.S. Geological Survey (2026c). Iowa River at Iowa City, Iowa. Monitoring location USGS-05454500. \url{https://waterdata.usgs.gov/monitoring-location/USGS-05454500/}. Regulation history: \url{https://waterdata.usgs.gov/nwis/uv?legacy=1&site_no=05454500}.
+\bibitem[Wang et~al.(2026)]{wang2026}
+Wang R, Pasetto E, Delilbasic A, Riedel M, Michielsen K, Cavallaro G (2026). Hybrid quantum-classical corrective diffusion modeling for meteorological downscaling. arXiv:2605.23403 [preprint]. \url{https://arxiv.org/abs/2605.23403}.
+\end{thebibliography}
+\end{document}
