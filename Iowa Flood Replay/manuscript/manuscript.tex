@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.35em}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\floatpagefraction}{0.74}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\textfraction}{0.07}
+\raggedbottom
+\input{numbers.tex}
+\title{Quantum machine learning for weather hazards\\ A decade of evidence and a river-flood replay}
+\author{Akash Kishore}
+\date{}
+\hypersetup{pdftitle={Quantum machine learning for weather hazards: A decade of evidence and a river-flood replay},pdfauthor={Akash Kishore}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We critically review work from 2017 through December 2026 on quantum methods for weather, climate processes and hydrometeorological hazards. We distinguish physical feasibility, forecasting skill, execution cost and actionable warnings. We then propose a local river-flood forecast service with a calibrated classical anchor and an optional hybrid quantum--classical temporal convolution (HQCNN) branch. We implemented a causal replay of the June 2024 Iowa flood at Fort Dodge and stressed the same frozen forecasters with delayed, missing and perturbed telemetry. The evaluation also used the broader 2021--2025 test archive and ideal finite-shot simulation. Boosted trees achieved a full-test Brier score of \CleanTree{}, compared with \CleanFourier{} for the matched Fourier pool and \CleanQuantum{} for the HQCNN pool. The paired HQCNN-minus-Fourier interval spanned zero. At the primary workload cutoff, the June event was flagged \JuneTree{} and \JuneQuantum{} hours before the observed minor-stage onset by the tree and HQCNN pool, respectively. Across all test issues below minor stage, those models issued \FalseTree{} and \FalseQuantum{} false flags. Median local CPU decision times were \WallTree{} and \WallQuantum{} ms. These results constrain the deployment proposal and motivate a prospective, geographically independent test with as-issued forcings and a measured resource budget.
+\end{abstract}
+
+\part{Critical review, 2017--2026}
+\input{review.tex}
+\clearpage
+\part{Forecast service proposal and historical evaluation}
+\input{proposal.tex}
+\input{references.tex}
+\end{document}

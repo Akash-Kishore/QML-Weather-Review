@@ -1,0 +1,163 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,booktabs,graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.35em}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\input{results.tex}
+\input{prior_numbers.tex}
+\title{Hybrid quantum--classical temporal filters for river flood forecasting\texorpdfstring{\\}{ } A focused review, local hindcast and deployment proposal}
+\author{Akash Kishore}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We review three lines of evidence relevant to short-horizon river flood forecasting and propose a local probabilistic layer for existing forecast workflows. A classical gage model anchors the forecast, while a hybrid quantum--classical convolutional neural network (HQCNN) branch applies a shared four-qubit filter to successive patches of the recent hydrograph. We tested the simulated branch against a matched-width Fourier filter, a CNOT-free circuit and classical controls on \Issues{} hourly hindcasts of next-24-hour minor-stage exceedance at Fort Dodge, Iowa. HQCNN minus Fourier pool Brier loss was \Effect{} (paired 14-day moving-block 95\% interval \Bounds{}). The boosted-tree anchor alone had the lowest observed Brier loss (\AnchorBrier{}). All three detected the \EpisodeCount{} eligible observed onsets in a review-flag replay, with variable first-flag lead times. All positive forecasts came from \PositiveYear{}. The proposal gives the circuit branch a defined entry criterion and retains the classical system when added skill is unestablished. A separate inundation and exposure interface requires geographic and impact validation.
+\end{abstract}
+
+\section{Three questions for the evidence}
+
+\textbf{What would the proposed model add to present practice?}
+Nearing et al. evaluated an operational machine-learning system for daily streamflow and return-period floods in ungaged basins against the Copernicus Global Flood Awareness System \citep[Methods and Fig.~1]{nearing}. This establishes a relevant classical precedent for generalization across basins. Its endpoint and comparison differ from a next-day local threshold at an instrumented site. In the United States, the National Weather Service's National Water Prediction Service (NWPS) already provides official forecasts, model streamflow, observations and flood information \citep{nwps}. The proposed layer estimates a secondary local probability with a documented input history and can be evaluated alongside those products using archived issue-time forecasts. The study adopts a specific position: value should be judged by whether the additional model improves a probability or an event-review decision on the same information, time window and threshold.
+
+\textbf{What does a quantum feature map add?}
+Henderson et al. applied shared circuit transformations to local image patches in an image-classification experiment \citep{henderson}. The transferable idea is locality and weight sharing. A rising sequence of gage measurements has temporal order, so the experimental branch applies the same circuit to equal-duration hydrograph patches and passes the patch order to a classical head. Schuld et al. showed how encoding gates determine the accessible frequencies of a circuit model's Fourier representation \citep{schuld}. That result motivates a Fourier control for the proposed encoding test. A CNOT-free control isolates the effect of removing those gates in the specified architecture. Neither control assumes that its feature functions span the complete circuit feature space.
+
+\textbf{Does a smaller quantum representation improve the forecast or the workflow?}
+Lin et al. reported fewer fitted parameters for a quantum-trained LSTM on the Wupper, alongside larger point errors than the classical LSTM in the reported water-level comparison \citep[Secs. III-A--B]{lin}. They also reported threshold-classification outcomes. Their approach generates model weights during training, which differs from using data-dependent circuit features at issuance. Our earlier Fort Dodge adapter experiment tested a four-angle training-only update. At 128 adaptation labels its NLL exceeded the validation-selected classical B8 adapter by \PrimaryEffect{} nats per issue (paired 95\% interval \PrimaryInterval{}). At Cedar Rapids, a four-feature compressed head exceeded the validation tolerance with a loss gap of \PilotGate{} nats against an allowed \PilotTolerance{} nats. In a later exploratory diagnostic run outside that gate, the quantum head had higher NLL than its matched classical map by \PilotAEffect{} nats (\PilotAInterval{}). The companion bundle contains the underlying results. These findings motivate retaining the stage predictor as an independent path and examining incremental probability skill. This targeted narrative review covers work that directly motivates a component or comparator and makes no estimate of the prevalence of successful quantum applications.
+
+\section{Retrospective prototype}
+\subsection{Target and information boundary}
+Let $H_t$ be recorded gage height in feet at issuance time $t$ and $M_t$ the maximum valid observation on $(t,t+24\,\mathrm{h}]$. The prototype predicts $P(M_t\geq \StageLevel\,\mathrm{ft}\mid \mathcal I_t)$ hourly at USGS 05480500, Des Moines River at Fort Dodge \citep{usgs}. The threshold is the NWS forecast-point table's minor flood stage, applied consistently over this archive \citep{threshold}. The input $\mathcal I_t$ contains the 73 exact hourly gage readings from $t-72$ h to $t$ and sine/cosine pairs for UTC hour and fractional UTC year. The analysis uses final approved stage records, with no original receipt time information. The target uses the audited native measurement cadence and requires at least 95\% of expected readings, a reading at $t+24$ h and no missing run longer than 45 minutes. The source archive's cadence, transient relocation guard and exclusions follow the existing Fort Dodge audit. Each issue's outcome window stays within its partition.
+
+We checked temporal partitions for both classes before fitting. The initial 2020 development allocation contained no positive minor-stage labels. We used the preceding years for selection and calibration as in Table~\ref{tab:splits}, preserving the fit and test periods, and recorded the change before fitting. The 2021--2025 cohort had previously been used to study a different continuous-density endpoint at this gage. The new binary analysis is retrospective and exploratory.
+
+\begin{table}[htbp]
+\centering
+\caption{Eligible hourly issue windows and binary exceedance labels by use. Each positive is an issue whose next-24-hour observed maximum reached minor stage.}
+\label{tab:splits}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Use & UTC years & Issues & Positive labels\\
+\midrule
+\DevelopmentRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Classical anchor and temporal patch filter}
+The anchor is a histogram gradient-boosted classifier using current stage, changes over 1, 3, 6, 12, 24, 48 and 72 hours, trailing maxima over 6, 12, 24, 48 and 72 hours, and the calendar terms. A logistic reference uses current stage and the same calendar terms. The anchor's discrete tree-size choices and the logistic regularization choices were selected by pre-calibration Brier score on 2018 data. Configuration and selected values are in the accompanying files.
+
+Each patch branch divides the history into six 12-hour intervals, each including both endpoint readings. For each patch, the input vector contains its last stage, total change, second-half change minus first-half change, and stage range. These coordinates represent level, net direction, change in the direction or strength of movement, and within-window excursion. We center and scale each coordinate using the training median and interquartile range (with a 0.01-ft scale floor) and apply $\tanh$. The raw-patch classifier uses these coordinates and calendar terms. Three additional branches append eight transformed features per patch.
+
+For the HQCNN branch, each patch starts in $\lvert 0000\rangle$. Each of two blocks applies $R_y(\pi x_j)$ to qubit $j$, then fixed $R_z$ and $R_y$ rotations, followed by CNOTs on directed edges $(1,2),(3,4),(2,3),(4,1)$ in that order. The eight readouts are the single-qubit $X$ and $Z$ expectations. Circuit rotations are drawn once per seed and held fixed across patches and throughout fitting. The no-CNOT variant uses the same angles with the two blocks' CNOTs removed. The Fourier control applies four fixed affine projections and appends their sines and cosines. Quantum, no-CNOT and Fourier heads use the same number of fitted coefficients, same three map seeds and the same regularization grid. The 24 raw coordinates, four calendar features and 48 transformed features enter each of the three augmented heads in a common ordered layout. A logistic head fits the mapping from these features to a binary probability. The repeated local operation supplies the convolutional weight sharing, and the readout is classical.
+
+For each frozen head, including the tree and stage-only references, we fit a monotone logistic recalibration of the raw probability on 2019--2020 by minimizing binary log loss. Map-branch predictions average the three recalibrated outputs. Equal-weight pooling provides a controlled addition test with $p_{\mathrm{pool}}=(p_{\mathrm{tree}}+p_{\mathrm{patch}})/2$ (Fig.~\ref{fig:pipeline}). The weights are fixed by design. Calibration is evaluated on the resulting held-out probabilities. This is a local probability combination motivated by probabilistic postprocessing, an established component of ensemble forecasting \citep{emos}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{pipeline.pdf}
+\caption{Implemented local probability workflow. Each patch variant uses the same hydrograph windows and the same tree probability in its pool. Review flags are derived from the probability in a retrospective workload illustration.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Evaluation and review-flag replay}
+The primary score difference is HQCNN pool minus Fourier pool for binary Brier loss $(p-y)^2$. Lower values are better. Binary log loss and average precision are secondary. Brier and log losses are proper probability scores \citep[Sec.~3]{gneiting}. We resample consecutive 14-day UTC calendar blocks of paired issue losses and weight by eligible issue counts \citep{kunsch}. The 95\% interval uses 5,000 draws. Sensitivities use 7- and 28-day blocks, one issue per day at 00:00 UTC, issues below minor stage at issuance, and a simulated uniform one-hour observation lag. For the lag test, both nominal and delayed forecasts use the same issues with complete lagged histories, unchanged fitted models, and the original outcomes. The resulting temporal intervals condition on the gage, archive, period and fitted maps.
+
+For a review workload illustration, each model's cutoff is set from the calibration period to flag at most 2\% of issued forecasts whose observed stage is below minor stage. We count true and false flags on below-stage test issues. We also audit observed threshold crossings preceded by 24 hours of complete below-stage native observations and at least one eligible forecast in the preceding 24 hours. Detection means at least one flag in that pre-crossing window. Lead time is measured from the earliest flagged issue to the observed onset, because the binary model supplies no predicted onset time. The cutoffs represent a workload scenario for review by an analyst. They do not use operational costs or official warning criteria.
+
+\section{What the experiments show}
+\subsection{Forecast probability and branch contribution}
+On the common test cohort, the HQCNN pool scored \HQBrier{} and the Fourier pool \FBrier{} in Brier loss (Table~\ref{tab:scores}). The primary difference was \Effect{} (95\% interval \Bounds{}). The means favored Fourier and the interval includes zero at all three tested temporal block lengths (Table~\ref{tab:effects}). Per-map-seed point differences were \SeedPoint{} in units of $10^{-3}$ for seeds 11, 23 and 37. The CNOT-free pool had lower Brier loss than the HQCNN pool in this test. Removing CNOTs changes the feature functions exposed to the fitted head. The result is specific to the chosen encoding and estimator.
+
+The tree anchor achieved the lowest observed loss on hourly and below-stage issue sets. Its hourly Brier loss was \AnchorBrier{} versus \StageBrier{} for the simpler stage logistic reference. Each patch pool degraded hourly Brier score relative to the anchor. The descriptive paired intervals for the HQCNN and Fourier pools versus the anchor were both above zero (Table~\ref{tab:effects}). This result provides a direct reason to evaluate each addition against its anchor. Agreement or disagreement among the branches can be recorded for analysis. It needs independent validation before use as an uncertainty or intervention threshold.
+
+\begin{table}[htbp]
+\centering
+\caption{Held-out performance. Brier and log loss are lower-is-better. Average precision (AP) is higher-is-better. The last column conditions on nominal observed stage below \StageLevel{} ft at issuance.}
+\label{tab:scores}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Arm & Brier & Log loss & AP & Below-stage Brier\\
+\midrule
+\ScoreRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Paired hourly Brier differences and 95\% temporal intervals, all multiplied by $10^3$. The primary comparison is HQCNN pool minus Fourier pool. Other arm comparisons are exploratory and unadjusted.}
+\label{tab:effects}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Contrast & Difference & Interval\\
+\midrule
+\ContrastRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{What the alert replay adds}
+The \Issues{} common issue windows contained \Positives{} positive labels, all in \PositiveYear{}. Restricting to the \Below{} below-stage issues leaves \BelowPos{} positives. In that subset, HQCNN minus Fourier pool was \BelowEffect{} (95\% interval \BelowCI{}), and the tree still had lower mean loss (\BelowAnchor{}). On the \LagCount{}-issue common lag cohort, imposing a one-hour measurement delay increased anchor Brier loss from \NominalAnchor{} to \LagAnchor{}. The daily schedule (\DailyCount{} issues) and the lag rerun were consistent with an unresolved pool comparison (Fig.~\ref{fig:results}). A large hourly forecast count includes overlapping windows and cannot supply independent flood cases.
+
+Both pools and the anchor flagged all \EpisodeCount{} audited onsets. The HQCNN pool flagged the first onset sooner than the tree, tied it on the second and flagged the third later (Table~\ref{tab:episodes}). The tree issued \AnchorFalse{} false positive issue-level flags, the Fourier pool \FourierFalse{} and the HQCNN pool \HQFalse{}. The stage-only logistic reference also flagged all three onsets and issued \StageFalse{} false flags. It flagged \StageTrue{} positive issues, compared with \AnchorTrue{} for the tree. Several flags can refer to one hydrograph episode. The replay illustrates a trade-off between first-flag lead and workload. It offers limited evidence about how the trade-off would behave in another flood season or catchment.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{evaluation.pdf}
+\caption{Panel A shows paired 14-day moving-block intervals for model contrasts. Panel B shows the earliest flagged lead before each eligible observed crossing; labels give detected crossings per eligible event.}
+\label{fig:results}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Earliest flagged lead (hours) before every eligible observed minor-stage crossing. Each column uses its own cutoff from the common calibration workload rule.}
+\label{tab:episodes}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Observed onset (UTC) & Eligible issues & Tree & Fourier pool & HQCNN pool\\
+\midrule
+\EpisodeRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Proposed extension to a forecasting and analysis workflow}
+\textbf{1. Establish a common forecast input stream.}
+Begin with a gauged river and 24-hour target. At issue time, save each available gage reading with observation and receipt time, mark periods with sparse coverage, and archive relevant upstream stage and precipitation forecasts with their original initialization and receipt times. A forcing-aware classical member would use issue-time precipitation and upstream changes to test whether it anticipates rises that are absent from local history. This is a proposed feature and data-availability test. The prototype used local stage and calendar terms. Use a frozen official or regional forecast as a comparator where its issue time, target window and valid observations can be matched. If external forecasts are expressed as discharge, judge them on a discharge endpoint or document and validate the local rating curve and its range before converting to stage. Regional training followed by geographic holdout testing draws on the multi-basin benchmarking practice of Kratzert et al. \citep{kratzert}. NOAA's NWPS and the published global flood system establish examples of forecast products, infrastructure and evaluation settings \citep{nwps,nearing}.
+
+\textbf{2. Require a branch to earn its weight.}
+Train a forcing-aware classical branch, a local gage branch and an optional patch filter as separate experts. Estimate a nonnegative pool on a chronological development window with relevant flood events, allowing zero weights and scoring the anchor alone. Evaluate it on a later calibration and a geographically distinct test set before fixing a deployment decision. Keep the matched Fourier and CNOT-free controls and the same classical heads; fit a fresh development-weight pipeline for each competitor. Set any practical performance margin with the intended operator before scoring, using both a probability metric and tolerable missed-event and review-flag burdens. The local result motivates a default tree-only path at Fort Dodge. Where the input quality rules fail, report data status and defer to the official channel. Any lower-information fallback must have its own calibrated and verified performance. Log latency and disagreement as diagnostics.
+
+For the current HQCNN design, inference on a physical device would require six input-dependent circuit instances per map per issue and two measurement settings per instance to estimate $X$ and $Z$ expectations. With three maps this yields 36 patch-setting evaluations per issue before counting shots, repeats or batching. The four-qubit simulator reports exact expectations and the study measures predictive behavior on classical hardware. A real-device evaluation would record circuit execution, shots, data encoding, queue time and end-to-end availability after comparison with classical forecasts subject to the same time budget. Predictive advantage and computational advantage require separate evidence.
+
+\textbf{3. Separate anticipation from post-event analysis.}
+An operational interface would show the threshold-event probability, last usable observation, branch availability and model vintage to a reviewing forecaster. Leading flags could prioritize checking local telemetry, upstream observations, or a road or facility shown on an independently verified flood layer. In a separate post-event view, compare issued probabilities with the measured hydrograph and map the first flag, onset, crest observations, missing inputs and false-alert runs. For impact analysis, use an independently validated stage-to-inundation relation with a consistent vertical datum and link its credible inundation scenarios to georeferenced roads, buildings or other assets. NOAA publishes flood-inundation products that can serve as a reference where appropriate \citep{nwps}. A single threshold probability cannot define a depth map, and exposure and vulnerability are additional inputs for characterizing risk \citep{ipcc}. These uses require local partner evaluation and preserve the official warning pathway.
+
+\section{Conclusion}
+The local hindcast does not establish a Brier advantage for the HQCNN pool over the Fourier pool. The stand-alone tree was better on the observed Brier losses, and the onset audit showed that one earlier flag can coexist with later flags and increased review workload. The proposed contribution is a modular test of incremental forecast value with a separable analysis layer. Its next test is an as-issued, multi-gage hindcast anchored to geographically independent flood episodes, with matched forecast products and an explicit burden criterion.
+
+\section*{Reproducibility}
+The companion bundle contains the pinned USGS responses, deterministic scripts, split and model configuration, prescore hashes, fitted models, prediction arrays, annual and calibration diagnostics, and score replay. Rescoring reproduced \VerifiedArrays{} arrays and the score JSON exactly. An independent computation recovered Brier scores, log losses, below-stage flag counts and the primary interval at all three block lengths. Earlier adapter and compression values are retained as archived benchmarks for different targets and model designs. Their source files are identified in the claim-to-evidence ledger.
+
+\begin{thebibliography}{99}
+\bibitem[Nearing et al.(2024)]{nearing} Nearing G et al. (2024). Global prediction of extreme floods in ungauged watersheds. \emph{Nature} 627, 559--563. \url{https://doi.org/10.1038/s41586-024-07145-1}.
+\bibitem[NOAA National Weather Service(2026a)]{nwps} NOAA National Weather Service. National Water Prediction Service API information and National Water Center products. Accessed December 2026. \url{https://water.noaa.gov/about/api} and \url{https://www.weather.gov/owp/operations}.
+\bibitem[Henderson et al.(2020)]{henderson} Henderson M, Shakya S, Pradhan S, Cook T (2020). Quanvolutional neural networks: powering image recognition with quantum circuits. \emph{Quantum Machine Intelligence} 2, 2. \url{https://doi.org/10.1007/s42484-020-00012-y}.
+\bibitem[Schuld et al.(2021)]{schuld} Schuld M, Sweke R, Meyer JJ (2021). Effect of data encoding on the expressive power of variational quantum-machine-learning models. \emph{Physical Review A} 103, 032430. \url{https://doi.org/10.1103/PhysRevA.103.032430}.
+\bibitem[Lin et al.(2024)]{lin} Lin C-HA, Liu C-Y, Chen K-C (2024). Quantum-Train Long Short-Term Memory: Application on Flood Prediction Problem. \emph{IEEE QCE}, 268--273. Results cited from the author preprint \url{https://arxiv.org/abs/2407.08617v1}.
+\bibitem[US Geological Survey(2026)]{usgs} US Geological Survey. Des Moines River at Fort Dodge, IA (USGS-05480500). Accessed December 2026. \url{https://waterdata.usgs.gov/nwis/uv/?site_no=05480500}.
+\bibitem[NOAA National Weather Service(2026b)]{threshold} NOAA North Central River Forecast Center. Forecast points by forecast group, Des Moines River group, FODI4. Accessed December 2026. \url{https://www.weather.gov/ncrfc/LMI_FcstListRef}.
+\bibitem[Gneiting et al.(2005)]{emos} Gneiting T, Raftery AE, Westveld AH III, Goldman T (2005). Calibrated probabilistic forecasting using ensemble model output statistics and minimum CRPS estimation. \emph{Monthly Weather Review} 133, 1098--1118. \url{https://doi.org/10.1175/MWR2904.1}.
+\bibitem[Gneiting and Raftery(2007)]{gneiting} Gneiting T, Raftery AE (2007). Strictly proper scoring rules, prediction, and estimation. \emph{Journal of the American Statistical Association} 102, 359--378. \url{https://doi.org/10.1198/016214506000001437}.
+\bibitem[K\"unsch(1989)]{kunsch} K\"unsch HR (1989). The jackknife and the bootstrap for general stationary observations. \emph{Annals of Statistics} 17, 1217--1241. \url{https://doi.org/10.1214/aos/1176347265}.
+\bibitem[Kratzert et al.(2019)]{kratzert} Kratzert F, Klotz D, Shalev G, Klambauer G, Hochreiter S, Nearing G (2019). Towards learning universal, regional, and local hydrological behaviors via machine learning applied to large-sample datasets. \emph{Hydrology and Earth System Sciences} 23, 5089--5110. \url{https://doi.org/10.5194/hess-23-5089-2019}.
+\bibitem[IPCC(2021)]{ipcc} IPCC (2021). Climate Change 2021: The Physical Science Basis. Chapter 1, Box 1.3 and Sec.~1.2.3. \url{https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-1/}.
+\end{thebibliography}
+\end{document}

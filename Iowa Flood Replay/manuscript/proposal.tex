@@ -1,0 +1,140 @@
+\section{Service design and decision scope}
+
+The proposal is a modular local forecasting service for a gauged reach. It starts with a reliable path from telemetry to a probability that the measured stage will reach a predefined threshold in the next day. A matched pair of experimental patch branches is attached to a classical anchor. One branch uses a circuit and the other uses Fourier features. A policy translates eligible probabilities into analyst review flags. A separate record logs the observed stage category and, after the event, lead times and gaps. This separates detection of local river stage from estimation of an inundated area or damaging consequence. The implemented service estimates one threshold probability using a gage's own history. The proposed operational version adds upstream and meteorological forecast products when issue-time archives and independent validation are available.
+
+\subsection{The June 2024 event and archived observations}
+
+The case study is USGS 05480500, Des Moines River at Fort Dodge, Iowa. The NWS describes regional heavy rainfall and river flooding in June 2024 and documents flooding along the river near the Fort Dodge Water Pollution Control Facility \citep{eventnws}. The USGS regional report puts the event in the broader context of flooding across multiple Iowa basins \citep{eventusgs}. We replay 20 June through 3 July 2024 in UTC, covering the rising limb, crest and early recession. The archived crest is \Crest{} ft at \CrestUtc{} UTC, consistent with the NWS event report's preliminary height. We use the NWS forecast-point category levels at this gage, namely action 9.0 ft, minor 10.5 ft, moderate 16.0 ft, and major 17.0 ft \citep{levels}. Crossings of all four levels are reconstructed from observations. Only minor-stage exceedance is a forecast target. The archive does not reconstruct the real warnings, forecast revisions, outages, or emergency decisions of June 2024.
+
+The source is the pinned final approved USGS gage-height archive, parameter 00065 in feet \citep{usgs}. Observation validity, treatment of conflicting duplicates, cadence, and the relocation guard follow the earlier Fort Dodge audit. Each forecast issue is an integer UTC hour. Its nominal history comprises the 73 exact hourly observations from $t-72$ h through $t$. The observed target $y_t$ is one if the maximum native-cadence valid observation in $(t,t+24~\mathrm{h}]$ reaches 10.5 ft. Target eligibility requires at least 95\% of expected native readings, coverage at the endpoint, at most 45 minutes of consecutively missing slots, and an outcome window that remains within the same temporal partition. On the test years, native readings have 15-minute cadence. The supervised target windows overlap at hourly issuance. A comparison with final approved observations and simulated receipt losses therefore reconstructs the chronology of the physical signal, with explicitly hypothetical telemetry conditions.
+
+\begin{table}[htbp]
+\centering
+\caption{Data roles and counts in the archived nominal cohort. The June episode is contained in the held-out period and has been examined before.}
+\label{tab:splits}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Use & UTC period & Issues & Positive windows\\
+\midrule
+\SplitRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Predictors, training and calibration}
+
+The main classical baseline is histogram gradient boosting using current stage; changes over 1, 3, 6, 12, 24, 48 and 72 hours; trailing maxima over 6, 12, 24, 48 and 72 hours; and sine/cosine terms for UTC hour and fractional UTC year. A stage-only logistic model uses current stage and those four calendar features. Tree models were fitted with binary log loss, 120 iterations, learning rate 0.05, minimum 40 cases per leaf and $L_2$ regularization 1. The grid over maximum leaves was 7, 15 and 31. Logistic heads use standardized features and inverse regularization $C\in\{0.01,0.1,1\}$, with a 1,500-iteration limit. Candidates fit on 2008--2017 were selected by raw Brier loss in 2018. Monotone logistic recalibration was fitted on 2019--2020 using binary log loss, with the slope constrained to $[0,8]$ and intercept to $[-20,20]$. The development periods were chosen before fitting when the initial 2020-only split contained zero exceedances. Unit conversion and scalers use training data only. The fitted grids, selected values and calibration coefficients are preserved in the sealed prototype.
+
+The patch head shares processing across six 12-hour intervals covering the same 72-hour history, including each interval's endpoints. It encodes each patch with endpoint stage, signed net change, second-half minus first-half change, and within-patch range. The four coordinates are centered on training medians, divided by their interquartile ranges with a 0.01-ft floor, and compressed by $\tanh$. The quantum filter initializes four qubits at $\lvert0000\rangle$. Each of two blocks applies input rotations $R_y(\pi x_j)$, fixed $R_z$ and $R_y$ rotations, and CNOTs $(1\to2,3\to4,2\to3,4\to1)$ in order. The eight readouts are four $X$ and four $Z$ expectations. Rotations are sampled once by map seed from $[-\pi/4,\pi/4]$ and shared across all temporal patches. The Fourier alternative uses four fixed Gaussian affine projections with uniform phases, appending sine and cosine values. The CNOT-free alternative uses the same circuit rotations with CNOTs removed. Raw patch and calendar functions are shared. The three augmented models each fit a 76-feature logistic head plus intercept. The maps themselves have no fitted parameters. Circuit expectations were previously checked against dense matrix simulation.
+
+For each map family, independently fitted classical heads use map seeds 11, 23 and 37. Their calibrated probabilities are averaged. The patch pool weights that average and the same boosted-tree prediction at one half each. Fixed equal weights make the addition experiment interpretable and expose failure if weaker branches dilute the anchor. The proposed service would estimate nonnegative weights on a separate chronological development period, permit zero weight for any branch, and compare the entire reweighted service against the tree. The replay uses sealed equal-weight predictors. Calibration and pooling are familiar classical forecasting ideas \citep{emos}. The temporal convolution and its classical controls supply a discrete test of the circuit in that workflow.
+
+\subsection{Replay, adaptation and resource experiments}
+
+\textbf{Chronological input and service policy.} At each replayed issue, all arms share the same gage stream. Nominal inputs use exact archived observations. A fixed 1- or 3-hour receipt lag moves the latest readable 72-hour window back by that duration. Gaussian noise with standard deviation 0.15 ft, positive and negative 0.25-ft offsets, and random eight-hour outage bursts are separately applied to the observation stream. The burst start probability is 0.012 per hour. Noise and outage use three seeds, producing 11 telemetry settings or realizations including nominal. For outages we carry the last value forward in the history for up to 12 hours and require a true most-recent input no more than six hours old. An incomplete required history causes the service to abstain. All scenarios use the same unperturbed outcome archive. The repeated streams sample observation disruptions at the same event and must not be counted as independent disasters.
+
+\textbf{Detection and adaptation.} Model-specific probability cutoffs target at most 2\% of eligible below-stage issues flagged on nominal calibration data. The observed stage supplied to the model must be below minor stage to permit an advance review flag. We vary the development workload target to 1\% and 5\% without reselecting the models. A qualifying onset is a native below-to-above crossing after 24 hours of complete below-stage observations with an eligible issue in the preceding day. The first qualifying flag in that window defines historical lead. False flags are counted as individual hours against the unperturbed below-stage target. A missed issue due to stale data is a service gap and remains in the denominator. For adaptation we fit a single bounded log-odds intercept offset, $\operatorname{logit}(p^{\prime})=\operatorname{logit}(p)+b$, $b\in[-4,4]$. The fit uses only perturbed 2019--2020 development inputs and known development outcomes. We keep the review cutoff fixed to expose any change in workload induced by that correction. The experiment tests adaptation to a known input disturbance with prior labeled data. It supplies no test of updating during a flood from its later labels.
+
+\textbf{Shot and timing tests.} On the June episode, exact four-qubit statevector expectations are replaced with 128 or 512 independent samples per $X$ or $Z$ measurement basis, per patch, across three seeds. Joint samples within a basis are drawn from the corresponding 16-outcome ideal distribution. We keep the trained heads and all other settings fixed. This probes statistical readout error, excluding gate noise, compilation, device calibration, and network or quantum queue latency. A run uses six patches, three maps and two bases, or 36 circuit-basis evaluations per issue, corresponding to 4,608 or 18,432 ideal shots. The CPU comparison measures three refits of the selected final models, timed separately for design matrix, model fitting and recalibration. It also measures three warm single-issue timing repeats across 96 archived event issues. The timer includes feature construction, model evaluation, calibration and the review decision from a prepared history. Feature gathering across the network, model loading and historical forecast lead are different quantities. Timings are described for this local implementation, with two CPU threads and no GPU or QPU.
+
+\section{Results of the flood replay}
+\subsection{Nominal skill and event progression}
+
+The nominal replay reproduces the earlier predictor's cohort of \TestCount{} issues, including \TestPos{} positive issues. Of those, \BelowPos{} positive issues began below minor stage. Positive cases cluster in 2024. Table~\ref{tab:accuracy} reports accuracy using proper losses and average precision rather than relying on a majority-class accuracy that would be dominated by non-events \citep{gneiting}. The tree has the lowest observed Brier and binary log loss in the full archive and on the June event. The original paired HQCNN-minus-Fourier pool estimate is \PrimaryDelta{} with a 95\% moving-block interval of \PrimaryCI{}. This interval includes zero using 14-day calendar blocks and describes temporal uncertainty at one gage, conditional on the fitted models. The CNOT-free pool had lower observed Brier loss than the HQCNN pool. Branch results from the earlier study are preserved in the linked evidence, including the failed Cedar Rapids compression gate and the Fort Dodge NLL comparison favoring the eight-coefficient classical adapter.
+
+\begin{table}[htbp]
+\centering
+\caption{Nominal probability accuracy, earliest June lead, and false review flags across the test archive. Losses are lower-is-better. Average precision is higher-is-better. The June scores use \EventCount{} issues from the event block.}
+\label{tab:accuracy}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Model & Brier & Log loss & AP & June Brier & June lead (h) & False flags\\
+\midrule
+\AccuracyRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+Fort Dodge reached action, minor, moderate and major categories during the event. The first native readings at each threshold are in Table~\ref{tab:stages}. The stage category reconstruction is independent of the model probability. At the primary cutoff, the tree first flagged the June minor onset \JuneTree{} hours in advance. The Fourier and HQCNN pools led by \JuneFourier{} and \JuneQuantum{} hours. Figure~\ref{fig:event} shows the hydrograph and the forecast traces near onset. All tested nominal models flagged the June onset and the other two audited onsets in the broader archive. An average dominated by persistent high water would overstate how many separate events were detected. Varying the nominal workload target changes the relative timing and false flags. At 5\%, both pools flag the June onset earlier than at 2\% with longer exposure to review decisions across the archive. Changes across 1\%, 2\% and 5\% remain tied to device-free archived decisions and do not establish an operator's expected loss.
+
+\begin{table}[htbp]
+\centering
+\caption{Observed stage progression in UTC. Hours are the sum of valid 15-minute slots at or above each threshold during the replay. Higher categories are observed classifications.}
+\label{tab:stages}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Category & First threshold arrival & Stage (ft) & Hours at or above\\
+\midrule
+\StageRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.94\linewidth]{flood_replay.pdf}
+\caption{Observed river stage and nominal predictor probabilities around the historical onset. Probability traces correspond to the next-24-hour minor-stage event. Their triangles mark the first eligible review flags. The full episode and all scenarios are available in the accompanying replay.}
+\label{fig:event}
+\end{figure}
+
+\subsection{Robustness, consistency and adaptation}
+
+The tree has the lowest full-test Brier loss in every telemetry realization compared with the Fourier and HQCNN pools. Lower available-case Brier scores in some outage runs are partly driven by the cases that become unavailable. We retain the comparison against nominal loss on the identical scored rows. Outage availability falls to \OutageAvailability{}, compared with full coverage nominally. The tree loses three hours of June lead under a fixed three-hour delay. The HQCNN pool changes from \JuneQuantum{} hours to \LagQuantum{} hours, and ties the delayed Fourier pool. All three show earlier June flags in some perturbations relative to one another, with no consistent HQCNN advantage across changes.
+
+Under 0.15-ft measurement noise the HQCNN flags the June onset \NoiseLead{} hours ahead, earlier than the tree in those realizations. It also issues \NoiseQFalse{} false issue-level flags over the full test archive, versus \NoiseTFalse{} for the tree at corresponding development cutoffs. The Fourier pool has a similarly early onset response under noise. There is therefore an event-specific lead gain for the patch ensembles and a substantial concurrent review cost. The HQCNN's relative ranking to Fourier changes across individual map seeds in the event Brier scores, while all three HQCNN maps produce the same June lead using the pool cutoff as a sensitivity probe. Configuration repeats describe the stability of this episode's replay. They do not provide independent draws from the distribution of floods.
+
+The one-parameter correction improves the negative-bias scenario for both tree and HQCNN. It changes HQCNN full-test Brier loss from \BiasBefore{} to \BiasAfter{}. The same approach worsens HQCNN Brier loss in the positive-bias scenario and in each tested noise realization. The limited adaptation can help correct a stable shift and cannot substitute for verifying the shape of the probability response or sensor status. The report and traces include alert burden and lead for each correction. Table~\ref{tab:stress} gives the main conditions and ranges across seeds.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Telemetry stress tests. Brier losses are multiplied by $10^3$. Ranges span three realizations for noise and outages. The full-test availability rule is common to all models.}
+\label{tab:stress}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Condition & Available (\%) & Tree Brier & Fourier Brier & HQCNN Brier\\
+\midrule
+\StressRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Execution costs and sampled readout}
+
+Figure~\ref{fig:stress} presents the scenario scores and CPU latency. Table~\ref{tab:time} reports underlying measurements. The relative latency includes exact circuit simulation and three independently fitted patch heads. The warm median CPU time for HQCNN is \WallQuantum{} ms versus \WallTree{} ms for the tree and \WallFourier{} ms for the Fourier pool. A device may execute a different number of operations in parallel. These measurements establish the cost of the implemented simulator service only. The input window and benchmark complete within the hourly issue cadence in the local replay. An end-to-end operational latency budget would still have to account for arrival of data, network transport and alert delivery.
+
+Across three shot repeats, mean absolute HQCNN probability deviations from exact simulation were \ShotLow{} at 128 shots per basis and \ShotHigh{} at 512. At both tested sizes the first June flag remained at \JuneQuantum{} hours in all repeats. Timing for this offline shot replay, including local simulation and sampling, is archived separately. The result suggests the first flag is robust to the sampled measurement error for this event. Observational noise and measurement shot noise are different mechanisms. Neither supplies evidence about gate noise or hardware uptime, and the observed stability did not yield better probability scores than the tree.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{robustness.pdf}
+\caption{Full-test Brier loss by telemetry condition and warm single-issue CPU latency. Scenario error bars are minima and maxima across three perturbation realizations, where applicable. Latency lines extend from the median to the 95th percentile. Results condition on this archive and hardware.}
+\label{fig:stress}
+\end{figure}
+
+\begin{table}[htbp]
+\centering\small
+\caption{CPU timing. Refit totals are medians of three trials and include design, fitting and calibration for the selected model. A pool's refit includes its shared tree. Prediction latencies use 288 warm one-issue timings per arm.}
+\label{tab:time}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & Refit (s) & Median (ms) & 95th percentile (ms)\\
+\midrule
+\TimingRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Proposed operational extension and test of advantage}
+
+The first extension is an issue-time data contract. Archive upstream gage stage, radar rainfall estimates and meteorological forecasts with observation or model initialization time, real receipt time and quality flags. A forcing-aware classical model can then represent an expected rise before a local instrument reacts. A local model can remain available when forecast products are late. Compare this workflow with archived official forecasts at consistent sites, targets and issue horizons. NOAA's public service documents limited retention for some real-time products, so a usable historic comparison requires a separately verified archive or prospective capture \citep{nwps}. If a reference predicts discharge, score a discharge endpoint or validate the local stage--discharge conversion and its supported range. Do not substitute later reanalysis for a forecast an operator would have had.
+
+The second extension is an explicit admission rule for every branch. Fit nonnegative weights with the option to drop a branch, using disjoint development events. Tune classical and quantum alternatives with a matched budget, and expose compressed, Fourier and CNOT-free controls. A deployment decision requires a later geographic holdout with distinct flood episodes. Predefine a meaningful loss improvement, detection and workload tolerances with operators before examining outcomes, and compare the retained model with the stream already used in operations. If finite-shot sampling, queue time or intermittent availability make an optional predictor unsuitable, the verified classical path remains available. The initial evidence favors the tree as the risk-limited path in this setting. An apparent improvement in one event is actionable as an evaluation question, especially when more false flags accompany it.
+
+The third extension is an analysis and preparedness layer. A forecaster could review the probability, observation age, source vintage and explanatory comparison between branches. Probabilities should be archived before outcomes and used with official forecasts to prioritize review of gauge quality, upstream rainfall and relevant locations. After the event, audit changes in the hydrograph, when the first signal arrived, where observations failed, and what workloads occurred. Connecting a stage forecast to an inundation scenario needs a documented and verified stage-to-extent or depth map, common datum and locally appropriate infrastructure or population data. Information on vulnerability is required to evaluate likely consequences. The WMO and IPCC frameworks place such information alongside communication and preparedness \citep{wmo,ipcc}. This proposal keeps measured-stage detection immediately testable and offers a route to test impact analysis independently.
+
+\section{Conclusion and reproducibility}
+
+The decade's studies establish multiple routes for testing quantum methods, including physical learning systems, offline atmospheric surrogates, and training-only adaptation. Their evidentiary strengths are task-specific. In the June 2024 Fort Dodge replay, the HQCNN provided no repeatable predictive or computational advantage over the classical anchor. The tests quantify the trade-off between earlier flags and review burden, show how outages change the scoring cohort, and measure sensitivity to a bounded calibration update and finite-shot readout. These results narrow the next experiment to new flood episodes with an as-issued input stream and a predefined service objective. They do not support operational flood-warning or avoided-damage claims.
+
+The companion data and code bundle contains hashes, training settings, model state, input snapshots, prediction traces, raw timing records, an interactive local replay, and the independent consistency record. The earlier source manuscript and supplied reference inventory informed the review; named claims cite accessible primary versions. AI tools assisted with drafting, code and report generation. Source passages, numeric outputs and figures were checked against the records listed in the source ledger. This working manuscript does not assert author approval or a publisher-specific declaration.

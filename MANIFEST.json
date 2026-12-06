@@ -1,0 +1,2260 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 63,
+      "sha256": "1255b4281fc97b7139326baa3c24a4278bea23608d89e9f362ba58e63d37918a"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 100,
+      "sha256": "4a6d90bff364ef0a4649d9e69be5918bfa90193abd1e04a44cb13f29dc08515f"
+    },
+    {
+      "path": "Candidate B/acquire.py",
+      "bytes": 5238,
+      "sha256": "dacb5f572fa73d76db1b9b67f568b170b01599f9c8e8b568ffd2f8710f2578ba"
+    },
+    {
+      "path": "Candidate B/claim-to-evidence.md",
+      "bytes": 8054,
+      "sha256": "29c8fdafb59ea3e86e6c6d75f14a0f45e2be23b8fd2018757dc736126328e3a5"
+    },
+    {
+      "path": "Candidate B/config.json",
+      "bytes": 2993,
+      "sha256": "128bd9b62272848883a2b4179c0b9e335094edc75455702ea262a2ebf72f656b"
+    },
+    {
+      "path": "Candidate B/data.py",
+      "bytes": 11939,
+      "sha256": "7c375de5b32ae4e5bf90f734bf599d62b26919bdcb1bcd8ac9aabe7dc4dd2b9b"
+    },
+    {
+      "path": "Candidate B/deliverables/river_stage_candidate_b.pdf",
+      "bytes": 80705,
+      "sha256": "c183debc58f7b6124603f504c1f1164af37a9483e5b81d3576f2b7459132579e"
+    },
+    {
+      "path": "Candidate B/derived/adapt.npz",
+      "bytes": 34285,
+      "sha256": "d3582d2621d215219f20bbdb41c7a834c1973e30e0cce8070493f8b3508e9a80"
+    },
+    {
+      "path": "Candidate B/derived/adaptation_samples.csv",
+      "bytes": 58006,
+      "sha256": "839605771537e4c390f7525e9b00b885cb7ed32357f5992649bc9930c2f66bbe"
+    },
+    {
+      "path": "Candidate B/derived/calibrate.npz",
+      "bytes": 115345,
+      "sha256": "f80bbe38bbbf6a6fdee14fa8421b72ca50cfcc2e7ffa7870c4ff14253e8c796c"
+    },
+    {
+      "path": "Candidate B/derived/fort_dodge_audit.json",
+      "bytes": 39254,
+      "sha256": "af0d5938dca498ee6bb19757d219122a10d3b9aebf9c349089244203df8c21ff"
+    },
+    {
+      "path": "Candidate B/derived/raw_hashes.json",
+      "bytes": 4358,
+      "sha256": "1dd810d0eed6c7b879cd29a917d18e77e2c5535e9c3a605c334bc1678a9bf41d"
+    },
+    {
+      "path": "Candidate B/derived/select.npz",
+      "bytes": 108942,
+      "sha256": "541ce9d645b0f6b6cb7b927031f508bb6e72be92bcf160a5e196c3a040cfe4e1"
+    },
+    {
+      "path": "Candidate B/derived/station_decision.json",
+      "bytes": 450,
+      "sha256": "a99cc4108e5d50e41fc4e38d64366d32b30c3b44f32c902bb8656468a50d567e"
+    },
+    {
+      "path": "Candidate B/derived/train.npz",
+      "bytes": 1842165,
+      "sha256": "4074a48ea79a112de6913f4a9e3ac6e17e5bc635964a19ba53feda50584ae530"
+    },
+    {
+      "path": "Candidate B/frozen/base_11.pt",
+      "bytes": 22341,
+      "sha256": "3c92d207ee64ab69747fc86576b45f24b560bc7c638d3a5c0d5bef4b9e50c79e"
+    },
+    {
+      "path": "Candidate B/frozen/base_23.pt",
+      "bytes": 22341,
+      "sha256": "da231898d42bb7d03b494616a87fd263ce7a8865f05cfcd03c0a28d53337af66"
+    },
+    {
+      "path": "Candidate B/frozen/base_37.pt",
+      "bytes": 22341,
+      "sha256": "d04c328bd07c98a4544176599898be877ed709a438e161c583548e52525da6d3"
+    },
+    {
+      "path": "Candidate B/frozen/basis.npy",
+      "bytes": 3296,
+      "sha256": "b539af952006692ccd4acd2244f6ce5c7a12c3363d45c90e3255563e32792835"
+    },
+    {
+      "path": "Candidate B/frozen/comparator_choices.json",
+      "bytes": 439,
+      "sha256": "b0aeaa9c667c01b1edf554f29faca1d87cb5f836a3f5fc61ee6d812940c81deb"
+    },
+    {
+      "path": "Candidate B/frozen/environment.json",
+      "bytes": 1125,
+      "sha256": "40e1f181ff825d3a72fdbe7f497d74128b770fc997c6d6c95261e75d0befe0da"
+    },
+    {
+      "path": "Candidate B/frozen/fit_11.json",
+      "bytes": 17142,
+      "sha256": "3073abeaed6866f7f809f279c961a3d89c9db0e314129fa71b7b97378657619b"
+    },
+    {
+      "path": "Candidate B/frozen/fit_23.json",
+      "bytes": 17394,
+      "sha256": "834e643ac8dd9a8ccae0fab3a1845b8ff7a67048d5b189579f78d2e759ce6e42"
+    },
+    {
+      "path": "Candidate B/frozen/fit_37.json",
+      "bytes": 17414,
+      "sha256": "b676be8a21aa78951b0aedfd4b95a66721da198691b028858611296160323e8b"
+    },
+    {
+      "path": "Candidate B/frozen/heads_11.npz",
+      "bytes": 6412,
+      "sha256": "842cf2dec89e21768e74755d17af6ce29f906e5dda6a2af2eb9e6f742c4105cd"
+    },
+    {
+      "path": "Candidate B/frozen/heads_23.npz",
+      "bytes": 6412,
+      "sha256": "936c70b3e799fbd32297e5e90e95b306a41a00a2203baf59a0795a1462184ded"
+    },
+    {
+      "path": "Candidate B/frozen/heads_37.npz",
+      "bytes": 6412,
+      "sha256": "2ace301d4ac4afa427a1ebcd1bb52a0ac684a310788802c929c3266d745ffd4c"
+    },
+    {
+      "path": "Candidate B/frozen/prefit.json",
+      "bytes": 1870,
+      "sha256": "643cb2c26cdae4d0ba257775b65de797550f27349c3b8a4079ea381236d51451"
+    },
+    {
+      "path": "Candidate B/frozen/preprocessing.json",
+      "bytes": 269,
+      "sha256": "35121c1d631bfdfa473c42c6108cdbf7000de9e46faaaa7bb2a929327ba93bf2"
+    },
+    {
+      "path": "Candidate B/frozen/resolved_config.json",
+      "bytes": 2993,
+      "sha256": "128bd9b62272848883a2b4179c0b9e335094edc75455702ea262a2ebf72f656b"
+    },
+    {
+      "path": "Candidate B/frozen/seal.json",
+      "bytes": 7886,
+      "sha256": "f5e73ef1ebd80e1f4f8d3f9afbd036edf84939212fe83b1367aad44e7bf207ed"
+    },
+    {
+      "path": "Candidate B/frozen/seal.sha256",
+      "bytes": 66,
+      "sha256": "5463b65f1c733e17db2e274003e91fdd06a5fbb745a35b550e1aea36272a6204"
+    },
+    {
+      "path": "Candidate B/manuscript/adapter_learning_curve.pdf",
+      "bytes": 15917,
+      "sha256": "578190a122de041476abd2792e26b901c6e10a839e4ae356f53427cd8847a55a"
+    },
+    {
+      "path": "Candidate B/manuscript/contrasts.tex",
+      "bytes": 339,
+      "sha256": "bdb053832005df62986cea59cecd9d272e6ba92a42a1e4c47a10e672845bf771"
+    },
+    {
+      "path": "Candidate B/manuscript/manuscript.tex",
+      "bytes": 20278,
+      "sha256": "d7ce31b4112354ff1c13ef63418dd21ab0292ecd5fd48902b9f1eb3b4c992e23"
+    },
+    {
+      "path": "Candidate B/manuscript/mean_scores.tex",
+      "bytes": 491,
+      "sha256": "0fc9713e8b0b67e6210086ca6b476a4909d59190c0071748f31ffd47ff57029d"
+    },
+    {
+      "path": "Candidate B/manuscript/numbers.tex",
+      "bytes": 1660,
+      "sha256": "e5e841df1e62d34bb63ae8ca44646d1b96a0db366e63f44488e04399f492b83e"
+    },
+    {
+      "path": "Candidate B/manuscript/seed_scores.tex",
+      "bytes": 1811,
+      "sha256": "0d2ab8fe82342b4256e30406529f351fdb81ac6675dcc53e036b84f523782035"
+    },
+    {
+      "path": "Candidate B/manuscript/sensitivity.tex",
+      "bytes": 155,
+      "sha256": "8f72c4c65b65d50fc3b725d71ade3a5f4132137df1dbe8350a20774300e6afb2"
+    },
+    {
+      "path": "Candidate B/manuscript/splits.tex",
+      "bytes": 240,
+      "sha256": "fbea3e306d1087bad3b2980869c1740c48d7ec1c7340a0b83ab77972c9d927e4"
+    },
+    {
+      "path": "Candidate B/model.py",
+      "bytes": 10841,
+      "sha256": "673b12cd89cd7c348e57d85417c805be0bd07cb9b4e36d98acae052759b7a281"
+    },
+    {
+      "path": "Candidate B/protocol.md",
+      "bytes": 5436,
+      "sha256": "31b4da0d02bf672309479fa2293083e7d15ae2bc9751f1315a651309fc0b4909"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/location.json",
+      "bytes": 2614,
+      "sha256": "42b915ead8730943dd4d463e3aca8c207e96a83b589bac536d3fbeebbd31476a"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/manifest.json",
+      "bytes": 12082,
+      "sha256": "210612e211500c7a1c36632c35cc068bad0ed05354deb651baf813dbfe6c2297"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/metadata_manifest.json",
+      "bytes": 922,
+      "sha256": "1ab30386d3b21f8af0019c2601e3cefb89dc16ad3592a5c974feb702e9be9eac"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/series_metadata.json",
+      "bytes": 4610,
+      "sha256": "62c9232d4d953f92541740edde907f49911fc3a1290ba9a102d2d37f4729fd2e"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2008.csv.gz",
+      "bytes": 73657,
+      "sha256": "1d82cc5717ba30b954a2dddd08e3d536d5a251eebafad5df7229dac21da9de78"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2008.json",
+      "bytes": 639,
+      "sha256": "eef6b0976bea0f035417bb3475f71971bf2f4efb912d4f0a07639dd198898e79"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2009.csv.gz",
+      "bytes": 106013,
+      "sha256": "b7ef718bb5e1f985202f60fccb961b786d5dca7b1fad0b620e8ca964ba486342"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2009.json",
+      "bytes": 639,
+      "sha256": "6365993605fd0d068fed786d001b216f7cf3dbe9329a2b44c02c9ba1837f471d"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2010.csv.gz",
+      "bytes": 157804,
+      "sha256": "bbb093881c9f9f70204efdd93e2b9ae886d856657a89bd99e00104c9979abd64"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2010.json",
+      "bytes": 639,
+      "sha256": "bc21388d2c7945b029a5dfe6e16d17ddb0b5f22c6dec74199355f4b95e1686f2"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2011.csv.gz",
+      "bytes": 144684,
+      "sha256": "36589f2ce2f3186ac8a18dbcdef3e1d911517842f059dcd424b710f7896b61cc"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2011.json",
+      "bytes": 639,
+      "sha256": "4978011fab6914e520f9a202668fcc0e209466b9131978be9be5cf6636190316"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2012.csv.gz",
+      "bytes": 146417,
+      "sha256": "5b8806c2364abdb3e804a4ec78e8d4d8b7823b487fc6c7aab1ca2dc3b346047a"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2012.json",
+      "bytes": 639,
+      "sha256": "4117afc22d80bcdaf8b0582e6592a720a22cff33c4c7abee39cf8a49c035cb48"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2013.csv.gz",
+      "bytes": 145755,
+      "sha256": "2bbd8af1bd1192a1deeff5cbcceb7720d97004f7a3f58a90be107d9e3f83125e"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2013.json",
+      "bytes": 639,
+      "sha256": "70dbc9a24b3493794d3453076af13d13fdaa786814a004f62a88a34d9128556c"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2014.csv.gz",
+      "bytes": 146418,
+      "sha256": "dd485f83dbd5a8bf87c41263e5f1221f48f418a64f3d4de43479a3f08c7005d3"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2014.json",
+      "bytes": 639,
+      "sha256": "f6f7bfd5fd8076852895f6889645e8296cfda4e4c9d7f1d9f21b36e73ba482f1"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2015.csv.gz",
+      "bytes": 143800,
+      "sha256": "722882d65529db0dc494baf491043141119d10329e5a7bed8fc3325d23f07873"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2015.json",
+      "bytes": 639,
+      "sha256": "bf60da52964a30d65161a45d0ba01d618d0469c5404e8a9b48370fcc13c0ec22"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2016.csv.gz",
+      "bytes": 152385,
+      "sha256": "247fc17b53b9448cb74d33020ef398f9faf26c1132a5d8c07752f014b5126ec7"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2016.json",
+      "bytes": 639,
+      "sha256": "2ecdfd0ff7b2d82ca5ae925c6cf8d2aeb9e80798e0b93cdee67ca41c765f64c0"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2017.csv.gz",
+      "bytes": 153513,
+      "sha256": "97ab348e527ca8e2d9e017929feb928ef7ca6af6719f5fdc3c7ce037a9d63e1a"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2017.json",
+      "bytes": 670,
+      "sha256": "64ed6db3d2fcec35392e89b8cce2208e189bd41f7e70afc257990c2c96c4b425"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2018.csv.gz",
+      "bytes": 159667,
+      "sha256": "e8ba6ce154e5c89cea3a99bf9f17999dd917bdf3b87090d7fe53336a85268bfa"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2018.json",
+      "bytes": 639,
+      "sha256": "c7c57293700533b3ade0ad13c15f0cde5cd69a1db0e86cb86def065358869430"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2019.csv.gz",
+      "bytes": 153045,
+      "sha256": "54672af7549bed6b13a502e0aa50eeeeb1ad8230c303d6d2caf621b262eb81dd"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2019.json",
+      "bytes": 639,
+      "sha256": "067b146db230899bd01c0155e06b22007a5ab639ab0e3f8f8b9e732abd377b20"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2020.csv.gz",
+      "bytes": 140927,
+      "sha256": "5d2af0ff921f5c5f29f062089b35e565f5ebb3adea64429f3206562562207303"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2020.json",
+      "bytes": 639,
+      "sha256": "2e38f9bb2ea965d5361eb532f564a2e728832378858bf644816b0420a498147f"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2021.csv.gz",
+      "bytes": 134616,
+      "sha256": "95f82b96553b90a2034198d76d71f41e8d18fd67e29d8f3c40f74e21ae832a3d"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2021.json",
+      "bytes": 639,
+      "sha256": "d7da877ea7501e95d3418f36c3911fa00dec834268f28bb5f010a9ed304db4c6"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2022.csv.gz",
+      "bytes": 137193,
+      "sha256": "917dfecf5376190e8c6d295a4ecd77c1235219e9a894edfdc51c07fc11fbc842"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2022.json",
+      "bytes": 657,
+      "sha256": "1e242681b9924ca3aa698c9d63da12efe8f87bb0bd2cccc252d7b46953559673"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2023.csv.gz",
+      "bytes": 136357,
+      "sha256": "e2b00491f50efabfe352f5f817ec08aeb0619a68646c2b9bc62c6e96b933baf0"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2023.json",
+      "bytes": 639,
+      "sha256": "752927174826d7d65a73d2652e097da6124cc99543bb8761cfe362704f776ac6"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2024.csv.gz",
+      "bytes": 143948,
+      "sha256": "c1881a3da4ea563cf962f78b10e08d66543ae6f813d58912165d8fc980f9e6a6"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2024.json",
+      "bytes": 639,
+      "sha256": "377238425ba7387e220bc76336d6f9f98d6a3a0937cd19eeacd243ac68f36d15"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2025.csv.gz",
+      "bytes": 136748,
+      "sha256": "97d210526446e3a1c9ca38f8e8bfcc3c0554480eb0cb926880e05810cfc08a65"
+    },
+    {
+      "path": "Candidate B/raw/fort_dodge/stage_2025.json",
+      "bytes": 639,
+      "sha256": "c0037400aa7323a760e973fb531895ac0bfef44def3bcb019adb480c71894183"
+    },
+    {
+      "path": "Candidate B/replay/score/test_access.json",
+      "bytes": 172,
+      "sha256": "abd827c73a4cbeccc9d148f1d81c6371189a0d62f24fa481c184c0e005e72842"
+    },
+    {
+      "path": "Candidate B/report.py",
+      "bytes": 9315,
+      "sha256": "465e3430d00ddbdd0fc78e5d3f5c68d45f5be00a8bf82788e53161a10be0f6d7"
+    },
+    {
+      "path": "Candidate B/REPRODUCE.md",
+      "bytes": 4634,
+      "sha256": "449f1b99c619fc5ebe2058b0cd842badfe50fada48f79564e42671778330929f"
+    },
+    {
+      "path": "Candidate B/results/contrasts.json",
+      "bytes": 3595,
+      "sha256": "0f091e76e9eb33043ef7898ce99f73f26e76952ee92e1bd3a2f546248386b977"
+    },
+    {
+      "path": "Candidate B/results/independent_verification.json",
+      "bytes": 988,
+      "sha256": "59165580688a3afbdae61fc9d011aeb60a4104defd2ff742450c7586474a951c"
+    },
+    {
+      "path": "Candidate B/results/mean_scores.csv",
+      "bytes": 902,
+      "sha256": "36dc5dc9471b5783560e9e81fb5bdc50ffb7511e07d0427765b315c85b232f1e"
+    },
+    {
+      "path": "Candidate B/results/predictions_11.npz",
+      "bytes": 18103091,
+      "sha256": "4620f1817bb36967e7c07f857d4c5b32a54b4af98038658e4276c85327360a1e"
+    },
+    {
+      "path": "Candidate B/results/predictions_23.npz",
+      "bytes": 18165269,
+      "sha256": "034419ff7b53bca6269cb5d21f82c1ae1477e662a836071cbfda0a659c8437e0"
+    },
+    {
+      "path": "Candidate B/results/predictions_37.npz",
+      "bytes": 18134931,
+      "sha256": "095600086c1db105398e5ecee851380841c1f088baaf0d5c2ff774b5407c7b1b"
+    },
+    {
+      "path": "Candidate B/results/score_checks.json",
+      "bytes": 1361,
+      "sha256": "4a619691c9daa579b65cc07b86fd751c9c9c0f9f367103bd76490c65fc3b270d"
+    },
+    {
+      "path": "Candidate B/results/seed_scores.csv",
+      "bytes": 3492,
+      "sha256": "3d3a9f564bcffe6eb024fdb00239134950da268e75edcda0726c13329e101d66"
+    },
+    {
+      "path": "Candidate B/results/test_access.json",
+      "bytes": 165,
+      "sha256": "9482af495ef8147c4fc0203260d0b901227c157fb491766db7974df7b5a5e3b7"
+    },
+    {
+      "path": "Candidate B/reused/feature_maps.py",
+      "bytes": 6592,
+      "sha256": "46199e5b078ab062ecf412d45b476577eabd3e50193b02fdcf6fb2b5725be9f9"
+    },
+    {
+      "path": "Candidate B/reused/hindcast_data.py",
+      "bytes": 7718,
+      "sha256": "e659ef65265fd68f571e6b2f7854984b1e0ee91d70955d8440e43a4e393ca49b"
+    },
+    {
+      "path": "Candidate B/reused/proposal_pilot.py",
+      "bytes": 12051,
+      "sha256": "316be49f2c4ed42309e28191a6e07ed6d491b500e6e41b11f47c28c4b50510d1"
+    },
+    {
+      "path": "Candidate B/reused/run_hindcast.py",
+      "bytes": 14877,
+      "sha256": "6e8ac25b1f088973841c4bf237c0934b9296621f07cb68334654a6ed7b5f2dca"
+    },
+    {
+      "path": "Candidate B/run.py",
+      "bytes": 7183,
+      "sha256": "9424be6c7f88a582e424cd02a8e203d23b209f43689d1f1a445e3cb2dc3ee5a5"
+    },
+    {
+      "path": "Candidate B/RUN_RECORD.md",
+      "bytes": 3393,
+      "sha256": "b477a2dc0ae87a2e59578781cf5bd5c491d090637808d1d3a9aab3a278123fda"
+    },
+    {
+      "path": "Candidate B/score.py",
+      "bytes": 7937,
+      "sha256": "b66757fde039df46f48a99c7b0ded2d249c1020b0351909a0e9b4f0564990779"
+    },
+    {
+      "path": "Candidate B/verify.py",
+      "bytes": 9685,
+      "sha256": "7dce43e53db366bb4f279c0501c6af4cd5d2820cf11c77b507e0e20fa1098468"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/ablation_protocol.md",
+      "bytes": 890,
+      "sha256": "5af3cc7cb90d2b26907d191657502fe0915afd2eb9459a202974aa4a1d08fe08"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/analysis_protocol.md",
+      "bytes": 5914,
+      "sha256": "aed083881c5947546da5306c7537a8ef4e52c8f219e70dd7d4beba170735759f"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/manifest.json",
+      "bytes": 11993,
+      "sha256": "2e10daa273477cf88604cd83d5b13e509cb1a639d84ac51b87af14138c143104"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/series_metadata.json",
+      "bytes": 4582,
+      "sha256": "67d415a4d6e578a1e447d563aa4e527c2d4ee0a7bf71cf28db30a817b8a064c5"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2008.csv.gz",
+      "bytes": 76648,
+      "sha256": "c633c3a5ed8c84fc21ad6cf1775aa5ef4466e62054b2b3cf71bfe6b1d82b8b42"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2008.json",
+      "bytes": 635,
+      "sha256": "8d18ce8bf77e6aed0b183bf82842d0619155571121c425fae823fe2ab22822a5"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2009.csv.gz",
+      "bytes": 75418,
+      "sha256": "7a0aa072c3c78589783fe9f330adc332fadf505db24a6d6711b33692e6496028"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2009.json",
+      "bytes": 635,
+      "sha256": "2253f8d28e141ac0b410fcb39b27c1ede9b6549d8502dfe3d5affc0210ec0b9e"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2010.csv.gz",
+      "bytes": 75290,
+      "sha256": "e5aa4313023769730efccdd1bd0e42f08721334cb531efc235a9ec624bda3d71"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2010.json",
+      "bytes": 635,
+      "sha256": "7b8ac6f1bdf4407a2ef8274817f62f3c47895141ae2ba7e47c623fbd97c27f51"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2011.csv.gz",
+      "bytes": 70595,
+      "sha256": "6410942248ba9aee88979620a6b2639942b122ae120954fec21569adf2061a41"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2011.json",
+      "bytes": 635,
+      "sha256": "17cb8308f52d077c7291e5896ecbad433f674fe0e2ee48a52187ff12ba2ab406"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2012.csv.gz",
+      "bytes": 112037,
+      "sha256": "273769831be8cb23667f52c354aa3de59ddfebaf0165126dd5942927a8008a16"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2012.json",
+      "bytes": 635,
+      "sha256": "c4bcd11900cf573ecdfb991ef614ac4c00c2982da76b8da606525546ea751452"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2013.csv.gz",
+      "bytes": 133313,
+      "sha256": "45170a683f410172ee1c4b05be19bd07cef7469ec6b4c2849bfe495bc92881c1"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2013.json",
+      "bytes": 635,
+      "sha256": "4c9c274128fa6ae96977b7ded600d0251e5462102d91a297ee117febef0112a5"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2014.csv.gz",
+      "bytes": 139894,
+      "sha256": "4c806a2567d3bd14b84ff1108e14e08383903960399822993e50109f82b4e22a"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2014.json",
+      "bytes": 635,
+      "sha256": "55262bf285c698f50a4f2e8c4af90b861bf0b0c77f375598dddb72d623c561e7"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2015.csv.gz",
+      "bytes": 139306,
+      "sha256": "732b543a5a632d83af5c316822564c58e1f7df8d16c5fe45837e85b5fa8befb5"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2015.json",
+      "bytes": 635,
+      "sha256": "941e074322eee0e6028fb00b4396983ae35ac6c44103fac9eeeaaf2545daeb9f"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2016.csv.gz",
+      "bytes": 137755,
+      "sha256": "4799a552d983e665d2b79230a665a8cef2afff441b7b4c340abe721365bbfcdc"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2016.json",
+      "bytes": 635,
+      "sha256": "d6f2ef7bc616083df8ef5e2ea919f1d690cf63a73da9fb7e210989bafb3a691c"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2017.csv.gz",
+      "bytes": 136722,
+      "sha256": "a5b57c9b7705f4c77bf2bd61f0eff9da3694cb2d56226b46b71e9f86c01fac15"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2017.json",
+      "bytes": 635,
+      "sha256": "5723df3d5c60541a542629c8fb70722ef55fd1ca199cbb191295a98feeb8474f"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2018.csv.gz",
+      "bytes": 141838,
+      "sha256": "0625583e5e3e6ce76bc23bfceb17ed4ea43ce05c50f480dd388b0af3439cb89b"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2018.json",
+      "bytes": 635,
+      "sha256": "90e886265d3291009ae069d919f0a7936f8af1bda57d6d4e332519df19b69a58"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2019.csv.gz",
+      "bytes": 145676,
+      "sha256": "7ae9632052d10a0b1d7a912cd6672f9e738af5e4be6fb3621e4f483d4ec403ad"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2019.json",
+      "bytes": 635,
+      "sha256": "2049b99e99dd6c1ddd3280fdde964491281faf72f4e67a819c0d61af50fbd086"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2020.csv.gz",
+      "bytes": 139917,
+      "sha256": "50aa4d8558581c60f5d5385e022228edef4303c4b6d37110ccc4ef66ab5b18b6"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2020.json",
+      "bytes": 635,
+      "sha256": "bcfd9b6181330b821173fc1509742e57ac3965541f60dd131a883ac9a6d9da18"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2021.csv.gz",
+      "bytes": 131706,
+      "sha256": "8892d97667ca388a5c60ed1efe013f58bbe8b73c7768883fd5329f1b1d45fe37"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2021.json",
+      "bytes": 635,
+      "sha256": "abdee527c13fbcb504f5a1cb639df8aea6f7beab06965dac5eb013c3a8289cbc"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2022.csv.gz",
+      "bytes": 131145,
+      "sha256": "7d2a046805c1d6ac19cdb4221b1efaf67dfa5110dbe98741bccf795940e90873"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2022.json",
+      "bytes": 635,
+      "sha256": "abee7580f009386dcaebef37bde10fe74221787c7c77ea1554ef3fa6765df524"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2023.csv.gz",
+      "bytes": 127445,
+      "sha256": "c56b5751a7a40d3b3368eab13ac7b2c2b25a3eba76518a38d64aae1c094d65fb"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2023.json",
+      "bytes": 635,
+      "sha256": "3eaef353a4cd6af6ba85e25575fe2d3a03094125ad69ffa6b1589d01ebbaa6d1"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2024.csv.gz",
+      "bytes": 135762,
+      "sha256": "c9c9abb9a0a551397436c4b3cc812a6c9e1d40e3f33f2fb9272fe18573be9703"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2024.json",
+      "bytes": 635,
+      "sha256": "3616138bfcf67d7e988f1569b66de743cd09a3fe5c564db7ee390b524c187cb3"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2025.csv.gz",
+      "bytes": 132026,
+      "sha256": "0332db46f20a8844d59f6fc0b0ddd63487ee7763f9fb299fb04da51a1baa8a72"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/iowa_city/stage_2025.json",
+      "bytes": 635,
+      "sha256": "6802b4d42d4b6f063cf344103e7a173f4f89bb3fb3483b592a6e2e67f19687be"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/manifest.json",
+      "bytes": 11993,
+      "sha256": "4fd82337f6fa90953b00a172d1d2f03d3703a8d67692770248a20720a5b5083b"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/series_metadata.json",
+      "bytes": 4598,
+      "sha256": "d448c1d23fdd81e65e7fd5286afac25f99374a9a2b955e4e589a4398656996ec"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2008.csv.gz",
+      "bytes": 116590,
+      "sha256": "05d16f314379382bfa4dc910c25bac00b32296100f60c66e240ac1231445ea1d"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2008.json",
+      "bytes": 635,
+      "sha256": "658e35a47aa2cc0c4ba7ee5154bde3bf7f38113990299c7b1ee839c365190e11"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2009.csv.gz",
+      "bytes": 145573,
+      "sha256": "93224761ca9a790c7d5a293271ece53aa48282b6891c796baf99a9481911dd54"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2009.json",
+      "bytes": 635,
+      "sha256": "257a97c0f186aa1092e7591bc994e031ce0ee736d3ed455f40a7a1d2539c9e0e"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2010.csv.gz",
+      "bytes": 149345,
+      "sha256": "99a1a2b3d4ef9bd0ea19f1e0330a7f0dd9fd68d055adf286ab4f84e5eff66b9c"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2010.json",
+      "bytes": 635,
+      "sha256": "14d2a14421f2a9420dceccdf637d3fd920be4466bc60e5423005895f14820eb8"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2011.csv.gz",
+      "bytes": 143396,
+      "sha256": "176515afe05bc3214e073f2d8228ac85f9a34fe6344290181f0606af02659032"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2011.json",
+      "bytes": 635,
+      "sha256": "9547c37717257f18d709804f336896b8a02c66a5f05d1b5f874d2b5773a6fb50"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2012.csv.gz",
+      "bytes": 137339,
+      "sha256": "36f8ce9349678369ebeb3585f4175e978c7c05a0c4dec50b488c2ea4f63d199b"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2012.json",
+      "bytes": 635,
+      "sha256": "09cdfdc0c5d1bb34c048d6e22d8485cc74aa32961574dcf0a101c5dfa1198f9e"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2013.csv.gz",
+      "bytes": 146779,
+      "sha256": "1b4caa43c28db392f788ff39a80c72ea5cdaa7669dbde5cf2e14010b6c8ae89b"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2013.json",
+      "bytes": 635,
+      "sha256": "1e8af5ced0aa0b33e9d561adda94fb3be546b9696b24a32a2f4886ad9b5cde24"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2014.csv.gz",
+      "bytes": 132154,
+      "sha256": "64ab62687b1676ab45717b5f8486d631822d53852c9e343bd1c6171c7a9237e2"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2014.json",
+      "bytes": 635,
+      "sha256": "5c8ec645c8fac2b550d746d00410306b758ecd904d84d02ed8d4a29f39500539"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2015.csv.gz",
+      "bytes": 136677,
+      "sha256": "b372d222f50ad6ccaf432dd20f523d85980f873501f73e389f6946d977c1e5e3"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2015.json",
+      "bytes": 635,
+      "sha256": "15790acb6baedca34d1e720759e5c3edf2926c3c57f05d3fd323dbf5a692188c"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2016.csv.gz",
+      "bytes": 145939,
+      "sha256": "7987392a99abee8bb92736183643da8b7bba9d5757bebb5cf58dc75dacc3feca"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2016.json",
+      "bytes": 635,
+      "sha256": "7bf8eea1c0c555e6a5146eeb94c6a121f72ce232eb35c81dbadd63e73c1e2ea9"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2017.csv.gz",
+      "bytes": 139958,
+      "sha256": "6385acc1771433e612a7f10cc1392ae7e1e2db7bcdf1aaa88be8cf2a25daf88b"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2017.json",
+      "bytes": 635,
+      "sha256": "129993b75726aaf06b5d2c6b1f2848f16348474e5be642898af2230823ee5465"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2018.csv.gz",
+      "bytes": 157757,
+      "sha256": "53e7abc20d4f0885dffb288501ec0c06e0798c53fa4aaea6defc11a6cca88a40"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2018.json",
+      "bytes": 635,
+      "sha256": "d46a28e8ae6c3b29d2717c9515bc819aa119d1395d64612bc3be8d3f364a501c"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2019.csv.gz",
+      "bytes": 146214,
+      "sha256": "7d43a656de55a7a5a5a6c881c950d141495e0a2c8d16782db45bb83fa299fcf9"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2019.json",
+      "bytes": 635,
+      "sha256": "6874899bdc0c95243bf15033b4d393aa85a6c921f1012606ce3bfbb59362f89e"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2020.csv.gz",
+      "bytes": 153320,
+      "sha256": "7580429d757291df1c49f62b7c3bbb2a0bb4e93240f640e12af68f0e68075d87"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2020.json",
+      "bytes": 635,
+      "sha256": "3b0d5b5c4989cdf3d496b20a2706f7d6652ca4013bea00ac4510d2deceaac5c2"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2021.csv.gz",
+      "bytes": 144861,
+      "sha256": "4c3447a5379f1ee2e882caaabe55cb617acbe97480c3d27fd77d3245e9d1da4d"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2021.json",
+      "bytes": 635,
+      "sha256": "8626cdde0d7b71059d2694ef67585ca90786844259a77a2c519c2a8831aeac80"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2022.csv.gz",
+      "bytes": 148526,
+      "sha256": "baaa1f09c17ec48e85d530ce16e5b790c4532fbca7b0e688bbe82f9240e3db52"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2022.json",
+      "bytes": 635,
+      "sha256": "f401fd0bbc76ccc67c43eaad6bf124868ff45e631462bdb729a6828e1f8e455f"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2023.csv.gz",
+      "bytes": 143489,
+      "sha256": "c1396c057ef80c1c345cf3d85105f2d19a9ea99cb0f1bb3aeff0fcf73e421209"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2023.json",
+      "bytes": 635,
+      "sha256": "e2af6616877bdb0cfc9f6aedc67dd8826ec2b09f51968897049f32300ef396e1"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2024.csv.gz",
+      "bytes": 145998,
+      "sha256": "1edd59f2a7d41ec1cdd469b72ff08b748acadcfa4b0c769ac3a93eef09dd0ff2"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2024.json",
+      "bytes": 635,
+      "sha256": "b5307dd0fc2c0536f88f45498d845d740633ad0f920032b5bb34a610967e7fef"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2025.csv.gz",
+      "bytes": 137618,
+      "sha256": "8e8b0294be3653dd36e299b6554cabb2e1e95058672aa4180f360ef2a02ee45f"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/data/stage_2025.json",
+      "bytes": 635,
+      "sha256": "9e79c47ca089221e806c0886e4ae3e33ad00020516cf90bcb64b1cbc24483e64"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/diagnostics.py",
+      "bytes": 2843,
+      "sha256": "08ea7b79fe4ada9845be4204b2c100a23a8ee63fc851d7507db088da0d836a16"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/download_usgs.py",
+      "bytes": 4192,
+      "sha256": "45ccf326f05421d37738fa731070ce386b879f986afa5ade86d6aca624d53312"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/feature_maps.py",
+      "bytes": 6592,
+      "sha256": "46199e5b078ab062ecf412d45b476577eabd3e50193b02fdcf6fb2b5725be9f9"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/hindcast_data.py",
+      "bytes": 7718,
+      "sha256": "e659ef65265fd68f571e6b2f7854984b1e0ee91d70955d8440e43a4e393ca49b"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/make_figures.py",
+      "bytes": 9298,
+      "sha256": "0f8d1e8b59201261ef5bc81a1315d7c0684b1b6b9cd5c22eeff7cd0463d67d5a"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/manuscript/ablation_rows.tex",
+      "bytes": 358,
+      "sha256": "005ebc55dbaa78ed7c635f671e237e3a5f94eb2d80b3279ce648423ae8c5a4ad"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/manuscript/annual_errors.pdf",
+      "bytes": 16090,
+      "sha256": "885bb3477296d3a451f32736c7b638f12c234d7fa0b5056a04fbf7f3585a108a"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/manuscript/data_coverage.pdf",
+      "bytes": 14446,
+      "sha256": "d4e4dc33fb98fc71452ee229dad92b0aaf5f0417965efae68c3dec8e3cf3354a"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/manuscript/manuscript.tex",
+      "bytes": 26906,
+      "sha256": "be5267c47dcdea9807f423e08fe67d8f55f5c5b29ff9ffee6c97a42a0742eea7"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/manuscript/metrics_rows.tex",
+      "bytes": 912,
+      "sha256": "ed6a08193f0cb8a9cc296ebbd03ce3f974d16919c9c60b03e71f6dc06ad7bfaa"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/manuscript/numbers.tex",
+      "bytes": 1434,
+      "sha256": "efb038857a77d8dad5259948ab2dabd042ebd2989e0045cd0845018976ab36d1"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/manuscript/paired_contrast.pdf",
+      "bytes": 13635,
+      "sha256": "f1a704429512b62ce173b43b475933b02597ec824b1060dfe9dc698d6c5cd011"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/manuscript/proposal_numbers.tex",
+      "bytes": 2645,
+      "sha256": "000ae84613be67f554349a606d9e5e1be3373a1c681c0b7a3c12e9c322597149"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/manuscript/proposal_section.tex",
+      "bytes": 4142,
+      "sha256": "22377867f96377dfba88334455b33d84baf59563a9e94d675b97eb555c6f614d"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/manuscript/sensitivity_rows.tex",
+      "bytes": 915,
+      "sha256": "5deb39afc23204f400bacf9a0677d9f9866a87e263301a3150cc538a2bb4a1aa"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/manuscript/shot_rows.tex",
+      "bytes": 257,
+      "sha256": "4a4368dd47c25986c11b4519aa40345f4b13866ac396d65f1609debd20d6441f"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/native_cadence_sensitivity.py",
+      "bytes": 1698,
+      "sha256": "5c958dbcef4f2b4278aded59decf444f5840bbf5d9ba1d7c3da34f3f01546b33"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/outputs/river_stage_manuscript.pdf",
+      "bytes": 119608,
+      "sha256": "449da1942da86124c3c3e8993b1487caea040c5fa42d5837db622f1f4827c3b1"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/proposal_a_diagnostic.py",
+      "bytes": 4037,
+      "sha256": "6ff79ea9316d3f1870aaa836e4dfaa09b7f9cc80799c4b90f0cceb52bf838a06"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/proposal_pilot.py",
+      "bytes": 12051,
+      "sha256": "316be49f2c4ed42309e28191a6e07ed6d491b500e6e41b11f47c28c4b50510d1"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/proposal_pilot_protocol.md",
+      "bytes": 3547,
+      "sha256": "cb928eb762360dd73d7ab2c23e468bc53f83685d7c2d64d750e67569238916a0"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/proposal_shot.py",
+      "bytes": 2282,
+      "sha256": "459be5d6edc300b9efd7d9f1eda789a6d5f3c97c307959e7295f0af2fc84eaeb"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/README.md",
+      "bytes": 2999,
+      "sha256": "d3a1a4c2fa8aa930765475c1837a3a18bbfd6a7d50c8e1ca15b4ea70136b4b6e"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/replicate_iowa_city.py",
+      "bytes": 2878,
+      "sha256": "500aa9b4a6e45e944f4153a80e88369bf166bdf0560aae6aef30b31285e4ee93"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/replication_protocol.md",
+      "bytes": 1831,
+      "sha256": "8bc8c08ff4a2185d8cd36bcd211bef35c4370f5bf946a5a397c54bbd8273ef4d"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/calibration_offsets.json",
+      "bytes": 1549,
+      "sha256": "191dced121d7fc020efcef4ff25a45553eaf89ec227f01bfe2c5582bad988b95"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/circuit_audit.json",
+      "bytes": 249,
+      "sha256": "8e240782e40c44795129e90f7dc56841c68d010b899a727060e5829bf780cd87"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/data_audit.json",
+      "bytes": 2704,
+      "sha256": "fc2e80a851614201ffd02815c5cc196d5de11f3135e9e188e05e39697d41ed47"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/exploratory_ablation.csv",
+      "bytes": 371,
+      "sha256": "bcc0b3130e8176dca59357870d2242b4411e862ebefd06567776bf22cca37c4f"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/fit_selection.json",
+      "bytes": 6238,
+      "sha256": "48638b3d82c0fabeb856319d3cc95ce871415208bd83d510910daaf3cb09d8cf"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/heldout_predictions.csv.gz",
+      "bytes": 3929174,
+      "sha256": "8f13e8bee4e6d3d06973726f9dff749f6509b1472c4e045ce4befa4f777438c5"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/iowa_city/calibration_offsets.json",
+      "bytes": 1543,
+      "sha256": "8d65b101904f4169e4922859aa09ceb037b316c1ce6f45813dd53a2540fa836d"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/iowa_city/data_audit.json",
+      "bytes": 2706,
+      "sha256": "b6d14ce6a3ddeeba937dcdc457b6aa3f1ad18ff028176054098ac20a63ced60d"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/iowa_city/exploratory_ablation.csv",
+      "bytes": 371,
+      "sha256": "d0e4c884e1333f6ea09799bd50cc3300f4405e3b3deef68487e7977f611f90c3"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/iowa_city/fit_selection.json",
+      "bytes": 1238,
+      "sha256": "05565f140fa83bfc7d8cc3e178b4f5761f0865023024bd4e98123a6d88ef3b05"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/iowa_city/heldout_predictions.csv.gz",
+      "bytes": 2740684,
+      "sha256": "ae59bd47dde401a7d18f67de2669f109dbc825506d82ca8b6d989821e24fb216"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/iowa_city/matched_model_weights.npz",
+      "bytes": 7709,
+      "sha256": "3c02d45ee765d2f48040866302cd3dbab8cdbb800638c2fe7c5bf4bcc7ce72b9"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/iowa_city/native_cadence_sensitivity.json",
+      "bytes": 492,
+      "sha256": "edbd75436f7e0d741617461aee4b6f8f17a558677cdd8bf2d5ca90810e649f9c"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/iowa_city/overall_metrics.csv",
+      "bytes": 915,
+      "sha256": "60a1be7a2e50822362e70c83a092344d49a86292e1d5a314558a72912489b8ea"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/iowa_city/primary_contrast.json",
+      "bytes": 813,
+      "sha256": "087ffd05e8e895d1a4c4196dbb7233ca182c72ebef58ff6c9c46e87191dc4319"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/iowa_city/sensitivity_metrics.csv",
+      "bytes": 3699,
+      "sha256": "d3246a3946ac404acfc17d97338c7330116c459283b93a761c20a74bd2b0a000"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/iowa_city/shot_sensitivity.csv",
+      "bytes": 307,
+      "sha256": "c9b7c357c4c1f2a87fca9efa44c7d8aeed365189abd62bf23983002b3be8c424"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/matched_model_weights.npz",
+      "bytes": 7716,
+      "sha256": "36f90ebbc2c4ff51372fa2f502332d3e0520fff9bac55de0ff8f242b61bdd8b1"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/overall_metrics.csv",
+      "bytes": 925,
+      "sha256": "1610e68e7f53f69ba56314ec78e4d7607aab4ec1d3857f5981e980c046e617ab"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/primary_contrast.json",
+      "bytes": 811,
+      "sha256": "79f9e4b04d62ba7181f737a064af978cfac0e8ce2e09c31a0b5c312329d2badf"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/proposal_pilot/contrasts.json",
+      "bytes": 887,
+      "sha256": "671e1907ac940e98a9cee93abd0ee088175845a3112bcf842c7dacbc89ea38f8"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/proposal_pilot/design.json",
+      "bytes": 722,
+      "sha256": "efa86e043a70303deec472d06d3792adfde00c12c0f6967a0f1c50704941ed31"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/proposal_pilot/development.csv",
+      "bytes": 2128,
+      "sha256": "f6709f89ef158359df6608e9912099868286ac2b8f2fff7d39418bdb3486a3f6"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/proposal_pilot/overall.csv",
+      "bytes": 699,
+      "sha256": "c7b1b1d1d1b52d4bcdb5123f831d37b8d5e736e0745cfe79d12934244a03d0d3"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/proposal_pilot/predictions.csv.gz",
+      "bytes": 16707339,
+      "sha256": "05177735254d5b8025a2d0640101997ecb71dbc2631aea3d90b461e5c162cf6e"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/proposal_pilot/seed_metrics.csv",
+      "bytes": 2659,
+      "sha256": "ef82e862667889beec737f2d772b07dfb09d34e7ef3b6f67d2cf18033078cd31"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/proposal_pilot/ungated_a/contrasts.json",
+      "bytes": 868,
+      "sha256": "5a65623562013e4655f5befdc1b1798a28bc8d92a15101219d285fa7b0868a19"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/proposal_pilot/ungated_a/development.csv",
+      "bytes": 294,
+      "sha256": "80b9f2c9aaa48409362ae74c896659553e8e17517878af366c2725db27d669d5"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/proposal_pilot/ungated_a/overall.csv",
+      "bytes": 121,
+      "sha256": "1558cf2203ee2019cc3993da6defe150b3d85c6bfb0eef57fceef6364a88cdd1"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/proposal_pilot/ungated_a/predictions.csv.gz",
+      "bytes": 2429229,
+      "sha256": "b036eb0bdc3e4fc56b3fa7991cbec6610430be4378ff35af667c670048d02f47"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/proposal_pilot/ungated_a/seed_metrics.csv",
+      "bytes": 398,
+      "sha256": "8865c76b688683a620a1bb7d212deb27106cf9b36be709a28aa01e0ffaead229"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/proposal_pilot/ungated_a/shot_sensitivity.csv",
+      "bytes": 428,
+      "sha256": "fe18ec3a6dad42746726448e6dfec032b01ffb0dbb8c9250d0b3c6c29e3e3d93"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/sensitivity_metrics.csv",
+      "bytes": 3700,
+      "sha256": "b8aa4332f9bfc612a83218e47fb80075a099a3086567f61782c9339c9da622b8"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/results/shot_sensitivity.csv",
+      "bytes": 304,
+      "sha256": "fee64d57f5cf3496409456cafc646e92530b0f48780dfed3028d575d6ce38cb9"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/run_hindcast.py",
+      "bytes": 14877,
+      "sha256": "6e8ac25b1f088973841c4bf237c0934b9296621f07cb68334654a6ed7b5f2dca"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/summarize_proposal.py",
+      "bytes": 6540,
+      "sha256": "bd0ae6de6af0764d5b2e129d01b85cfebca1b4bbeef9f58d3fa080de0023d162"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/work/fitted.joblib",
+      "bytes": 196236,
+      "sha256": "be01a94e501d0f32785213677de17654a10efd176cadf4a2b203e74da184981e"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/work/iowa_fitted.joblib",
+      "bytes": 196236,
+      "sha256": "8b070ae30182e0c6b2db27c953bf2f1b4db3665d56b323b5ab4bc8174ad26130"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/work/proposal_a_diagnostic.log",
+      "bytes": 1143,
+      "sha256": "faaecb3219c2c70733fb70092673547b66ec0de5781fd04a54254aac2402b8ee"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/work/proposal_pilot.log",
+      "bytes": 2454,
+      "sha256": "a9959398f1401d093650acecb152aa1a5934a9c1524a706a29979824a4ba3f94"
+    },
+    {
+      "path": "Cedar Rapids Benchmark/work/proposal_shot.log",
+      "bytes": 56,
+      "sha256": "a388871617f92cb583e2e8f35b365bce44cf42b70b1be7ed0cf4200b89c28635"
+    },
+    {
+      "path": "DATA.md",
+      "bytes": 3773,
+      "sha256": "9b4c2e854d953f226c6be76ef64adfe25ba774c476c71b9920e533191be07899"
+    },
+    {
+      "path": "EVIDENCE.md",
+      "bytes": 6745,
+      "sha256": "c49b96de26da1ab13e880b3eb5b2b1e6ee9ecd799b7981672544d4879acd030f"
+    },
+    {
+      "path": "fetch_reference.py",
+      "bytes": 1118,
+      "sha256": "be25208d89677d0750af0165615053f8016cf4aeda7fb18fd477152d37db8a8d"
+    },
+    {
+      "path": "Flood Event Library/acquire.py",
+      "bytes": 9116,
+      "sha256": "d6f26d19a6da75100c01e974585538ee1bbfe3069657bdbb029d11692823ae54"
+    },
+    {
+      "path": "Flood Event Library/data/library/archive_coverage.csv",
+      "bytes": 2636,
+      "sha256": "b286947bdd476514284172d873f3187bb21cd0528c79b6dc780c25ccf8dbc6e2"
+    },
+    {
+      "path": "Flood Event Library/data/library/events.json",
+      "bytes": 260878,
+      "sha256": "63b5426688340031673e8fbb01b0c7af921dd93f8890850bb33ced9ada0aadd0"
+    },
+    {
+      "path": "Flood Event Library/data/library/guidance_pairs.csv.gz",
+      "bytes": 30353,
+      "sha256": "d99ed8cb0e5e04aece9856e8d738bd9ff7919690c450b1df8775b062f84b32b0"
+    },
+    {
+      "path": "Flood Event Library/data/library/hydrographs.npz",
+      "bytes": 26618,
+      "sha256": "777ffe4599fa5f9ece19e838e73620e1be3e9196d8612d8e00913392be64ec7d"
+    },
+    {
+      "path": "Flood Event Library/data/library/split_record.json",
+      "bytes": 25914,
+      "sha256": "37e834321a80bf28e2ebbf0a446f9f74db40035aa00419147b9baeacf3658ec5"
+    },
+    {
+      "path": "Flood Event Library/data/precipitation_audit.json",
+      "bytes": 8451,
+      "sha256": "2b89a0cac0cec4b0f4432162e9dd70ad8417b0e556443adee73d3d321f6e9088"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CIDI4-2016.csv.gz",
+      "bytes": 32019,
+      "sha256": "9e987f6a47128101412347b7c719192d1a6dd5f53469d30eb717ef6555f6353a"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CIDI4-2017.csv.gz",
+      "bytes": 25094,
+      "sha256": "f4581a5cff6e2f4c8cc4f67d8c79b9c91ac6c812cc65701b03063bc6abcf9ef6"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CIDI4-2018.csv.gz",
+      "bytes": 41259,
+      "sha256": "795e1af1af67a91b907c13a85b711283c33a66a422da67e7e8dbd3580a774400"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CIDI4-2019.csv.gz",
+      "bytes": 36779,
+      "sha256": "c046f28abe096dc544e3a7328d77fc5c06f45f1f4abf41db7cae9041b6a9a231"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CIDI4-2020.csv.gz",
+      "bytes": 36477,
+      "sha256": "5cf727ed4e2c5c77c60107f2358f0541eb4cedb8e4456c0b8796a4e79a2cb4bd"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CIDI4-2021.csv.gz",
+      "bytes": 32393,
+      "sha256": "a0101ec4953db694a7cc41a3f2b98208ec450811eb5b611cf883e9864644131e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CIDI4-2022.csv.gz",
+      "bytes": 32205,
+      "sha256": "b35e87aed44ad844472db8282c9c9b6a6aabc3854bb995a8c860e1313daa8645"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CIDI4-2023.csv.gz",
+      "bytes": 31978,
+      "sha256": "f8ddb778c6d4590dc11270f4995abecb6ab600efe7bd731f9caec03a0e53056f"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CIDI4-2024.csv.gz",
+      "bytes": 37141,
+      "sha256": "7b4b1f14f6c1b671c0c26a877a94f52e9a3fcd3de8a3cca92bd25c71423b348e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CIDI4-2025.csv.gz",
+      "bytes": 34332,
+      "sha256": "f624dc997985fd9a6b90f7e273a65787952445786b59a5bb8a36ed9d2c9b21fd"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CRRI4-2017.csv.gz",
+      "bytes": 87,
+      "sha256": "8a6e43b2916e2f12f00c8a8459457e22a3277d7fe1e9ac58a01e6b65a333260e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CRRI4-2018.csv.gz",
+      "bytes": 8746,
+      "sha256": "6d63f7c807aef452a9577e140dc56adf647226fb2657f9e8fbea3f354454fe74"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CRRI4-2019.csv.gz",
+      "bytes": 6930,
+      "sha256": "f29caf9ef1960eebe881b1666149b330c12fd17c2f180a7a7c32807894f8f28c"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CRRI4-2020.csv.gz",
+      "bytes": 87,
+      "sha256": "8a6e43b2916e2f12f00c8a8459457e22a3277d7fe1e9ac58a01e6b65a333260e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CRRI4-2021.csv.gz",
+      "bytes": 87,
+      "sha256": "8a6e43b2916e2f12f00c8a8459457e22a3277d7fe1e9ac58a01e6b65a333260e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CRRI4-2022.csv.gz",
+      "bytes": 87,
+      "sha256": "8a6e43b2916e2f12f00c8a8459457e22a3277d7fe1e9ac58a01e6b65a333260e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CRRI4-2023.csv.gz",
+      "bytes": 87,
+      "sha256": "8a6e43b2916e2f12f00c8a8459457e22a3277d7fe1e9ac58a01e6b65a333260e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CRRI4-2024.csv.gz",
+      "bytes": 4355,
+      "sha256": "aa3c5f3074ba26614bdb3b8fb2e9728c5d36f99bc5ed9f23da5078b1de44ec6b"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/CRRI4-2025.csv.gz",
+      "bytes": 87,
+      "sha256": "8a6e43b2916e2f12f00c8a8459457e22a3277d7fe1e9ac58a01e6b65a333260e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/DEWI4-2021.csv.gz",
+      "bytes": 43468,
+      "sha256": "02500677ec079362088738538c6ca8cb42c2cd81227f529775b5b4a1cdc882dc"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/DEWI4-2022.csv.gz",
+      "bytes": 37050,
+      "sha256": "17c38e192bb2d969405d2847fec1aef3953687c988db375a37e4c682e5293bde"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/DEWI4-2023.csv.gz",
+      "bytes": 36324,
+      "sha256": "3be4c955fb062885024800ed3416f39b058c9823868dd1198bad73c8fc40eeef"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/DEWI4-2024.csv.gz",
+      "bytes": 38832,
+      "sha256": "336c03de0d8820d2a1f63d4f3e9d729d4d2f9e5c12e80c388d723c13a4d54ed1"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/DEWI4-2025.csv.gz",
+      "bytes": 35506,
+      "sha256": "bb6dca0222a0ac33a6c1813569343c785c813e8d10dd1eb7d220c173454cc20a"
+    },
+    {
+      "path": "Flood Event Library/data/raw/hml/FODI4-2024.csv.gz",
+      "bytes": 8441,
+      "sha256": "738bedd0a3ddff418cb359f67867eea6003344b37ee84195188729e56dfe5602"
+    },
+    {
+      "path": "Flood Event Library/data/raw/noaa/CIDI4.json.gz",
+      "bytes": 9394,
+      "sha256": "3285ebc96746abde1235b7c62a644f75ca2f72b9aa3b01f5ef2ac15d4ecc8df4"
+    },
+    {
+      "path": "Flood Event Library/data/raw/noaa/CRRI4.json.gz",
+      "bytes": 4379,
+      "sha256": "cc4a7eeba21147b0d0348b0f7cc844f90ece47023cbf4846f424f96cb57d4989"
+    },
+    {
+      "path": "Flood Event Library/data/raw/noaa/DEWI4.json.gz",
+      "bytes": 4597,
+      "sha256": "07635d7e73131c2844ccd9b75fec5a89e2ef923279303f582aa52128024cd371"
+    },
+    {
+      "path": "Flood Event Library/data/raw/noaa/FODI4.json.gz",
+      "bytes": 3958,
+      "sha256": "4ae62abc09cb334308bb19ddc9ffa066d92c9df201057940b7b0dfa5f993f8ab"
+    },
+    {
+      "path": "Flood Event Library/data/raw/provenance.json",
+      "bytes": 99256,
+      "sha256": "e8be82db1f73bb9079a7841f21bf8197845d20f3a3d3c8c581d2a5498a09cd95"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05421740-2021.csv.gz",
+      "bytes": 92697,
+      "sha256": "db4bd4a56cea1d9cf3345f7978e5f13f96b5d08006e94ccdae59c115bb3ccbeb"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05421740-2022.csv.gz",
+      "bytes": 96355,
+      "sha256": "ece8a1d173a9ddb7a3c375ddbac492023bffcbc07c67a47f509aec166b91ecb1"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05421740-2023.csv.gz",
+      "bytes": 93398,
+      "sha256": "c30693f18701a139475ffff06501e04644f69e23f0af741485ee0778dcba858b"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05421740-2024.csv.gz",
+      "bytes": 96873,
+      "sha256": "35e9659f04baed446648c1d7ff5c172c81568524963cfbdc34518942ad8eb5f0"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05421740-2025.csv.gz",
+      "bytes": 98699,
+      "sha256": "77eb3aeb213c64c4248b5d09f3bfe6eb6444fa2aefa537ea5d92a4bfae548581"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05421740-metadata.json.gz",
+      "bytes": 1321,
+      "sha256": "903b1ffe46761d3666c05180fbb67a20c13da7a5f63cd8fc84f8da1322da682e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05422000-2021.csv.gz",
+      "bytes": 90788,
+      "sha256": "65eff06c84398e31f5e8fd6215e60deb9357ec497edcee8d7b2d450ce0f742f3"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05422000-2022.csv.gz",
+      "bytes": 95058,
+      "sha256": "e1a713fbd6fdebbb77e27810e60abbcaa1edf2d8cf8af4e6bcaf876b3997aef7"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05422000-2023.csv.gz",
+      "bytes": 88537,
+      "sha256": "c2f072ce4166864719bdd04eca7dfa318437593df5a46d1e1e15ab18a62f6efc"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05422000-2024.csv.gz",
+      "bytes": 95985,
+      "sha256": "f58e48872ee837098202c2b141bec6e385a8004bc19fb36e29cc2104b1ed7787"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05422000-2025.csv.gz",
+      "bytes": 95268,
+      "sha256": "56c43b83998a06c14f169f317070e436b8ea91fce45f9f4ad690199b87066e26"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05422000-metadata.json.gz",
+      "bytes": 1326,
+      "sha256": "fe01a0d06c53ac42d37e8bb9e4e15039ed0d4b0cde39d07efae7f9cf22770b38"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464000-2016.csv.gz",
+      "bytes": 97132,
+      "sha256": "0cebdd7450d2f088407c71a358773a20f73de56e13d4414164e8872cf38e87af"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464000-2017.csv.gz",
+      "bytes": 90510,
+      "sha256": "8f7da03a1288a79cbebf00b3af6c3e01832470f9045b9fc3f05cf64115f29bf9"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464000-2018.csv.gz",
+      "bytes": 100582,
+      "sha256": "d9fdf66985c6d52a4db8eb4934ea989347bb4432138f66402876998db2ffe175"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464000-2019.csv.gz",
+      "bytes": 100750,
+      "sha256": "3f1fcd1922f883b0ceb8ba434713152153f34cadff1c15536f1ee8d28c2e6d37"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464000-2020.csv.gz",
+      "bytes": 102514,
+      "sha256": "a0e35df6e465245b5c43c52c77e1aa392385e60ec01323eed340d45990a80398"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464000-2021.csv.gz",
+      "bytes": 97517,
+      "sha256": "7d10713fea9388955a59867b0684c1b6edff342d4daf9024579d189fed6998d6"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464000-2022.csv.gz",
+      "bytes": 97264,
+      "sha256": "c8fee2194341d4552798c1ccf9a838eeeef8a7359a8c6ec878508f39c256c8bd"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464000-2023.csv.gz",
+      "bytes": 94489,
+      "sha256": "4c450c46a85dbc1eca95663ba0cae1d6d8d76c0b1a8a82f58a83f079605edfd3"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464000-2024.csv.gz",
+      "bytes": 101729,
+      "sha256": "1587bdbae2e0783f36f8d17810c9534c81921d008e774f3c697ab326474aeaeb"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464000-2025.csv.gz",
+      "bytes": 103770,
+      "sha256": "a129abd24c1f3991c0d9611b390bdacbcc8d1e8b5d2206704df700c609317efd"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464000-metadata.json.gz",
+      "bytes": 1318,
+      "sha256": "a3ee5faf21968a058b19dcd9b1825dde8ca7a089de2aa55bb0e1b05534233537"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464500-2016.csv.gz",
+      "bytes": 93974,
+      "sha256": "bdf539100ee2f6a831b8039fbdf28f37a0de7f9ed13540c8af8ec22383fe6264"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464500-2017.csv.gz",
+      "bytes": 86058,
+      "sha256": "6323b93f9fbe59f8f514099192089e2323398945cc1ee547e1e3cf09a24be0cd"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464500-2018.csv.gz",
+      "bytes": 101828,
+      "sha256": "0bbf0a84875d6fadc0d30eeff4b22a7836e38173aafac5bfb06e9186327478a2"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464500-2019.csv.gz",
+      "bytes": 92038,
+      "sha256": "03d95171466b9357d1a823aaf4063cf3131a5a812b2431eaa20be94ac5dd7355"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464500-2020.csv.gz",
+      "bytes": 96765,
+      "sha256": "6e38096d23b2cb9775523638083e6c40c3f6692ab70b54bdfec9529e128bc330"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464500-2021.csv.gz",
+      "bytes": 90817,
+      "sha256": "ee5a5ca7b7d0caf8012aee6adb31a239fb8ad8058cee3653fa856d5671477a5e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464500-2022.csv.gz",
+      "bytes": 93371,
+      "sha256": "149a766216a8efe7dd1e1f15365f7a6a7026328807a426545dcededc15d4e0da"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464500-2023.csv.gz",
+      "bytes": 89429,
+      "sha256": "83978619cf10597b8ee9bb28ed9caaf630cef5eb5deadfeab64ccd0d76050257"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464500-2024.csv.gz",
+      "bytes": 92832,
+      "sha256": "aee23e0c18e7983ddd85655da5b6435b9d5011de5aa14083a6b8758aba7d3d5f"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464500-2025.csv.gz",
+      "bytes": 87239,
+      "sha256": "f4932bd715d085844d8469ef26336e2e8800d9a03a28a10b4304a5f22e24b61c"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05464500-metadata.json.gz",
+      "bytes": 1329,
+      "sha256": "e9102d1c3baf22eef2d8ff3e5c2cfc7c02ac77566a6bf50fee8b3d676c5a3839"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05476750-2024.csv.gz",
+      "bytes": 14147,
+      "sha256": "90c2d14f561673f0dc798a29828e1e54483972138a2ddd5417ed462233dfe456"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05476750-metadata.json.gz",
+      "bytes": 1415,
+      "sha256": "45fe1c83bc3753c9f92c7b74a33122e6fa8f41eac08e83ab643fa4973038dbab"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05480500-2024.csv.gz",
+      "bytes": 13741,
+      "sha256": "cd2aacb47f25cde844a63d4faac0970b37d2ae1f078e5da35f9f456609795d5f"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/05480500-metadata.json.gz",
+      "bytes": 1289,
+      "sha256": "5a2252f7b00cad2d09694f16901e332983862f4cade99b727cff61f0c88d257d"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06605850-2017.csv.gz",
+      "bytes": 86198,
+      "sha256": "11e947306cfc9e6f391a21680c0b1d5d2427410139e247d63bc68d838edd4b36"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06605850-2018.csv.gz",
+      "bytes": 93847,
+      "sha256": "90f1d07edcba9afd00b9378d9c7619077f9828e991e2494c619c28c6a565b28c"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06605850-2019.csv.gz",
+      "bytes": 90280,
+      "sha256": "21558adb77535444505c6b30b718543ce6ebe95205f4c62acddd2e96599e3e10"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06605850-2020.csv.gz",
+      "bytes": 86456,
+      "sha256": "b502f92a6f932aff9d3a7d06cec334215c747e6717511d3c134bc7c7427f692b"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06605850-2021.csv.gz",
+      "bytes": 77231,
+      "sha256": "fce509daf9c342d1977700e71d7ca74dfa3bcf7aee4f05ad8739bc78f56352be"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06605850-2022.csv.gz",
+      "bytes": 88705,
+      "sha256": "a4191b0b38bc568fe767a7c5bb059a5e31a09b5d790cc3566f667c6939298148"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06605850-2023.csv.gz",
+      "bytes": 88322,
+      "sha256": "12c56c8636afb25b5d1bf61df26d3a07089556bcfed6018ecabbf30522a60f05"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06605850-2024.csv.gz",
+      "bytes": 90418,
+      "sha256": "82aef61b380cd0644354987abef52f386a697889bb8e89d8736971a24c7e8781"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06605850-2025.csv.gz",
+      "bytes": 92850,
+      "sha256": "708c846235b6330db9193b82335dec9203a2da4f760efc9db796e10c54e0f403"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06605850-metadata.json.gz",
+      "bytes": 1329,
+      "sha256": "350a7de2736e3d173e914c3dc33e19e13a241e75b96cc1de06718c2f912d2d57"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06606600-2017.csv.gz",
+      "bytes": 91589,
+      "sha256": "19fcc1464ce72d12caf3e72d7154eac39d15029c9b6c6079cd8f0869a33bac5f"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06606600-2018.csv.gz",
+      "bytes": 100963,
+      "sha256": "c3692dda41dfe21b871c4d1ee45619678da6142410d47299c8565113cbc85a6e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06606600-2019.csv.gz",
+      "bytes": 97244,
+      "sha256": "5f1bbe31136d0d3bd6242a69f803cc6110eedbdd95c67920e7ba533692d2c273"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06606600-2020.csv.gz",
+      "bytes": 87639,
+      "sha256": "a8dcef440ac56d0e10349c04be1c3cad2c5caace8b15c03dedb723d40131964e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06606600-2021.csv.gz",
+      "bytes": 82990,
+      "sha256": "c21464736e4ccc4ae12a9c447be0334a5225054ebb8288a06c68fc4cc479e9c3"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06606600-2022.csv.gz",
+      "bytes": 87577,
+      "sha256": "b3e7506298b0b73e1c1398e52cc8c4d06d096637859e31c22ea18400f10993dd"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06606600-2023.csv.gz",
+      "bytes": 87410,
+      "sha256": "fae67f6bb192e4b5e111bce8199f15ccedb5e96e46022c1432e519f14807d7ce"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06606600-2024.csv.gz",
+      "bytes": 95634,
+      "sha256": "bba01213bc1ee4739c8acc7aaa42972732c184d4a139ed5d40fa95b8e52dbb90"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06606600-2025.csv.gz",
+      "bytes": 92017,
+      "sha256": "5aec2e4ee32a13c1d4376c576c61d88e2173bd2f2bb84a1e0431174dc891e5e8"
+    },
+    {
+      "path": "Flood Event Library/data/raw/usgs/06606600-metadata.json.gz",
+      "bytes": 1322,
+      "sha256": "38818b953a0a08a57a360f6ca5201b558fde18d2559c4d07f402108fbf2fa078"
+    },
+    {
+      "path": "Flood Event Library/data/raw/weather/20160922-hrrr-apcp.grib2.gz",
+      "bytes": 532014,
+      "sha256": "a8ef988c0b09ad2cd132db66c87402dbde741fa3325a8ab3b8d93c9684ea22d2"
+    },
+    {
+      "path": "Flood Event Library/data/raw/weather/20160922-hrrr.idx.gz",
+      "bytes": 1949,
+      "sha256": "ab26414cec642836d8fcb6e96a86874150c07e3e5ad177791f76e102e8d0440d"
+    },
+    {
+      "path": "Flood Event Library/data/raw/weather/20160922-stageiv.tar.gz",
+      "bytes": 236695,
+      "sha256": "5ebb3389157ff443855e43cff76ae68919ed33434d7da60d1628e5610002c065"
+    },
+    {
+      "path": "Flood Event Library/data/raw/weather/20190314-hrrr-apcp.grib2.gz",
+      "bytes": 404115,
+      "sha256": "bc5ee0949c4f3db7cda2e997ef01f03343572ccc838ed729718463e4aef85b44"
+    },
+    {
+      "path": "Flood Event Library/data/raw/weather/20190314-hrrr.idx.gz",
+      "bytes": 2155,
+      "sha256": "f143b07306d17ea959bbf60d6ac00ef574119a737fc06e67c43861b09cfc178d"
+    },
+    {
+      "path": "Flood Event Library/data/raw/weather/20190314-stageiv.tar.gz",
+      "bytes": 427745,
+      "sha256": "8a7a34d1360d12db0a1387929ae8a1cd6661856d152a9f3779c326b571d8db76"
+    },
+    {
+      "path": "Flood Event Library/data/raw/weather/20190528-hrrr-apcp.grib2.gz",
+      "bytes": 412157,
+      "sha256": "546c7f2c7bbe7bacfd5ab067143d8208f02065187ad66eff7c17aaa84c32fa6e"
+    },
+    {
+      "path": "Flood Event Library/data/raw/weather/20190528-hrrr.idx.gz",
+      "bytes": 2153,
+      "sha256": "ad2b5239bb7e93dd91b2709a669cdd59413abb98422a8693fa13458b24f047d4"
+    },
+    {
+      "path": "Flood Event Library/data/raw/weather/20190528-stageiv.tar.gz",
+      "bytes": 352549,
+      "sha256": "a887697eb07d9e9fce33ddb202e42b238c690157d0f3d1685c8df293e099f070"
+    },
+    {
+      "path": "Flood Event Library/data/raw/weather/20240622-hrrr-apcp.grib2.gz",
+      "bytes": 481732,
+      "sha256": "b99018272f84c499c266a44e75b9b449c5c9cf600ec3cefca0993a4a505d692c"
+    },
+    {
+      "path": "Flood Event Library/data/raw/weather/20240622-hrrr.idx.gz",
+      "bytes": 2507,
+      "sha256": "556de0bb118fadef500e72da53f2f8347f54e3ae3a90d9c316c313df50361003"
+    },
+    {
+      "path": "Flood Event Library/data/raw/weather/20240622-stageiv.tar.gz",
+      "bytes": 527323,
+      "sha256": "4cf1ca6170472a5d1c0661b4207bb69061c4444139074c7c113a13f05a8eebd2"
+    },
+    {
+      "path": "Flood Event Library/data/weather-supplement/provenance.json",
+      "bytes": 3578,
+      "sha256": "7f1c3db2d52437e34bc1b13b7d6abb1a87e06bd2ac7944c198085606bde952b9"
+    },
+    {
+      "path": "Flood Event Library/data/weather-supplement/weather/20240702-hrrr-apcp.grib2.gz",
+      "bytes": 548182,
+      "sha256": "56abf0eb08ae59a869f089467db22fbf51d3a7b67e6be86941f6c7d71dd91fce"
+    },
+    {
+      "path": "Flood Event Library/data/weather-supplement/weather/20240702-hrrr.idx.gz",
+      "bytes": 2502,
+      "sha256": "cc7a34a85f132c41f9c774e8d5bb77cd8be818b5920d21826a9508f1df97135f"
+    },
+    {
+      "path": "Flood Event Library/data/weather-supplement/weather/20240702-stageiv.tar.gz",
+      "bytes": 581849,
+      "sha256": "b71b7e6d7783c99ee67279ff77115638984ae55e278d717f43f07842eae39b81"
+    },
+    {
+      "path": "Flood Event Library/legacy_inputs.json",
+      "bytes": 908,
+      "sha256": "bce9d1221a1e3191062fbc5c2bae0acabe7f0da374a3b0e86e1670c57e3065e2"
+    },
+    {
+      "path": "Flood Event Library/library.py",
+      "bytes": 19502,
+      "sha256": "24f40a0a6d74fdef602f9b8b26fb8745557ef9189c3bc31bbde600b5b0019b05"
+    },
+    {
+      "path": "Flood Event Library/plot_cases.py",
+      "bytes": 5620,
+      "sha256": "3209eeb04718f5207884970360900752ce39b6c7e47415f0fddf04605c090bc5"
+    },
+    {
+      "path": "Flood Event Library/precipitation.py",
+      "bytes": 6964,
+      "sha256": "cca9c6966063fd39f006ded0d4343f42061867271369fa072d2c172080584e91"
+    },
+    {
+      "path": "Flood Event Library/protocol.md",
+      "bytes": 13454,
+      "sha256": "6815b922a1449852bd17a477d5cd05fbd1f23a024ae486d8d316221f1017c0c7"
+    },
+    {
+      "path": "Flood Event Library/REPRODUCE.md",
+      "bytes": 3342,
+      "sha256": "7af503c74293060d2bf1a4ae58845384d74677ac04e7bfece37c7e401dec78d8"
+    },
+    {
+      "path": "Flood Event Library/research-note.md",
+      "bytes": 9490,
+      "sha256": "7828d201e9fa225358bc3dd96a447332a92dd0d2b070b115146ae74dbe826afb"
+    },
+    {
+      "path": "Flood Event Library/results/forecast_eligibility.json",
+      "bytes": 3498,
+      "sha256": "25036d3965120fdb83b00f9fbc317c5ac2035c210e3a807857dd4779fa1867d9"
+    },
+    {
+      "path": "Flood Event Library/results/offline_timing.csv",
+      "bytes": 1639,
+      "sha256": "eaa316f478723e7ab8c3784acd309ecb60b3338716251dfb53c769fddcc8a310"
+    },
+    {
+      "path": "Flood Event Library/results/rankings.json",
+      "bytes": 402715,
+      "sha256": "321e4eba1ce2ece08ad7b0c57582057b5c12859cd6e629b6086ee68229942508"
+    },
+    {
+      "path": "Flood Event Library/results/retrieval_cases.png",
+      "bytes": 351379,
+      "sha256": "bef519e55e7934d6e617057bbfdb1f1cb1819506e62299f47fc8bea8d224969b"
+    },
+    {
+      "path": "Flood Event Library/results/retrieval_examples.json",
+      "bytes": 17447,
+      "sha256": "3cd81f1df6b4369721727a3727c0cc531b15fa2202e60a77dbdc89c69c581821"
+    },
+    {
+      "path": "Flood Event Library/results/retrieval_metrics.csv",
+      "bytes": 12200,
+      "sha256": "daaf9bf50cdc3e53ee7e6ec300f0da16f8fd811554404888a57fff95544f5016"
+    },
+    {
+      "path": "Flood Event Library/results/retrieval_summary.json",
+      "bytes": 6422,
+      "sha256": "384d9bb03e118dedcbbfd7880c7edb2802f7946cb3e42a8aabc56e1458963af7"
+    },
+    {
+      "path": "Flood Event Library/results/run_record.json",
+      "bytes": 1037,
+      "sha256": "f673b8ff49194918cac80d10d97e351c9cca94974e9459e534190bc7f57d0f84"
+    },
+    {
+      "path": "Flood Event Library/results/verification.json",
+      "bytes": 433,
+      "sha256": "1354d557473c94d19d3750ddeb15b854edfcef1e763adb6d91028cd8413f43dd"
+    },
+    {
+      "path": "Flood Event Library/retrieve.py",
+      "bytes": 12785,
+      "sha256": "1820be43b48101963c7436f3c29759306fdbb94dc54d1a28240cf7fad319fb9a"
+    },
+    {
+      "path": "Flood Event Library/run.py",
+      "bytes": 4769,
+      "sha256": "a23fe7cd3ae3cd39b5600dc5e05d1fad5a393379328cf077742a33dfbd6af38d"
+    },
+    {
+      "path": "Flood Event Library/settings.json",
+      "bytes": 2430,
+      "sha256": "82c76ca6766efb6748fcac63ffdee85408097d17c8b21976b592de0ee89dfe5f"
+    },
+    {
+      "path": "Flood Event Library/verify.py",
+      "bytes": 9275,
+      "sha256": "083ae355427d4766c7da1f305d4292a96e18f756920ca58c98e9c4cd2a695a6d"
+    },
+    {
+      "path": "Fort Dodge HQCNN/claim-to-evidence.md",
+      "bytes": 4072,
+      "sha256": "4b73fe367f479d594dcfd0519e184dae53b27d7772e1d85f194691cb16035bc2"
+    },
+    {
+      "path": "Fort Dodge HQCNN/deliverables/fort_dodge_hqcnn_manuscript.pdf",
+      "bytes": 115164,
+      "sha256": "0df3299dd322c5d2dd46ce74b3442e2893e9a0271153519c907a4baa249ccb7c"
+    },
+    {
+      "path": "Fort Dodge HQCNN/experiment.py",
+      "bytes": 20169,
+      "sha256": "21f6ce62201667e5ab74383aa73e3b42d5532953887b3fb281ccfa5ca9545862"
+    },
+    {
+      "path": "Fort Dodge HQCNN/fitted/fit.json",
+      "bytes": 6537,
+      "sha256": "155cbb39ffee4632c61d2416a9f696e49b9c6b2222a4e097f7eea0bdf259fa01"
+    },
+    {
+      "path": "Fort Dodge HQCNN/fitted/models.joblib",
+      "bytes": 101552,
+      "sha256": "7ca1abd544d06a93c563d5b6867e56abfb06a001262e0d1af807bd4448198ea2"
+    },
+    {
+      "path": "Fort Dodge HQCNN/fitted/prefit.json",
+      "bytes": 5990,
+      "sha256": "471b40720186d3f2fe4da3abf9c0fd4ebac686f91a9ad671c2832b56de3413b7"
+    },
+    {
+      "path": "Fort Dodge HQCNN/fitted/seal.json",
+      "bytes": 6009,
+      "sha256": "57ee0de05950bf9f2e0591c9553b1ca050df849b7909c3fb80f77d3f832560e1"
+    },
+    {
+      "path": "Fort Dodge HQCNN/make_report.py",
+      "bytes": 10061,
+      "sha256": "63ad61593bac11a81b3969a7a8a916a506f67225ea6a16815e1296b35b96bb76"
+    },
+    {
+      "path": "Fort Dodge HQCNN/manuscript/evaluation.pdf",
+      "bytes": 24021,
+      "sha256": "5906bdb3f2e3ad92f091ac78a10000e38e8645727b806f588eecbe12b8442348"
+    },
+    {
+      "path": "Fort Dodge HQCNN/manuscript/manuscript.tex",
+      "bytes": 24473,
+      "sha256": "9f2c551356d543840ffa5c4f0a7bb2f72c329784bbbb86f3f11e3458e5d44cfc"
+    },
+    {
+      "path": "Fort Dodge HQCNN/manuscript/pipeline.pdf",
+      "bytes": 21232,
+      "sha256": "1e070f48777f96b0c7e2c2c7399132ce40fbb2ede036f34ce42c12e5f811e3e8"
+    },
+    {
+      "path": "Fort Dodge HQCNN/manuscript/prior_numbers.tex",
+      "bytes": 257,
+      "sha256": "62ecf2750638ac4ca4ba3f28ccd5ed05ab66b199113efb99927d2d10c2d027a5"
+    },
+    {
+      "path": "Fort Dodge HQCNN/manuscript/results.tex",
+      "bytes": 2910,
+      "sha256": "f8cdaa42189e638c995c1ec94faaf77d0f478ba90b026871f371dc784f9dfe28"
+    },
+    {
+      "path": "Fort Dodge HQCNN/protocol.md",
+      "bytes": 4936,
+      "sha256": "8d49a86bed266d9a3f10451cf2d3695ce1f7225ffb6de587fc5dc9fd346b2891"
+    },
+    {
+      "path": "Fort Dodge HQCNN/REPRODUCE.md",
+      "bytes": 2480,
+      "sha256": "a8ad8a035d2031d67ba9cbb17bc960e0d96f8e949fe3c67ebba4e6096c28eaef"
+    },
+    {
+      "path": "Fort Dodge HQCNN/results/predictions.npz",
+      "bytes": 4595085,
+      "sha256": "bf126bc9ebb57bb3862cdea3a844c38da138c37d3b691292f15ea302aeb3056a"
+    },
+    {
+      "path": "Fort Dodge HQCNN/results/score_access.json",
+      "bytes": 257,
+      "sha256": "47b46968d16ac9eb3e01a0c116e251444a0bb10ce15784e6837001c794263cc5"
+    },
+    {
+      "path": "Fort Dodge HQCNN/results/scores.json",
+      "bytes": 34268,
+      "sha256": "143118422c54ebd1ba890b813e45245f0ccefcfe58fa95d8d4dd3460002ba0cd"
+    },
+    {
+      "path": "Fort Dodge HQCNN/results/verification.json",
+      "bytes": 295,
+      "sha256": "e463a638e9cc2711a11012cc3ee50e5f860b017d235bff52a0e21a6024aaf211"
+    },
+    {
+      "path": "Fort Dodge HQCNN/settings.json",
+      "bytes": 1115,
+      "sha256": "8fbb5d038e8c820632623be0a6c846dcdad632d5755a4def08a1dbdfc516a797"
+    },
+    {
+      "path": "Fort Dodge HQCNN/verify.py",
+      "bytes": 3772,
+      "sha256": "65bb994bf89bc4ea54659e0172bcdf056e02b5c33e648b7f59ab102640aea020"
+    },
+    {
+      "path": "Iowa Flood Replay/dashboard.html",
+      "bytes": 6563,
+      "sha256": "e78043202b778313e930b6760bf239020668429a1a88e72f34d4d63640367e5d"
+    },
+    {
+      "path": "Iowa Flood Replay/flood_replay.html",
+      "bytes": 384322,
+      "sha256": "6d08518bd042a4647e244780be34d7dbd73e842b7723fd1b2fc38475b1316c15"
+    },
+    {
+      "path": "Iowa Flood Replay/make_report.py",
+      "bytes": 11858,
+      "sha256": "853389de79fecfca2ea925c413e6acd7154b74ea27739f6c05c99e46d01e9505"
+    },
+    {
+      "path": "Iowa Flood Replay/manuscript/flood_replay.pdf",
+      "bytes": 32564,
+      "sha256": "d121f2ad7f2d04142803dea3b24dc7d8bae761a45913ad00f89c7ea992cc06ab"
+    },
+    {
+      "path": "Iowa Flood Replay/manuscript/manuscript.tex",
+      "bytes": 2374,
+      "sha256": "40c84e0dd47192d8f824b15a754bb9227da8c4da52692fb5f18530758d62dd60"
+    },
+    {
+      "path": "Iowa Flood Replay/manuscript/numbers.tex",
+      "bytes": 2427,
+      "sha256": "e8a3d9ec35efa66c31258910b3d1363ded1e16215ef274551d3b20919480310a"
+    },
+    {
+      "path": "Iowa Flood Replay/manuscript/proposal.tex",
+      "bytes": 22418,
+      "sha256": "56bf1cd7db97566460e15c02e6ebe084f8db6ec47873883f116a3574bf624456"
+    },
+    {
+      "path": "Iowa Flood Replay/manuscript/quantum_weather_fort_dodge_manuscript.pdf",
+      "bytes": 158645,
+      "sha256": "75f9ea87b06253b2f2c1de2d9f645158aeb30f79ca1ec4e19cabac60c22f5b3a"
+    },
+    {
+      "path": "Iowa Flood Replay/manuscript/references.tex",
+      "bytes": 9491,
+      "sha256": "da4ac68ec53e6e235ce572d6f5b6023e1f3bed66a4df7eb3f0a650fd0d4293a1"
+    },
+    {
+      "path": "Iowa Flood Replay/manuscript/review.tex",
+      "bytes": 21001,
+      "sha256": "642d62a98a2965de79d03d7744aea5bfa5ce6cb60b07af5b823cb7c5882e978a"
+    },
+    {
+      "path": "Iowa Flood Replay/manuscript/robustness.pdf",
+      "bytes": 26288,
+      "sha256": "292eb212e3682b1076ec136b51248fe0eb12639d4a6b148742da913b572d1572"
+    },
+    {
+      "path": "Iowa Flood Replay/protocol.md",
+      "bytes": 5344,
+      "sha256": "ea16465f1464d8e4ac592372c79ada9a450ffb4af97e699e5bf4da01832058c4"
+    },
+    {
+      "path": "Iowa Flood Replay/reference-inventory.md",
+      "bytes": 9485,
+      "sha256": "a84f6be6421420e66a920834b9a36033d244b7d08cfedbc43fe43803c71b4865"
+    },
+    {
+      "path": "Iowa Flood Replay/replay.py",
+      "bytes": 22347,
+      "sha256": "6785881c3658a4905a4b8945b8593b0a80d8158c993fc3ed0788d811440f716d"
+    },
+    {
+      "path": "Iowa Flood Replay/REPRODUCE.md",
+      "bytes": 4303,
+      "sha256": "8097adeed7dac268323637a20f4e2ee816f0d185bc2365ec37989c413b43bced"
+    },
+    {
+      "path": "Iowa Flood Replay/results/fit_time.csv",
+      "bytes": 910,
+      "sha256": "649ea3bb60fec2cfecf1e515f4207c7e1102b614f2f65c54a6d19de74bcff046"
+    },
+    {
+      "path": "Iowa Flood Replay/results/latency.csv",
+      "bytes": 72150,
+      "sha256": "127ad0af6b431a0f6187cfa8147ffd47c84b4bced15de5bdb78de48cf782134b"
+    },
+    {
+      "path": "Iowa Flood Replay/results/replay_summary.json",
+      "bytes": 190480,
+      "sha256": "6f71fb1791b00e8955dd0382a46f1771f065b8a63c0718a38879ebcbe4a4f51f"
+    },
+    {
+      "path": "Iowa Flood Replay/results/run_record.json",
+      "bytes": 768,
+      "sha256": "f84ad681d52e321c42f128e83aaa3c276f90ae143c8b28bf6c439722eddfe740"
+    },
+    {
+      "path": "Iowa Flood Replay/results/service_verification.json",
+      "bytes": 199,
+      "sha256": "bed3252d15403883bb762ae35c2553e2a5d2f2d92fbdd3f7f765fafd6c878b52"
+    },
+    {
+      "path": "Iowa Flood Replay/results/timing_summary.json",
+      "bytes": 1974,
+      "sha256": "2e1699279b082860a687f8e6796e6119c549e7d4e2506628ef8e4c732134765b"
+    },
+    {
+      "path": "Iowa Flood Replay/results/traces.npz",
+      "bytes": 18936560,
+      "sha256": "94c0c7563a27b55c771606d6a5703364f9eb63000bc65986ca1adcf76ee6dc13"
+    },
+    {
+      "path": "Iowa Flood Replay/results/verification.json",
+      "bytes": 379,
+      "sha256": "0e0b9dc3b0cb88b5aedb37da38e5c310af58dba4099ed6c1b6586e310c3865b9"
+    },
+    {
+      "path": "Iowa Flood Replay/serve.py",
+      "bytes": 6994,
+      "sha256": "1e2261bfb665b4b246d6a896c987aee6a80f9a5eec75a6a6f3a2a5e04fb457dc"
+    },
+    {
+      "path": "Iowa Flood Replay/settings.json",
+      "bytes": 984,
+      "sha256": "c04cc6fd2c03c340b6e77ca11bb78ba90a3f6f6feaef52162db3c9a1b90e4727"
+    },
+    {
+      "path": "Iowa Flood Replay/source-ledger.md",
+      "bytes": 9844,
+      "sha256": "338677fc401e3c83dfcdf817b016c6cdf5247b2635005e6dfd6321ba004bbccf"
+    },
+    {
+      "path": "Iowa Flood Replay/verify.py",
+      "bytes": 5894,
+      "sha256": "be72a640351231d455387ef8365749b3fcc99c50a9a9de80e3a1f9a444b3c1db"
+    },
+    {
+      "path": "Offline Flood Learning/exact_control.py",
+      "bytes": 2355,
+      "sha256": "4a1e2f1a485a32b09a7caafac4531e21f43ad403069c7597003811d075beb948"
+    },
+    {
+      "path": "Offline Flood Learning/offline.py",
+      "bytes": 17547,
+      "sha256": "85d8f33a72913ce94137c94330ab5b629b5c8084063d84205838da1c62c67700"
+    },
+    {
+      "path": "Offline Flood Learning/plot.py",
+      "bytes": 2258,
+      "sha256": "f4b0b2b5add15166b724a623581d0233b54883787542844869a78b1fae0e81dd"
+    },
+    {
+      "path": "Offline Flood Learning/protocol.md",
+      "bytes": 4468,
+      "sha256": "f43b655a5fb7753f9ad559d3ca7e110d276b7dca893abc679d28bf8246aa558b"
+    },
+    {
+      "path": "Offline Flood Learning/REPRODUCE.md",
+      "bytes": 1948,
+      "sha256": "7f723ddc4d6be0b4a6189ca8d7491e19bfac7f8f0f39f187878f9a9917211625"
+    },
+    {
+      "path": "Offline Flood Learning/research-note.md",
+      "bytes": 17670,
+      "sha256": "1ab3cf4d3f5088041cb22e8276239c9b8bcaac7ad4e7b2cb20d1b9ceb29eeb2e"
+    },
+    {
+      "path": "Offline Flood Learning/results/after_2024_models.joblib",
+      "bytes": 2143677,
+      "sha256": "bf71764cb850a074306aa3c5110b5bd0d65d3d1f36b20061871df8e9bc95e18a"
+    },
+    {
+      "path": "Offline Flood Learning/results/after_2024_predictions.npz",
+      "bytes": 334688,
+      "sha256": "64d914bda2441da247574292364b04c4f6e6410f3711925a2a588d0d7c5f8791"
+    },
+    {
+      "path": "Offline Flood Learning/results/chronology.json",
+      "bytes": 24912,
+      "sha256": "3cb0e3060db44d35aab0b27f85e5e1618d437a0d573d43406886bb678e06ebe3"
+    },
+    {
+      "path": "Offline Flood Learning/results/exact_classical_control.json",
+      "bytes": 439,
+      "sha256": "dc984a334309e86cd327ce1ebe493ee1e1c952eb9e6a12cb7c03efce80a51837"
+    },
+    {
+      "path": "Offline Flood Learning/results/historical_models.joblib",
+      "bytes": 2007877,
+      "sha256": "be98ef26e48f5c3436bba61d465fd2b65a9cb5394fbdd24c3eda9d4e0619e9c8"
+    },
+    {
+      "path": "Offline Flood Learning/results/historical_predictions.npz",
+      "bytes": 4164071,
+      "sha256": "cdc23d46b400d8d86ef15f0618eef1a67419d74437ace507a64f298939cd01d1"
+    },
+    {
+      "path": "Offline Flood Learning/results/offline_comparison.pdf",
+      "bytes": 27980,
+      "sha256": "e0583270f6036e6f4cbce4c5d1e42f734d02b517dc802e64dffc3373fb734160"
+    },
+    {
+      "path": "Offline Flood Learning/results/offline_comparison.png",
+      "bytes": 24159,
+      "sha256": "676825de7f1f91181ab72cd321f2d1a9460ca0f370d3075615ee40098aafe544"
+    },
+    {
+      "path": "Offline Flood Learning/results/run_record.json",
+      "bytes": 709,
+      "sha256": "5b414c2aa11809cefd1ad92e06257204a14a906bb10edbc3a77ed681eb2a74dc"
+    },
+    {
+      "path": "Offline Flood Learning/results/scores.json",
+      "bytes": 132592,
+      "sha256": "e4a0d4369e9f836214b3eb2b55840797208896599b88996cab7a106da4ea944c"
+    },
+    {
+      "path": "Offline Flood Learning/results/timing.json",
+      "bytes": 4960,
+      "sha256": "799fda8fd0e9ce5c0044c5ac642940479328826dae1aaf523c78398fc96affdd"
+    },
+    {
+      "path": "Offline Flood Learning/results/verification.json",
+      "bytes": 302,
+      "sha256": "1fe1480a1659ce1f703a3f14e03dfa6d710225249c943f2e3299e9e7d478659c"
+    },
+    {
+      "path": "Offline Flood Learning/settings.json",
+      "bytes": 804,
+      "sha256": "e98e8a2d9071faa9587bbe33bd8219647f2082e48cc44b77bdeb02a4c83e95f0"
+    },
+    {
+      "path": "Offline Flood Learning/verify.py",
+      "bytes": 4903,
+      "sha256": "caf29c744cf710dc6f359f31de96a934e28f1bad4178142ff66e489fc6076b66"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4356,
+      "sha256": "5080d54fa3f52a89ba31ee4899c690e136deb4d07169fccc3c7eeda68bdf11cc"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 205,
+      "sha256": "c11ef73eec8787ba02cd16c388f1cb86c4d7287c7135beb1e34ff0bc388ff05b"
+    },
+    {
+      "path": "verify_release.py",
+      "bytes": 2071,
+      "sha256": "ddd5401ca3d4c7e8f69bca8d1ece80258883eda90f0e499d316fde2c4a10f082"
+    }
+  ]
+}

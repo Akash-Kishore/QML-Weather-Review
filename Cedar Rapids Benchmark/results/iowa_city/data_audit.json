@@ -1,0 +1,121 @@
+{
+  "raw_rows": 555302,
+  "approved": 555302,
+  "nonfinite": 0,
+  "qualified": 0,
+  "off_grid": 240747,
+  "duplicate_rows_after_quality_mask": 0,
+  "conflicting_timestamps_after_quality_mask": 0,
+  "valid_slots": 314555,
+  "expected_slots": 315600,
+  "cadence_minutes": 30,
+  "typical_intervals_minutes": {
+    "30.0": 314468,
+    "90.0": 40,
+    "60.0": 29,
+    "2910.0": 5,
+    "150.0": 3,
+    "120.0": 2
+  },
+  "window_checks": {
+    "direct_windows": 64,
+    "future_perturbation": "passed",
+    "split_purge": "passed"
+  },
+  "segments": {
+    "train": {
+      "issues": 84850,
+      "first_issue": "2008-01-04T00:00:00+00:00",
+      "last_issue": "2017-12-30T23:00:00+00:00"
+    },
+    "select": {
+      "issues": 17496,
+      "first_issue": "2018-01-01T00:00:00+00:00",
+      "last_issue": "2019-12-30T23:00:00+00:00"
+    },
+    "calibrate": {
+      "issues": 8760,
+      "first_issue": "2020-01-01T00:00:00+00:00",
+      "last_issue": "2020-12-30T23:00:00+00:00"
+    },
+    "test": {
+      "issues": 41693,
+      "first_issue": "2021-01-01T00:00:00+00:00",
+      "last_issue": "2025-12-30T23:00:00+00:00"
+    }
+  },
+  "per_year": {
+    "2008": {
+      "usable_slots": 17428,
+      "expected_slots": 17568
+    },
+    "2009": {
+      "usable_slots": 17494,
+      "expected_slots": 17520
+    },
+    "2010": {
+      "usable_slots": 17520,
+      "expected_slots": 17520
+    },
+    "2011": {
+      "usable_slots": 17514,
+      "expected_slots": 17520
+    },
+    "2012": {
+      "usable_slots": 17514,
+      "expected_slots": 17568
+    },
+    "2013": {
+      "usable_slots": 17419,
+      "expected_slots": 17520
+    },
+    "2014": {
+      "usable_slots": 17472,
+      "expected_slots": 17520
+    },
+    "2015": {
+      "usable_slots": 17519,
+      "expected_slots": 17520
+    },
+    "2016": {
+      "usable_slots": 17280,
+      "expected_slots": 17568
+    },
+    "2017": {
+      "usable_slots": 17520,
+      "expected_slots": 17520
+    },
+    "2018": {
+      "usable_slots": 17520,
+      "expected_slots": 17520
+    },
+    "2019": {
+      "usable_slots": 17520,
+      "expected_slots": 17520
+    },
+    "2020": {
+      "usable_slots": 17568,
+      "expected_slots": 17568
+    },
+    "2021": {
+      "usable_slots": 17383,
+      "expected_slots": 17520
+    },
+    "2022": {
+      "usable_slots": 17461,
+      "expected_slots": 17520
+    },
+    "2023": {
+      "usable_slots": 17516,
+      "expected_slots": 17520
+    },
+    "2024": {
+      "usable_slots": 17559,
+      "expected_slots": 17568
+    },
+    "2025": {
+      "usable_slots": 17348,
+      "expected_slots": 17520
+    }
+  }
+}

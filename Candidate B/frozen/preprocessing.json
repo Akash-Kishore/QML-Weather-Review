@@ -1,0 +1,13 @@
+{
+  "input_center_scale": [
+    5.122079743477168,
+    1.7225428067756103
+  ],
+  "output_center_scale": [
+    5.2376703783676986,
+    1.7950152195897247
+  ],
+  "basis_max_gram_error": 5.960464477539063e-08,
+  "base_parameters": 4707,
+  "head_values": 99
+}

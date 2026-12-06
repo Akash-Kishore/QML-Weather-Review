@@ -1,0 +1,3915 @@
+{
+  "historical": {
+    "issues": 39955,
+    "positives": 717,
+    "models": {
+      "uniform": {
+        "scores": {
+          "all": {
+            "brier": 0.0012690214433427169,
+            "log_loss": 0.005999542293765891,
+            "average_precision": 0.9871068138591768,
+            "mean_probability": 0.018034894947168836,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0011212640537383157,
+            "log_loss": 0.005491032821436564,
+            "average_precision": 0.6305340502793726,
+            "mean_probability": 0.0025305639721654436,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.039020605094433135,
+            "log_loss": 0.18035563986599729,
+            "average_precision": 0.9983708145160513,
+            "mean_probability": 0.7871618422294369,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00017060522591095815,
+            "log_loss": 0.0021772631811330435,
+            "average_precision": null,
+            "mean_probability": 0.00206405787866234,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.001272005100646028,
+            "log_loss": 0.0060090901330789315,
+            "average_precision": 0.9871349008517601,
+            "mean_probability": 0.018073466925170152,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0014699449764769045,
+            "log_loss": 0.0071052420419108605,
+            "average_precision": 0.9804761144008711,
+            "mean_probability": 0.018045109046811853,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 63,
+          "nominally_below_false_flags": 171,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 15.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012690214433427169,
+          "log_loss": 0.005999542293765891,
+          "average_precision": 0.9871068138591768,
+          "mean_probability": 0.018034894947168836,
+          "auroc": 0.9995265988631549
+        }
+      },
+      "direct@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0014380114628391508,
+            "log_loss": 0.00629190380524284,
+            "average_precision": 0.9856431210630259,
+            "mean_probability": 0.01786801870403445,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.001263100275818058,
+            "log_loss": 0.005761236352420434,
+            "average_precision": 0.5301989725224212,
+            "mean_probability": 0.0023493320893971047,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.041588410534087,
+            "log_loss": 0.18450517375689782,
+            "average_precision": 0.9981246487776948,
+            "mean_probability": 0.7877126126589719,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.0004434006631173035,
+            "log_loss": 0.0026018570055798117,
+            "average_precision": null,
+            "mean_probability": 0.002173501074755457,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0014414579177729786,
+            "log_loss": 0.006303724839067749,
+            "average_precision": 0.9856669180003165,
+            "mean_probability": 0.017907729254319892,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0016156627929590495,
+            "log_loss": 0.0073599241368968536,
+            "average_precision": 0.9796954324602614,
+            "mean_probability": 0.017851605459900884,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 185,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 17.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0014380114628391508,
+          "log_loss": 0.00629190380524284,
+          "average_precision": 0.9856431210630259,
+          "mean_probability": 0.01786801870403445,
+          "auroc": 0.9994853315492773
+        }
+      },
+      "raw@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0012638260574177435,
+            "log_loss": 0.006089396225344313,
+            "average_precision": 0.9866972327225007,
+            "mean_probability": 0.01778132678578185,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0011020535368663298,
+            "log_loss": 0.005499952859743771,
+            "average_precision": 0.6492866413419707,
+            "mean_probability": 0.002316445395781173,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.040432080887251885,
+            "log_loss": 0.18597808073694463,
+            "average_precision": 0.9976727605109885,
+            "mean_probability": 0.7832522831308447,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00015747934515559538,
+            "log_loss": 0.0018560952805626433,
+            "average_precision": null,
+            "mean_probability": 0.0017453293038499087,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0012667766592203112,
+            "log_loss": 0.006098900432266402,
+            "average_precision": 0.9867362221557187,
+            "mean_probability": 0.01781903861916761,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0014129543044149183,
+            "log_loss": 0.007112571137983321,
+            "average_precision": 0.9794341272654408,
+            "mean_probability": 0.017775468336441225,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 127,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012638260574177435,
+          "log_loss": 0.006089396225344313,
+          "average_precision": 0.9866972327225007,
+          "mean_probability": 0.01778132678578185,
+          "auroc": 0.9994989629143695
+        }
+      },
+      "fourier_11@1": {
+        "scores": {
+          "all": {
+            "brier": 0.001192050461081094,
+            "log_loss": 0.005817695640141126,
+            "average_precision": 0.9879648198188536,
+            "mean_probability": 0.01791836288809089,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0010583254659633494,
+            "log_loss": 0.0053017626802556676,
+            "average_precision": 0.6728658041104653,
+            "mean_probability": 0.0024187510642227927,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.041710890432792046,
+            "log_loss": 0.18865885516025643,
+            "average_precision": 0.9976615274614089,
+            "mean_probability": 0.7830529996286708,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00016300170726874066,
+            "log_loss": 0.001885369365878878,
+            "average_precision": null,
+            "mean_probability": 0.001767235308357269,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0011948525623845377,
+            "log_loss": 0.005826975479137314,
+            "average_precision": 0.988005708255826,
+            "mean_probability": 0.01795682220362671,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0013643070911614308,
+            "log_loss": 0.006817014473115305,
+            "average_precision": 0.9824930460323971,
+            "mean_probability": 0.01790581874126905,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 104,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.001192050461081094,
+          "log_loss": 0.005817695640141126,
+          "average_precision": 0.9879648198188536,
+          "mean_probability": 0.01791836288809089,
+          "auroc": 0.9995623745319039
+        }
+      },
+      "fourier_23@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0012297185528261792,
+            "log_loss": 0.005914605872156288,
+            "average_precision": 0.9870711972438354,
+            "mean_probability": 0.017865601581687488,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0010729458018338097,
+            "log_loss": 0.005369420880932014,
+            "average_precision": 0.6601031843500622,
+            "mean_probability": 0.0023707016376662273,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.03951560155554137,
+            "log_loss": 0.18149586385759978,
+            "average_precision": 0.9980852921035245,
+            "mean_probability": 0.7860040689001735,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.0001660121614463271,
+            "log_loss": 0.001814625785244298,
+            "average_precision": null,
+            "mean_probability": 0.001695092876131813,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0012326137317593847,
+            "log_loss": 0.005924277191443876,
+            "average_precision": 0.9871062510845889,
+            "mean_probability": 0.017904090686805322,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0013848883871155134,
+            "log_loss": 0.006941391595761151,
+            "average_precision": 0.9789297664314281,
+            "mean_probability": 0.017864492333598308,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 112,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 12.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012297185528261792,
+          "log_loss": 0.005914605872156288,
+          "average_precision": 0.9870711972438354,
+          "mean_probability": 0.017865601581687488,
+          "auroc": 0.9995440335035138
+        }
+      },
+      "fourier_37@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0012946825608375215,
+            "log_loss": 0.006076911360059688,
+            "average_precision": 0.9878495436611713,
+            "mean_probability": 0.01783402066473884,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0011174654642169784,
+            "log_loss": 0.0054505778939029,
+            "average_precision": 0.649348667203228,
+            "mean_probability": 0.0023942497198753358,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.03992910359641369,
+            "log_loss": 0.1813865510254641,
+            "average_precision": 0.9978032743990191,
+            "mean_probability": 0.7839210391208861,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00011975320004970853,
+            "log_loss": 0.0018252464517019777,
+            "average_precision": null,
+            "mean_probability": 0.0017454193735644222,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0012976820611841052,
+            "log_loss": 0.0060858623120507785,
+            "average_precision": 0.9878957045613351,
+            "mean_probability": 0.017871349414771167,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.001457277029397952,
+            "log_loss": 0.007097762728971673,
+            "average_precision": 0.9807337557818439,
+            "mean_probability": 0.017830800961349154,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 62,
+          "nominally_below_false_flags": 154,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 15.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012946825608375215,
+          "log_loss": 0.006076911360059688,
+          "average_precision": 0.9878495436611713,
+          "mean_probability": 0.01783402066473884,
+          "auroc": 0.9995521554511636
+        }
+      },
+      "hqcnn_11@1": {
+        "scores": {
+          "all": {
+            "brier": 0.001248742849402303,
+            "log_loss": 0.006065397758743238,
+            "average_precision": 0.9867781545340466,
+            "mean_probability": 0.017930270580168012,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0010948184918407463,
+            "log_loss": 0.005512065660310148,
+            "average_precision": 0.6553651940623498,
+            "mean_probability": 0.0024474875280321596,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.040341878669693264,
+            "log_loss": 0.17913374709106597,
+            "average_precision": 0.9977279928051735,
+            "mean_probability": 0.7851193103446933,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.0001420125823413676,
+            "log_loss": 0.001847129119240535,
+            "average_precision": null,
+            "mean_probability": 0.001744998755422805,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0012516532247961883,
+            "log_loss": 0.006074565663262347,
+            "average_precision": 0.986818526822217,
+            "mean_probability": 0.01796806465257034,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0014219185509959393,
+            "log_loss": 0.007109824542040567,
+            "average_precision": 0.9795866919928372,
+            "mean_probability": 0.017910455271533274,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 135,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.001248742849402303,
+          "log_loss": 0.006065397758743238,
+          "average_precision": 0.9867781545340466,
+          "mean_probability": 0.017930270580168012,
+          "auroc": 0.9993759607268821
+        }
+      },
+      "hqcnn_23@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0011958842629278485,
+            "log_loss": 0.00592839197628418,
+            "average_precision": 0.9870324422809454,
+            "mean_probability": 0.017927577930502897,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.001055282822415322,
+            "log_loss": 0.005417627393010856,
+            "average_precision": 0.6643543890231095,
+            "mean_probability": 0.0024155731942605233,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.04105664999104378,
+            "log_loss": 0.18484792256220975,
+            "average_precision": 0.9977279928051735,
+            "mean_probability": 0.7846643277922608,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00011059531381884023,
+            "log_loss": 0.0017428813683700469,
+            "average_precision": null,
+            "mean_probability": 0.001668460566848848,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0011986596135129507,
+            "log_loss": 0.005937347948808933,
+            "average_precision": 0.9870691133270099,
+            "mean_probability": 0.017965487574315073,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0013774879549057297,
+            "log_loss": 0.006988138757289348,
+            "average_precision": 0.9808158805238621,
+            "mean_probability": 0.017914209099977457,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 59,
+          "nominally_below_false_flags": 113,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 12.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0011958842629278485,
+          "log_loss": 0.00592839197628418,
+          "average_precision": 0.9870324422809454,
+          "mean_probability": 0.017927577930502897,
+          "auroc": 0.999531113030995
+        }
+      },
+      "hqcnn_37@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0012964818332407428,
+            "log_loss": 0.006124718648631512,
+            "average_precision": 0.9870198083263615,
+            "mean_probability": 0.017818002318846494,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0011165600642874896,
+            "log_loss": 0.0054900014968995,
+            "average_precision": 0.6467212675612647,
+            "mean_probability": 0.0023884655756026807,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.04193087504494991,
+            "log_loss": 0.19055736528409792,
+            "average_precision": 0.9977828395253003,
+            "mean_probability": 0.7817649608109605,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00013357841738251345,
+            "log_loss": 0.0018267192851209612,
+            "average_precision": null,
+            "mean_probability": 0.0017346902764154987,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0012995256339402212,
+            "log_loss": 0.006134448914959887,
+            "average_precision": 0.9870622265091975,
+            "mean_probability": 0.017855935944053363,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0014502982603635374,
+            "log_loss": 0.0071253816812272735,
+            "average_precision": 0.9800406359580915,
+            "mean_probability": 0.017802782545671008,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 113,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012964818332407428,
+          "log_loss": 0.006124718648631512,
+          "average_precision": 0.9870198083263615,
+          "mean_probability": 0.017818002318846494,
+          "auroc": 0.9995179437460753
+        }
+      },
+      "no_cnot_11@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0011266132493029362,
+            "log_loss": 0.005753686643582865,
+            "average_precision": 0.9875694526401044,
+            "mean_probability": 0.01794255187529968,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0009976602443279245,
+            "log_loss": 0.005246731725725075,
+            "average_precision": 0.6927275832595573,
+            "mean_probability": 0.002429303185385703,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.040629553786337584,
+            "log_loss": 0.18608859418787357,
+            "average_precision": 0.997801573178677,
+            "mean_probability": 0.7839526969011485,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00010730952386628172,
+            "log_loss": 0.0017368740388778096,
+            "average_precision": null,
+            "mean_probability": 0.0016674334648981953,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0011292643198932886,
+            "log_loss": 0.0057627663930836315,
+            "average_precision": 0.9876079441385835,
+            "mean_probability": 0.017981020133650605,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0013039690573339565,
+            "log_loss": 0.006787675297358538,
+            "average_precision": 0.9806296114905464,
+            "mean_probability": 0.017930016911121064,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 61,
+          "nominally_below_false_flags": 97,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0011266132493029362,
+          "log_loss": 0.005753686643582865,
+          "average_precision": 0.9875694526401044,
+          "mean_probability": 0.01794255187529968,
+          "auroc": 0.9995168063179583
+        }
+      },
+      "no_cnot_23@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0011319441542948763,
+            "log_loss": 0.005771102455695091,
+            "average_precision": 0.9877880179109662,
+            "mean_probability": 0.017957179125959174,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0009935035089143325,
+            "log_loss": 0.005242886265180125,
+            "average_precision": 0.6981067577833009,
+            "mean_probability": 0.00245126965532745,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.04064607061544007,
+            "log_loss": 0.18817441331541562,
+            "average_precision": 0.997818703230773,
+            "mean_probability": 0.7842137655296144,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00011011914468859645,
+            "log_loss": 0.0017892847385564618,
+            "average_precision": null,
+            "mean_probability": 0.0017191254858529242,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.00113462081906797,
+            "log_loss": 0.00578045005071734,
+            "average_precision": 0.9878185439169381,
+            "mean_probability": 0.0179959019623817,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.001303052413118874,
+            "log_loss": 0.0067598066133192185,
+            "average_precision": 0.981196933303874,
+            "mean_probability": 0.017945089170608736,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 61,
+          "nominally_below_false_flags": 117,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0011319441542948763,
+          "log_loss": 0.005771102455695091,
+          "average_precision": 0.9877880179109662,
+          "mean_probability": 0.017957179125959174,
+          "auroc": 0.9995465393998346
+        }
+      },
+      "no_cnot_37@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0011706643059357909,
+            "log_loss": 0.00574755755375266,
+            "average_precision": 0.9880146998785067,
+            "mean_probability": 0.017914292179653266,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0010138778516724223,
+            "log_loss": 0.00518875281103246,
+            "average_precision": 0.694775250604271,
+            "mean_probability": 0.0024260907769359293,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.040202370517895235,
+            "log_loss": 0.187848295603311,
+            "average_precision": 0.9978749689967537,
+            "mean_probability": 0.7849218306657499,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.0001684378555797312,
+            "log_loss": 0.0019448935614610312,
+            "average_precision": null,
+            "mean_probability": 0.0018300140685597733,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.001173448078631084,
+            "log_loss": 0.005757249393732342,
+            "average_precision": 0.9880409559776783,
+            "mean_probability": 0.017953305589862852,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0013226710863380004,
+            "log_loss": 0.006704939180554149,
+            "average_precision": 0.9813360899018073,
+            "mean_probability": 0.017902066083591645,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 61,
+          "nominally_below_false_flags": 102,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0011706643059357909,
+          "log_loss": 0.00574755755375266,
+          "average_precision": 0.9880146998785067,
+          "mean_probability": 0.017914292179653266,
+          "auroc": 0.9993714821036705
+        }
+      },
+      "direct@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0013057437222858837,
+            "log_loss": 0.005864371078681206,
+            "average_precision": 0.9867988244440875,
+            "mean_probability": 0.017988231896170524,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0011775633933859657,
+            "log_loss": 0.0054573493726111835,
+            "average_precision": 0.6075008052148204,
+            "mean_probability": 0.0024068582138427564,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.03892689210369325,
+            "log_loss": 0.17514973444401527,
+            "average_precision": 0.9981167685289739,
+            "mean_probability": 0.7909485837687161,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00023415161524097217,
+            "log_loss": 0.002027764932819466,
+            "average_precision": null,
+            "mean_probability": 0.00187052187420671,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0013088644246807511,
+            "log_loss": 0.005875167402861482,
+            "average_precision": 0.9868227829388607,
+            "mean_probability": 0.018028240631767386,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0015402332171018708,
+            "log_loss": 0.007051095891654147,
+            "average_precision": 0.9807444504887125,
+            "mean_probability": 0.018006400575592503,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 58,
+          "nominally_below_false_flags": 146,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 14.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0013057437222858837,
+          "log_loss": 0.005864371078681206,
+          "average_precision": 0.9867988244440875,
+          "mean_probability": 0.017988231896170524,
+          "auroc": 0.9995678128600892
+        }
+      },
+      "raw@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0013019062772461013,
+            "log_loss": 0.006318547987137022,
+            "average_precision": 0.9855467030082008,
+            "mean_probability": 0.017820371630662073,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0011545531969484725,
+            "log_loss": 0.005762853764849244,
+            "average_precision": 0.6211043314250272,
+            "mean_probability": 0.002355580179340132,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.03990443219312099,
+            "log_loss": 0.18485863251505788,
+            "average_precision": 0.9978295205877308,
+            "mean_probability": 0.7840819333690954,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00010286363907855048,
+            "log_loss": 0.0018612654960765195,
+            "average_precision": null,
+            "mean_probability": 0.001797341024027831,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0013049064814910792,
+            "log_loss": 0.006327956118180689,
+            "average_precision": 0.9855856759545121,
+            "mean_probability": 0.017857551421960223,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0014933915251282457,
+            "log_loss": 0.007408294436978025,
+            "average_precision": 0.9760324910396829,
+            "mean_probability": 0.017816520639399498,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 173,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0013019062772461013,
+          "log_loss": 0.006318547987137022,
+          "average_precision": 0.9855467030082008,
+          "mean_probability": 0.017820371630662073,
+          "auroc": 0.9994541411376257
+        }
+      },
+      "fourier_11@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0012389563159626092,
+            "log_loss": 0.005978103965528986,
+            "average_precision": 0.987842451715163,
+            "mean_probability": 0.0180301252835516,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.001096774270036077,
+            "log_loss": 0.0054388714158751655,
+            "average_precision": 0.6445117563966031,
+            "mean_probability": 0.0025543158440756823,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.038965989370374675,
+            "log_loss": 0.17902431508362082,
+            "average_precision": 0.9978217708908999,
+            "mean_probability": 0.7851605797313465,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00017663022897625622,
+            "log_loss": 0.0021544276646295398,
+            "average_precision": null,
+            "mean_probability": 0.0020301590271802447,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.00124186939239614,
+            "log_loss": 0.00598747120781364,
+            "average_precision": 0.9878750147345643,
+            "mean_probability": 0.018068555858926083,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0014120896233579723,
+            "log_loss": 0.006987743704834899,
+            "average_precision": 0.9798510456652435,
+            "mean_probability": 0.01801334520762432,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 63,
+          "nominally_below_false_flags": 164,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 16.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012389563159626092,
+          "log_loss": 0.005978103965528986,
+          "average_precision": 0.987842451715163,
+          "mean_probability": 0.0180301252835516,
+          "auroc": 0.9995551411999709
+        }
+      },
+      "fourier_23@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0012928461785015972,
+            "log_loss": 0.006135363967527125,
+            "average_precision": 0.987197392646494,
+            "mean_probability": 0.01785561037654989,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0011233718864240936,
+            "log_loss": 0.005528560904767041,
+            "average_precision": 0.6330181771451582,
+            "mean_probability": 0.002410793209836676,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.03905942831709538,
+            "log_loss": 0.17791996489168418,
+            "average_precision": 0.9977640717606575,
+            "mean_probability": 0.7845687543059852,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00013920030582756845,
+            "log_loss": 0.0019885375517122226,
+            "average_precision": null,
+            "mean_probability": 0.0018958723849209606,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0012959015004603363,
+            "log_loss": 0.006145430857192898,
+            "average_precision": 0.9872373837412856,
+            "mean_probability": 0.01789393511643622,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0014624461893607426,
+            "log_loss": 0.007159622977173953,
+            "average_precision": 0.9781361041297306,
+            "mean_probability": 0.017841173788289446,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 150,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012928461785015972,
+          "log_loss": 0.006135363967527125,
+          "average_precision": 0.987197392646494,
+          "mean_probability": 0.01785561037654989,
+          "auroc": 0.9995257635643814
+        }
+      },
+      "fourier_37@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0012339102677036292,
+            "log_loss": 0.005961039095923493,
+            "average_precision": 0.9870550577620999,
+            "mean_probability": 0.017984464689945936,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0011059522554435152,
+            "log_loss": 0.00548544135093121,
+            "average_precision": 0.6379192319650406,
+            "mean_probability": 0.002456089536824757,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.03929385988285893,
+            "log_loss": 0.1796945301673638,
+            "average_precision": 0.9976742465306957,
+            "mean_probability": 0.786261663507079,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.0001370220680818673,
+            "log_loss": 0.0019740653486592175,
+            "average_precision": null,
+            "mean_probability": 0.0018830897017334378,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0012368232810184368,
+            "log_loss": 0.0059707207574441765,
+            "average_precision": 0.9870896930307497,
+            "mean_probability": 0.018023134592158208,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0014240778129839373,
+            "log_loss": 0.007038715047254014,
+            "average_precision": 0.9786433929069541,
+            "mean_probability": 0.017980224750011535,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 153,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012339102677036292,
+          "log_loss": 0.005961039095923493,
+          "average_precision": 0.9870550577620999,
+          "mean_probability": 0.017984464689945936,
+          "auroc": 0.9995020730693776
+        }
+      },
+      "hqcnn_11@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0012443684301129139,
+            "log_loss": 0.006069635202113316,
+            "average_precision": 0.9869723714935505,
+            "mean_probability": 0.017934102292237217,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0010828645144242955,
+            "log_loss": 0.005494107481083283,
+            "average_precision": 0.6530313942527592,
+            "mean_probability": 0.002467553266314478,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.03997020376615679,
+            "log_loss": 0.18053257486407506,
+            "average_precision": 0.9977368984616282,
+            "mean_probability": 0.7848178269408992,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.0001561794390754583,
+            "log_loss": 0.0020127076299674422,
+            "average_precision": null,
+            "mean_probability": 0.0019056191545617984,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0012472695930197113,
+            "log_loss": 0.006078836106850737,
+            "average_precision": 0.9870080047932348,
+            "mean_probability": 0.01797192770114897,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.001421711590332974,
+            "log_loss": 0.007087087990931801,
+            "average_precision": 0.9790028675088813,
+            "mean_probability": 0.017917753607242744,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 61,
+          "nominally_below_false_flags": 163,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012443684301129139,
+          "log_loss": 0.006069635202113316,
+          "average_precision": 0.9869723714935505,
+          "mean_probability": 0.017934102292237217,
+          "auroc": 0.9995271320325847
+        }
+      },
+      "hqcnn_23@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0013689226774735476,
+            "log_loss": 0.00626354544249854,
+            "average_precision": 0.9873483108626544,
+            "mean_probability": 0.017795278661303402,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0011491676210717298,
+            "log_loss": 0.005530548370162671,
+            "average_precision": 0.6304383724203189,
+            "mean_probability": 0.002415650931113745,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.04121631026937159,
+            "log_loss": 0.18751909778707243,
+            "average_precision": 0.99785320789828,
+            "mean_probability": 0.7825263319031589,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00017513304323994516,
+            "log_loss": 0.0021013763768290743,
+            "average_precision": null,
+            "mean_probability": 0.001977548521692138,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0013721514167878135,
+            "log_loss": 0.006273708822066828,
+            "average_precision": 0.9873782669161782,
+            "mean_probability": 0.01783325090933945,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.001521993343985808,
+            "log_loss": 0.007222952674231265,
+            "average_precision": 0.9820295660851994,
+            "mean_probability": 0.01777367406865815,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 64,
+          "nominally_below_false_flags": 174,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 16.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0013689226774735476,
+          "log_loss": 0.00626354544249854,
+          "average_precision": 0.9873483108626544,
+          "mean_probability": 0.017795278661303402,
+          "auroc": 0.9995336011550013
+        }
+      },
+      "hqcnn_37@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0012865582177904486,
+            "log_loss": 0.006132627536590426,
+            "average_precision": 0.9864813415880526,
+            "mean_probability": 0.017878999871715102,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0010962620531821021,
+            "log_loss": 0.005497482635310097,
+            "average_precision": 0.6511997768482762,
+            "mean_probability": 0.0024369762648931313,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.04049629538322898,
+            "log_loss": 0.1844853892342346,
+            "average_precision": 0.9977234570426,
+            "mean_probability": 0.7843278250196932,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00020917998254280752,
+            "log_loss": 0.0021636633959664303,
+            "average_precision": null,
+            "mean_probability": 0.0020071621700253534,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0012895642522384137,
+            "log_loss": 0.0061420577322908905,
+            "average_precision": 0.9865196392130477,
+            "mean_probability": 0.017916768457124636,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0014369072728368905,
+            "log_loss": 0.007090644512659165,
+            "average_precision": 0.9796228585274419,
+            "mean_probability": 0.017865208504785596,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 151,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012865582177904486,
+          "log_loss": 0.006132627536590426,
+          "average_precision": 0.9864813415880526,
+          "mean_probability": 0.017878999871715102,
+          "auroc": 0.9994788268822321
+        }
+      },
+      "no_cnot_11@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0011926424161507402,
+            "log_loss": 0.005799664725818328,
+            "average_precision": 0.9872841825165773,
+            "mean_probability": 0.01796127267074743,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0010612001283599318,
+            "log_loss": 0.005309490741644919,
+            "average_precision": 0.6626678455146972,
+            "mean_probability": 0.002439753346904939,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.03958480171156674,
+            "log_loss": 0.17902544033330536,
+            "average_precision": 0.9977296940255156,
+            "mean_probability": 0.7865714887744744,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00018191592299691856,
+            "log_loss": 0.0019429471574516485,
+            "average_precision": null,
+            "mean_probability": 0.0018130825969577531,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.00119546052302881,
+            "log_loss": 0.005809128973127707,
+            "average_precision": 0.9873134843572875,
+            "mean_probability": 0.018000055667590404,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.001363968611222965,
+            "log_loss": 0.0068482134560027075,
+            "average_precision": 0.9808995220564656,
+            "mean_probability": 0.017946986965629394,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 61,
+          "nominally_below_false_flags": 134,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0011926424161507402,
+          "log_loss": 0.005799664725818328,
+          "average_precision": 0.9872841825165773,
+          "mean_probability": 0.01796127267074743,
+          "auroc": 0.9994994605391707
+        }
+      },
+      "no_cnot_23@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0012325221730934911,
+            "log_loss": 0.005898922383854509,
+            "average_precision": 0.9870128968979792,
+            "mean_probability": 0.017923439824718824,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0011001448931761213,
+            "log_loss": 0.005395339503125761,
+            "average_precision": 0.6462732829078388,
+            "mean_probability": 0.0024075643177574007,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.03905997519688128,
+            "log_loss": 0.1810741197452485,
+            "average_precision": 0.9978579030941647,
+            "mean_probability": 0.7861650153781674,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00016886368060253874,
+            "log_loss": 0.0019172768910817445,
+            "average_precision": null,
+            "mean_probability": 0.0018006379512425887,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0012354298160336947,
+            "log_loss": 0.005908483723588839,
+            "average_precision": 0.9870431398439519,
+            "mean_probability": 0.017961993078363388,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0014015532818210043,
+            "log_loss": 0.006929241025261765,
+            "average_precision": 0.9797664378725245,
+            "mean_probability": 0.017915037343891955,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 61,
+          "nominally_below_false_flags": 136,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012325221730934911,
+          "log_loss": 0.005898922383854509,
+          "average_precision": 0.9870128968979792,
+          "mean_probability": 0.017923439824718824,
+          "auroc": 0.9993276022595864
+        }
+      },
+      "no_cnot_37@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.001226487176714237,
+            "log_loss": 0.005936551672554787,
+            "average_precision": 0.9865531961610664,
+            "mean_probability": 0.017927858606460415,
+            "issues": 39955,
+            "positives": 717
+          },
+          "below_stage": {
+            "brier": 0.0010764079826301547,
+            "log_loss": 0.00539341179546674,
+            "average_precision": 0.6555760956946491,
+            "mean_probability": 0.0024303248737819498,
+            "issues": 39316,
+            "positives": 78
+          },
+          "june_event": {
+            "brier": 0.039225296932981525,
+            "log_loss": 0.17969986674084004,
+            "average_precision": 0.9978766702170958,
+            "mean_probability": 0.7862820544197744,
+            "issues": 336,
+            "positives": 282
+          },
+          "2025": {
+            "brier": 0.00015530451165301633,
+            "log_loss": 0.0019384704734995352,
+            "average_precision": null,
+            "mean_probability": 0.0018330279156730904,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.001229396802137297,
+            "log_loss": 0.005946432595385435,
+            "average_precision": 0.986581438874764,
+            "mean_probability": 0.01796664297731749,
+            "issues": 39859,
+            "positives": 717
+          },
+          "lag_common_delayed": {
+            "brier": 0.0013897761253761798,
+            "log_loss": 0.0069678854965104006,
+            "average_precision": 0.9792811431756165,
+            "mean_probability": 0.017915019992694493,
+            "issues": 39859
+          }
+        },
+        "policy": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 63,
+          "nominally_below_false_flags": 148,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 15.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.001226487176714237,
+          "log_loss": 0.005936551672554787,
+          "average_precision": 0.9865531961610664,
+          "mean_probability": 0.017927858606460415,
+          "auroc": 0.9993181829329906
+        }
+      }
+    },
+    "contrasts": {
+      "hqcnn-fourier@1": {
+        "mean": 8.219123608699648e-06,
+        "intervals": {
+          "14": [
+            -1.2449561534807257e-05,
+            3.0491275413535202e-05
+          ],
+          "7": [
+            -1.1809050380421438e-05,
+            2.9880811378176925e-05
+          ],
+          "28": [
+            -1.3379095499280183e-05,
+            3.357505657179832e-05
+          ]
+        }
+      },
+      "hqcnn-no_cnot@1": {
+        "mean": 0.00010396241201243012,
+        "intervals": {
+          "14": [
+            8.253337633261229e-06,
+            0.00024142829460756056
+          ],
+          "7": [
+            1.2697579873979557e-05,
+            0.0002355784291318249
+          ],
+          "28": [
+            4.0844611665818926e-06,
+            0.00027873346303850964
+          ]
+        }
+      },
+      "hqcnn-raw@1": {
+        "mean": -1.678974222744567e-05,
+        "intervals": {
+          "14": [
+            -8.985324232676756e-05,
+            4.017379555385204e-05
+          ],
+          "7": [
+            -9.14636224745054e-05,
+            4.1583658731446924e-05
+          ],
+          "28": [
+            -7.967539946200361e-05,
+            3.3000348713034755e-05
+          ]
+        }
+      },
+      "hqcnn-uniform@1": {
+        "mean": -2.198512815241909e-05,
+        "intervals": {
+          "14": [
+            -8.908831646365083e-05,
+            4.18302200487316e-05
+          ],
+          "7": [
+            -8.946301308284098e-05,
+            4.299324855553846e-05
+          ],
+          "28": [
+            -9.368571008037037e-05,
+            5.041826692497933e-05
+          ]
+        }
+      },
+      "direct-uniform@1": {
+        "mean": 0.00016899001949643392,
+        "intervals": {
+          "14": [
+            1.0718485519333865e-05,
+            0.00038800903159316827
+          ],
+          "7": [
+            -8.099727419202296e-07,
+            0.00038007449752491135
+          ],
+          "28": [
+            -2.9291752459160667e-06,
+            0.00041137196731458754
+          ]
+        }
+      },
+      "hqcnn-fourier@0.5": {
+        "mean": 4.471218773635835e-05,
+        "intervals": {
+          "14": [
+            -3.180001660889563e-05,
+            0.000147442407832308
+          ],
+          "7": [
+            -3.5583371965551243e-05,
+            0.0001495650755277764
+          ],
+          "28": [
+            -1.5691440428975523e-05,
+            0.0001308995674449381
+          ]
+        }
+      },
+      "hqcnn-no_cnot@0.5": {
+        "mean": 8.273251980614735e-05,
+        "intervals": {
+          "14": [
+            -7.0099616576292726e-06,
+            0.00023854346016985073
+          ],
+          "7": [
+            -7.68590961605985e-06,
+            0.00023939250388022173
+          ],
+          "28": [
+            -8.586602674685746e-06,
+            0.0002476068822418369
+          ]
+        }
+      },
+      "hqcnn-raw@0.5": {
+        "mean": -1.956502120464358e-06,
+        "intervals": {
+          "14": [
+            -0.00013133881998703484,
+            9.930030068155716e-05
+          ],
+          "7": [
+            -0.00013925046351780514,
+            0.00011895581489867068
+          ],
+          "28": [
+            -0.0001093587892420326,
+            6.914136290781259e-05
+          ]
+        }
+      },
+      "hqcnn-uniform@0.5": {
+        "mean": 3.0928331782919903e-05,
+        "intervals": {
+          "14": [
+            -3.195579507738469e-05,
+            0.00011236285574051494
+          ],
+          "7": [
+            -3.529066887899015e-05,
+            0.00012006324315372669
+          ],
+          "28": [
+            -2.941909252602418e-05,
+            0.00010862514021349461
+          ]
+        }
+      },
+      "direct-uniform@0.5": {
+        "mean": 3.672227894316663e-05,
+        "intervals": {
+          "14": [
+            -7.852926447024805e-05,
+            0.0001707774575225232
+          ],
+          "7": [
+            -9.946530515615514e-05,
+            0.00017447872518397932
+          ],
+          "28": [
+            -6.160986048939415e-05,
+            0.00016265643187431776
+          ]
+        }
+      }
+    },
+    "offline_triage": {
+      "average_precision": {
+        "raw": {
+          "0": 0.5950047747866893,
+          "1": 0.19404122407395755
+        },
+        "fourier_11": {
+          "0": 0.6795348633199307,
+          "1": 0.19937218699289705
+        },
+        "fourier_23": {
+          "0": 0.5905513021702786,
+          "1": 0.19354209879825426
+        },
+        "fourier_37": {
+          "0": 0.5044732048048923,
+          "1": 0.20675158247043762
+        },
+        "hqcnn_11": {
+          "0": 0.5199335337375885,
+          "1": 0.24018066744421168
+        },
+        "hqcnn_23": {
+          "0": 0.6473781820162121,
+          "1": 0.2112692425729909
+        },
+        "hqcnn_37": {
+          "0": 0.567099513420785,
+          "1": 0.21402802587951553
+        },
+        "no_cnot_11": {
+          "0": 0.6576492869042935,
+          "1": 0.17862369719847754
+        },
+        "no_cnot_23": {
+          "0": 0.64986024291414,
+          "1": 0.1784546108453534
+        },
+        "no_cnot_37": {
+          "0": 0.662779395792497,
+          "1": 0.17916909444690707
+        }
+      },
+      "hard_positive_issues": 183,
+      "hard_negative_issues": 9799,
+      "examples": [
+        {
+          "utc": "2024-06-22T08:00:00+00:00",
+          "baseline_error": 0.9984379571314255,
+          "analog_percentiles": {
+            "raw": 0.3598326359832636,
+            "fourier_11": 0.38633193863319387,
+            "fourier_23": 0.1589958158995816,
+            "fourier_37": 0.026499302649930265,
+            "hqcnn_11": 0.09762900976290098,
+            "hqcnn_23": 0.00697350069735007,
+            "hqcnn_37": 0.05439330543933055,
+            "no_cnot_11": 0.01813110181311018,
+            "no_cnot_23": 0.022315202231520222,
+            "no_cnot_37": 0.01394700139470014
+          }
+        },
+        {
+          "utc": "2024-06-22T06:00:00+00:00",
+          "baseline_error": 0.9983906403067357,
+          "analog_percentiles": {
+            "raw": 0.42538354253835425,
+            "fourier_11": 0.43793584379358436,
+            "fourier_23": 0.39609483960948394,
+            "fourier_37": 0.05718270571827057,
+            "hqcnn_11": 0.10181311018131102,
+            "hqcnn_23": 0.07391910739191074,
+            "hqcnn_37": 0.08507670850767085,
+            "no_cnot_11": 0.02092050209205021,
+            "no_cnot_23": 0.01813110181311018,
+            "no_cnot_37": 0.02789400278940028
+          }
+        },
+        {
+          "utc": "2024-06-22T07:00:00+00:00",
+          "baseline_error": 0.998332218837959,
+          "analog_percentiles": {
+            "raw": 0.18131101813110181,
+            "fourier_11": 0.2412831241283124,
+            "fourier_23": 0.044630404463040445,
+            "fourier_37": 0.008368200836820083,
+            "hqcnn_11": 0.08507670850767085,
+            "hqcnn_23": 0.019525801952580194,
+            "hqcnn_37": 0.03486750348675035,
+            "no_cnot_11": 0.011157601115760111,
+            "no_cnot_23": 0.012552301255230125,
+            "no_cnot_37": 0.02092050209205021
+          }
+        },
+        {
+          "utc": "2024-06-22T09:00:00+00:00",
+          "baseline_error": 0.9979693578096954,
+          "analog_percentiles": {
+            "raw": 0.12412831241283125,
+            "fourier_11": 0.11297071129707113,
+            "fourier_23": 0.03905160390516039,
+            "fourier_37": 0.009762900976290097,
+            "hqcnn_11": 0.043235704323570434,
+            "hqcnn_23": 0.0041841004184100415,
+            "hqcnn_37": 0.023709902370990237,
+            "no_cnot_11": 0.01394700139470014,
+            "no_cnot_23": 0.015341701534170154,
+            "no_cnot_37": 0.016736401673640166
+          }
+        },
+        {
+          "utc": "2024-06-22T10:00:00+00:00",
+          "baseline_error": 0.9956785692709804,
+          "analog_percentiles": {
+            "raw": 0.09344490934449093,
+            "fourier_11": 0.09623430962343096,
+            "fourier_23": 0.01813110181311018,
+            "fourier_37": 0.012552301255230125,
+            "hqcnn_11": 0.1087866108786611,
+            "hqcnn_23": 0.03626220362622036,
+            "hqcnn_37": 0.02789400278940028,
+            "no_cnot_11": 0.0041841004184100415,
+            "no_cnot_23": 0.0041841004184100415,
+            "no_cnot_37": 0.011157601115760111
+          }
+        },
+        {
+          "utc": "2024-06-22T11:00:00+00:00",
+          "baseline_error": 0.9941653061208806,
+          "analog_percentiles": {
+            "raw": 0.2524407252440725,
+            "fourier_11": 0.2301255230125523,
+            "fourier_23": 0.03486750348675035,
+            "fourier_37": 0.023709902370990237,
+            "hqcnn_11": 0.11297071129707113,
+            "hqcnn_23": 0.002789400278940028,
+            "hqcnn_37": 0.03207810320781032,
+            "no_cnot_11": 0.005578800557880056,
+            "no_cnot_23": 0.00697350069735007,
+            "no_cnot_37": 0.009762900976290097
+          }
+        },
+        {
+          "utc": "2024-05-03T22:00:00+00:00",
+          "baseline_error": 0.9899941001669404,
+          "analog_percentiles": {
+            "raw": 0.2705718270571827,
+            "fourier_11": 0.48675034867503486,
+            "fourier_23": 0.4476987447698745,
+            "fourier_37": 0.5760111576011158,
+            "hqcnn_11": 0.6345885634588564,
+            "hqcnn_23": 0.34449093444909346,
+            "hqcnn_37": 0.6429567642956764,
+            "no_cnot_11": 0.2398884239888424,
+            "no_cnot_23": 0.2608089260808926,
+            "no_cnot_37": 0.301255230125523
+          }
+        },
+        {
+          "utc": "2024-05-03T23:00:00+00:00",
+          "baseline_error": 0.9898660078151561,
+          "analog_percentiles": {
+            "raw": 0.27615062761506276,
+            "fourier_11": 0.500697350069735,
+            "fourier_23": 0.4630404463040446,
+            "fourier_37": 0.5941422594142259,
+            "hqcnn_11": 0.7880055788005579,
+            "hqcnn_23": 0.4881450488145049,
+            "hqcnn_37": 0.7880055788005579,
+            "no_cnot_11": 0.3291492329149233,
+            "no_cnot_23": 0.3598326359832636,
+            "no_cnot_37": 0.4072524407252441
+          }
+        }
+      ]
+    }
+  },
+  "after_2024": {
+    "issues": 6923,
+    "positives": 0,
+    "models": {
+      "uniform": {
+        "scores": {
+          "all": {
+            "brier": 0.001012753019414321,
+            "log_loss": 0.003301959773950919,
+            "average_precision": null,
+            "mean_probability": 0.0021744421195395935,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.001012753019414321,
+            "log_loss": 0.003301959773950919,
+            "average_precision": null,
+            "mean_probability": 0.0021744421195395935,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.001012753019414321,
+            "log_loss": 0.003301959773950919,
+            "average_precision": null,
+            "mean_probability": 0.0021744421195395935,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.001018490204078314,
+            "log_loss": 0.003319634208207153,
+            "average_precision": null,
+            "mean_probability": 0.002185729003860726,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0006901902447415564,
+            "log_loss": 0.002404062174795193,
+            "average_precision": null,
+            "mean_probability": 0.0017989893552296436,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 107,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.001012753019414321,
+          "log_loss": 0.003301959773950919,
+          "average_precision": null,
+          "mean_probability": 0.0021744421195395935,
+          "auroc": null
+        }
+      },
+      "direct@1": {
+        "scores": {
+          "all": {
+            "brier": 0.001415232671505095,
+            "log_loss": 0.004388754795091017,
+            "average_precision": null,
+            "mean_probability": 0.002719195100812776,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.001415232671505095,
+            "log_loss": 0.004388754795091017,
+            "average_precision": null,
+            "mean_probability": 0.002719195100812776,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.001415232671505095,
+            "log_loss": 0.004388754795091017,
+            "average_precision": null,
+            "mean_probability": 0.002719195100812776,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0014232499514309808,
+            "log_loss": 0.004412509436297542,
+            "average_precision": null,
+            "mean_probability": 0.00273349139399421,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0010372035481016676,
+            "log_loss": 0.0032804473824332766,
+            "average_precision": null,
+            "mean_probability": 0.0022994407184081943,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 116,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.001415232671505095,
+          "log_loss": 0.004388754795091017,
+          "average_precision": null,
+          "mean_probability": 0.002719195100812776,
+          "auroc": null
+        }
+      },
+      "raw@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0016319276384731006,
+            "log_loss": 0.005235718479436572,
+            "average_precision": null,
+            "mean_probability": 0.002997360550263048,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0016319276384731006,
+            "log_loss": 0.005235718479436572,
+            "average_precision": null,
+            "mean_probability": 0.002997360550263048,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0016319276384731006,
+            "log_loss": 0.005235718479436572,
+            "average_precision": null,
+            "mean_probability": 0.002997360550263048,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.001641172335419021,
+            "log_loss": 0.005264037914849848,
+            "average_precision": null,
+            "mean_probability": 0.0030129993325880796,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0012744746393933005,
+            "log_loss": 0.004016382203603218,
+            "average_precision": null,
+            "mean_probability": 0.002607090960103,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 131,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0016319276384731006,
+          "log_loss": 0.005235718479436572,
+          "average_precision": null,
+          "mean_probability": 0.002997360550263048,
+          "auroc": null
+        }
+      },
+      "fourier_11@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0015230627780205936,
+            "log_loss": 0.004913927252247365,
+            "average_precision": null,
+            "mean_probability": 0.002821175096329359,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0015230627780205936,
+            "log_loss": 0.004913927252247365,
+            "average_precision": null,
+            "mean_probability": 0.002821175096329359,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0015230627780205936,
+            "log_loss": 0.004913927252247365,
+            "average_precision": null,
+            "mean_probability": 0.002821175096329359,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0015316909760259092,
+            "log_loss": 0.004940719515392476,
+            "average_precision": null,
+            "mean_probability": 0.002836111481096204,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0011175153859105896,
+            "log_loss": 0.0035607023510570296,
+            "average_precision": null,
+            "mean_probability": 0.002379741492243071,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 123,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0015230627780205936,
+          "log_loss": 0.004913927252247365,
+          "average_precision": null,
+          "mean_probability": 0.002821175096329359,
+          "auroc": null
+        }
+      },
+      "fourier_23@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0018578323046259484,
+            "log_loss": 0.005941030930731249,
+            "average_precision": null,
+            "mean_probability": 0.0031844475462370317,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0018578323046259484,
+            "log_loss": 0.005941030930731249,
+            "average_precision": null,
+            "mean_probability": 0.0031844475462370317,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0018578323046259484,
+            "log_loss": 0.005941030930731249,
+            "average_precision": null,
+            "mean_probability": 0.0031844475462370317,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0018683563239643083,
+            "log_loss": 0.005973135605121802,
+            "average_precision": null,
+            "mean_probability": 0.003200935908439265,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0014740721866001005,
+            "log_loss": 0.004581534989557071,
+            "average_precision": null,
+            "mean_probability": 0.0027648230767918004,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 117,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0018578323046259484,
+          "log_loss": 0.005941030930731249,
+          "average_precision": null,
+          "mean_probability": 0.0031844475462370317,
+          "auroc": null
+        }
+      },
+      "fourier_37@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0017662560715771096,
+            "log_loss": 0.005579422807012057,
+            "average_precision": null,
+            "mean_probability": 0.0030738383340533242,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0017662560715771096,
+            "log_loss": 0.005579422807012057,
+            "average_precision": null,
+            "mean_probability": 0.0030738383340533242,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0017662560715771096,
+            "log_loss": 0.005579422807012057,
+            "average_precision": null,
+            "mean_probability": 0.0030738383340533242,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0017762619771032316,
+            "log_loss": 0.0056098955912125565,
+            "average_precision": null,
+            "mean_probability": 0.0030901164455297437,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.001401817584575751,
+            "log_loss": 0.004281484057020368,
+            "average_precision": null,
+            "mean_probability": 0.0026478603015438304,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 135,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0017662560715771096,
+          "log_loss": 0.005579422807012057,
+          "average_precision": null,
+          "mean_probability": 0.0030738383340533242,
+          "auroc": null
+        }
+      },
+      "hqcnn_11@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0016713224232411195,
+            "log_loss": 0.005411892557096304,
+            "average_precision": null,
+            "mean_probability": 0.002954723062106142,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0016713224232411195,
+            "log_loss": 0.005411892557096304,
+            "average_precision": null,
+            "mean_probability": 0.002954723062106142,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0016713224232411195,
+            "log_loss": 0.005411892557096304,
+            "average_precision": null,
+            "mean_probability": 0.002954723062106142,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0016807904051419596,
+            "log_loss": 0.005441398485901036,
+            "average_precision": null,
+            "mean_probability": 0.0029703086516314845,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0012910494922424806,
+            "log_loss": 0.004038441792712502,
+            "average_precision": null,
+            "mean_probability": 0.002538254427989758,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 121,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0016713224232411195,
+          "log_loss": 0.005411892557096304,
+          "average_precision": null,
+          "mean_probability": 0.002954723062106142,
+          "auroc": null
+        }
+      },
+      "hqcnn_23@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0013954108300890384,
+            "log_loss": 0.004592425044640395,
+            "average_precision": null,
+            "mean_probability": 0.0027123282678148844,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0013954108300890384,
+            "log_loss": 0.004592425044640395,
+            "average_precision": null,
+            "mean_probability": 0.0027123282678148844,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0013954108300890384,
+            "log_loss": 0.004592425044640395,
+            "average_precision": null,
+            "mean_probability": 0.0027123282678148844,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0014033160085274356,
+            "log_loss": 0.004617535392169015,
+            "average_precision": null,
+            "mean_probability": 0.0027267874115339545,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0010049394677193553,
+            "log_loss": 0.0033248159635962723,
+            "average_precision": null,
+            "mean_probability": 0.002284563123151867,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 151,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0013954108300890384,
+          "log_loss": 0.004592425044640395,
+          "average_precision": null,
+          "mean_probability": 0.0027123282678148844,
+          "auroc": null
+        }
+      },
+      "hqcnn_37@1": {
+        "scores": {
+          "all": {
+            "brier": 0.001543480967944731,
+            "log_loss": 0.004918159466153173,
+            "average_precision": null,
+            "mean_probability": 0.002905822655409789,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.001543480967944731,
+            "log_loss": 0.004918159466153173,
+            "average_precision": null,
+            "mean_probability": 0.002905822655409789,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.001543480967944731,
+            "log_loss": 0.004918159466153173,
+            "average_precision": null,
+            "mean_probability": 0.002905822655409789,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0015522242853470308,
+            "log_loss": 0.004944605655940611,
+            "average_precision": null,
+            "mean_probability": 0.0029208688230324296,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0011928541304529416,
+            "log_loss": 0.003755456506446156,
+            "average_precision": null,
+            "mean_probability": 0.0025066627614050607,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 126,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.001543480967944731,
+          "log_loss": 0.004918159466153173,
+          "average_precision": null,
+          "mean_probability": 0.002905822655409789,
+          "auroc": null
+        }
+      },
+      "no_cnot_11@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0014802023143678212,
+            "log_loss": 0.004804566483935866,
+            "average_precision": null,
+            "mean_probability": 0.0026945875846462668,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0014802023143678212,
+            "log_loss": 0.004804566483935866,
+            "average_precision": null,
+            "mean_probability": 0.0026945875846462668,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0014802023143678212,
+            "log_loss": 0.004804566483935866,
+            "average_precision": null,
+            "mean_probability": 0.0026945875846462668,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0014885877832185633,
+            "log_loss": 0.004830668626170437,
+            "average_precision": null,
+            "mean_probability": 0.002708736209244863,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0011003931663346506,
+            "log_loss": 0.0034875974427660463,
+            "average_precision": null,
+            "mean_probability": 0.002286419107173607,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 110,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0014802023143678212,
+          "log_loss": 0.004804566483935866,
+          "average_precision": null,
+          "mean_probability": 0.0026945875846462668,
+          "auroc": null
+        }
+      },
+      "no_cnot_23@1": {
+        "scores": {
+          "all": {
+            "brier": 0.0013349593033093598,
+            "log_loss": 0.004539821927279166,
+            "average_precision": null,
+            "mean_probability": 0.0025963470011821045,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0013349593033093598,
+            "log_loss": 0.004539821927279166,
+            "average_precision": null,
+            "mean_probability": 0.0025963470011821045,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0013349593033093598,
+            "log_loss": 0.004539821927279166,
+            "average_precision": null,
+            "mean_probability": 0.0025963470011821045,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0013425219623510057,
+            "log_loss": 0.004564545217360868,
+            "average_precision": null,
+            "mean_probability": 0.0026100600518930215,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0009315947986646314,
+            "log_loss": 0.003141861440400714,
+            "average_precision": null,
+            "mean_probability": 0.0021659311870348727,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 127,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0013349593033093598,
+          "log_loss": 0.004539821927279166,
+          "average_precision": null,
+          "mean_probability": 0.0025963470011821045,
+          "auroc": null
+        }
+      },
+      "no_cnot_37@1": {
+        "scores": {
+          "all": {
+            "brier": 0.001356504208610076,
+            "log_loss": 0.004684885061750136,
+            "average_precision": null,
+            "mean_probability": 0.002653440039701303,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.001356504208610076,
+            "log_loss": 0.004684885061750136,
+            "average_precision": null,
+            "mean_probability": 0.002653440039701303,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.001356504208610076,
+            "log_loss": 0.004684885061750136,
+            "average_precision": null,
+            "mean_probability": 0.002653440039701303,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0013641889574073935,
+            "log_loss": 0.004710446564040027,
+            "average_precision": null,
+            "mean_probability": 0.0026674929090861744,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.000956258576411107,
+            "log_loss": 0.003229096275029241,
+            "average_precision": null,
+            "mean_probability": 0.002232292329714886,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 134,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.001356504208610076,
+          "log_loss": 0.004684885061750136,
+          "average_precision": null,
+          "mean_probability": 0.002653440039701303,
+          "auroc": null
+        }
+      },
+      "direct@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.001639996991432979,
+            "log_loss": 0.004879439688997543,
+            "average_precision": null,
+            "mean_probability": 0.0028434789252901813,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.001639996991432979,
+            "log_loss": 0.004879439688997543,
+            "average_precision": null,
+            "mean_probability": 0.0028434789252901813,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.001639996991432979,
+            "log_loss": 0.004879439688997543,
+            "average_precision": null,
+            "mean_probability": 0.0028434789252901813,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.001649287717330387,
+            "log_loss": 0.004906156161168805,
+            "average_precision": null,
+            "mean_probability": 0.00285866123034339,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0012624501479284365,
+            "log_loss": 0.003738592489135492,
+            "average_precision": null,
+            "mean_probability": 0.0024284966659335154,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 133,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.001639996991432979,
+          "log_loss": 0.004879439688997543,
+          "average_precision": null,
+          "mean_probability": 0.0028434789252901813,
+          "auroc": null
+        }
+      },
+      "raw@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.001444871512731775,
+            "log_loss": 0.004729767187839759,
+            "average_precision": null,
+            "mean_probability": 0.0027363703627407625,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.001444871512731775,
+            "log_loss": 0.004729767187839759,
+            "average_precision": null,
+            "mean_probability": 0.0027363703627407625,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.001444871512731775,
+            "log_loss": 0.004729767187839759,
+            "average_precision": null,
+            "mean_probability": 0.0027363703627407625,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0014530565869593566,
+            "log_loss": 0.004755371404345629,
+            "average_precision": null,
+            "mean_probability": 0.002750681652741248,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0010680411800994354,
+            "log_loss": 0.0034261900313962822,
+            "average_precision": null,
+            "mean_probability": 0.00232405024591409,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 113,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.001444871512731775,
+          "log_loss": 0.004729767187839759,
+          "average_precision": null,
+          "mean_probability": 0.0027363703627407625,
+          "auroc": null
+        }
+      },
+      "fourier_11@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0014625004203207743,
+            "log_loss": 0.004718880353113924,
+            "average_precision": null,
+            "mean_probability": 0.0028424190931947333,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0014625004203207743,
+            "log_loss": 0.004718880353113924,
+            "average_precision": null,
+            "mean_probability": 0.0028424190931947333,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0014625004203207743,
+            "log_loss": 0.004718880353113924,
+            "average_precision": null,
+            "mean_probability": 0.0028424190931947333,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0014707854538404397,
+            "log_loss": 0.004744288432951645,
+            "average_precision": null,
+            "mean_probability": 0.002857196679752817,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0010494459494280015,
+            "log_loss": 0.003401556285845297,
+            "average_precision": null,
+            "mean_probability": 0.0023961599576056937,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 125,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0014625004203207743,
+          "log_loss": 0.004718880353113924,
+          "average_precision": null,
+          "mean_probability": 0.0028424190931947333,
+          "auroc": null
+        }
+      },
+      "fourier_23@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0017232705646790176,
+            "log_loss": 0.005440763426767217,
+            "average_precision": null,
+            "mean_probability": 0.003090798993907425,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0017232705646790176,
+            "log_loss": 0.005440763426767217,
+            "average_precision": null,
+            "mean_probability": 0.003090798993907425,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0017232705646790176,
+            "log_loss": 0.005440763426767217,
+            "average_precision": null,
+            "mean_probability": 0.003090798993907425,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0017330325732946973,
+            "log_loss": 0.00547025130398653,
+            "average_precision": null,
+            "mean_probability": 0.0031069740198251933,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0013583906333525205,
+            "log_loss": 0.004192977798269297,
+            "average_precision": null,
+            "mean_probability": 0.002684018015287892,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 115,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0017232705646790176,
+          "log_loss": 0.005440763426767217,
+          "average_precision": null,
+          "mean_probability": 0.003090798993907425,
+          "auroc": null
+        }
+      },
+      "fourier_37@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0011785834096482064,
+            "log_loss": 0.0038829764466617143,
+            "average_precision": null,
+            "mean_probability": 0.0024844055440791197,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0011785834096482064,
+            "log_loss": 0.0038829764466617143,
+            "average_precision": null,
+            "mean_probability": 0.0024844055440791197,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0011785834096482064,
+            "log_loss": 0.0038829764466617143,
+            "average_precision": null,
+            "mean_probability": 0.0024844055440791197,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0011852599270399061,
+            "log_loss": 0.0039038250060241214,
+            "average_precision": null,
+            "mean_probability": 0.002497331026653228,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0008444051228570563,
+            "log_loss": 0.0028870519291884643,
+            "average_precision": null,
+            "mean_probability": 0.00210300231082791,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 120,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0011785834096482064,
+          "log_loss": 0.0038829764466617143,
+          "average_precision": null,
+          "mean_probability": 0.0024844055440791197,
+          "auroc": null
+        }
+      },
+      "hqcnn_11@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0013065271326241547,
+            "log_loss": 0.004350691739553317,
+            "average_precision": null,
+            "mean_probability": 0.002500624187251168,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0013065271326241547,
+            "log_loss": 0.004350691739553317,
+            "average_precision": null,
+            "mean_probability": 0.002500624187251168,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0013065271326241547,
+            "log_loss": 0.004350691739553317,
+            "average_precision": null,
+            "mean_probability": 0.002500624187251168,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0013139284789577346,
+            "log_loss": 0.004374016035778839,
+            "average_precision": null,
+            "mean_probability": 0.0025134675437925146,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0009540262485967787,
+            "log_loss": 0.0031946853380954133,
+            "average_precision": null,
+            "mean_probability": 0.0021160590916418677,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 119,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0013065271326241547,
+          "log_loss": 0.004350691739553317,
+          "average_precision": null,
+          "mean_probability": 0.002500624187251168,
+          "auroc": null
+        }
+      },
+      "hqcnn_23@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0012231623375731924,
+            "log_loss": 0.004087206473037307,
+            "average_precision": null,
+            "mean_probability": 0.00252192007986324,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0012231623375731924,
+            "log_loss": 0.004087206473037307,
+            "average_precision": null,
+            "mean_probability": 0.00252192007986324,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0012231623375731924,
+            "log_loss": 0.004087206473037307,
+            "average_precision": null,
+            "mean_probability": 0.00252192007986324,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0012300914392770388,
+            "log_loss": 0.004109138268952456,
+            "average_precision": null,
+            "mean_probability": 0.0025349842884624103,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0008397813283451826,
+            "log_loss": 0.0029241119373046177,
+            "average_precision": null,
+            "mean_probability": 0.0020993563274270873,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 111,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0012231623375731924,
+          "log_loss": 0.004087206473037307,
+          "average_precision": null,
+          "mean_probability": 0.00252192007986324,
+          "auroc": null
+        }
+      },
+      "hqcnn_37@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0012702112334116856,
+            "log_loss": 0.004098141714671829,
+            "average_precision": null,
+            "mean_probability": 0.0025463833835068696,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0012702112334116856,
+            "log_loss": 0.004098141714671829,
+            "average_precision": null,
+            "mean_probability": 0.0025463833835068696,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0012702112334116856,
+            "log_loss": 0.004098141714671829,
+            "average_precision": null,
+            "mean_probability": 0.0025463833835068696,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0012774068927596054,
+            "log_loss": 0.004120237635136396,
+            "average_precision": null,
+            "mean_probability": 0.0025596883518184347,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0009023643382671208,
+            "log_loss": 0.0029994416550182673,
+            "average_precision": null,
+            "mean_probability": 0.0021350917484421464,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 102,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0012702112334116856,
+          "log_loss": 0.004098141714671829,
+          "average_precision": null,
+          "mean_probability": 0.0025463833835068696,
+          "auroc": null
+        }
+      },
+      "no_cnot_11@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0014462609214931739,
+            "log_loss": 0.004777123924093113,
+            "average_precision": null,
+            "mean_probability": 0.002751964312063528,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0014462609214931739,
+            "log_loss": 0.004777123924093113,
+            "average_precision": null,
+            "mean_probability": 0.002751964312063528,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0014462609214931739,
+            "log_loss": 0.004777123924093113,
+            "average_precision": null,
+            "mean_probability": 0.002751964312063528,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0014544539859890763,
+            "log_loss": 0.004802952787828728,
+            "average_precision": null,
+            "mean_probability": 0.002766320243734591,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0010373558308592943,
+            "log_loss": 0.0033728859435060575,
+            "average_precision": null,
+            "mean_probability": 0.002325083595736688,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 130,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0014462609214931739,
+          "log_loss": 0.004777123924093113,
+          "average_precision": null,
+          "mean_probability": 0.002751964312063528,
+          "auroc": null
+        }
+      },
+      "no_cnot_23@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0013919736066151966,
+            "log_loss": 0.0047355004380002,
+            "average_precision": null,
+            "mean_probability": 0.0027933243149753646,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0013919736066151966,
+            "log_loss": 0.0047355004380002,
+            "average_precision": null,
+            "mean_probability": 0.0027933243149753646,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0013919736066151966,
+            "log_loss": 0.0047355004380002,
+            "average_precision": null,
+            "mean_probability": 0.0027933243149753646,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0013998591626244764,
+            "log_loss": 0.0047611163778025715,
+            "average_precision": null,
+            "mean_probability": 0.0028079374269448874,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.001007982740306672,
+            "log_loss": 0.0033862822701836506,
+            "average_precision": null,
+            "mean_probability": 0.002375414061293895,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 115,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0013919736066151966,
+          "log_loss": 0.0047355004380002,
+          "average_precision": null,
+          "mean_probability": 0.0027933243149753646,
+          "auroc": null
+        }
+      },
+      "no_cnot_37@0.5": {
+        "scores": {
+          "all": {
+            "brier": 0.0013874528149593333,
+            "log_loss": 0.00459970256880061,
+            "average_precision": null,
+            "mean_probability": 0.002711792269767866,
+            "issues": 6923,
+            "positives": 0
+          },
+          "below_stage": {
+            "brier": 0.0013874528149593333,
+            "log_loss": 0.00459970256880061,
+            "average_precision": null,
+            "mean_probability": 0.002711792269767866,
+            "issues": 6923,
+            "positives": 0
+          },
+          "2025": {
+            "brier": 0.0013874528149593333,
+            "log_loss": 0.00459970256880061,
+            "average_precision": null,
+            "mean_probability": 0.002711792269767866,
+            "issues": 6923,
+            "positives": 0
+          },
+          "lag_common_nominal": {
+            "brier": 0.0013953128627714985,
+            "log_loss": 0.004624670021001803,
+            "average_precision": null,
+            "mean_probability": 0.002726064275123027,
+            "issues": 6884,
+            "positives": 0
+          },
+          "lag_common_delayed": {
+            "brier": 0.0010079878484888702,
+            "log_loss": 0.003296152785978493,
+            "average_precision": null,
+            "mean_probability": 0.0023025908350374994,
+            "issues": 6884
+          }
+        },
+        "policy": {
+          "issues": 6923,
+          "available": 6923,
+          "positives": 0,
+          "scored_positives": 0,
+          "observed_below": 6923,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 0,
+          "nominally_below_false_flags": 141,
+          "flags_already_above_in_truth": 0,
+          "onsets": [],
+          "brier": 0.0013874528149593333,
+          "log_loss": 0.00459970256880061,
+          "average_precision": null,
+          "mean_probability": 0.002711792269767866,
+          "auroc": null
+        }
+      }
+    },
+    "contrasts": {
+      "hqcnn-fourier@1": {
+        "mean": -0.00017897897764958734
+      },
+      "hqcnn-no_cnot@1": {
+        "mean": 0.0001461827983292106
+      },
+      "hqcnn-raw@1": {
+        "mean": -9.518956471480419e-05
+      },
+      "hqcnn-uniform@1": {
+        "mean": 0.0005239850543439753
+      },
+      "direct-uniform@1": {
+        "mean": 0.0004024796520907738
+      },
+      "hqcnn-fourier@0.5": {
+        "mean": -0.00018815123034632202
+      },
+      "hqcnn-no_cnot@0.5": {
+        "mean": -0.00014192887981955677
+      },
+      "hqcnn-raw@0.5": {
+        "mean": -0.00017823794486209748
+      },
+      "hqcnn-uniform@0.5": {
+        "mean": 0.00025388054845535644
+      },
+      "direct-uniform@0.5": {
+        "mean": 0.0006272439720186583
+      }
+    },
+    "incumbent_same_issues": {
+      "uniform": {
+        "brier": 0.00017060522591095815,
+        "log_loss": 0.0021772631811330435,
+        "average_precision": null,
+        "mean_probability": 0.00206405787866234
+      },
+      "direct@1": {
+        "brier": 0.0004434006631173035,
+        "log_loss": 0.0026018570055798117,
+        "average_precision": null,
+        "mean_probability": 0.002173501074755457
+      },
+      "raw@1": {
+        "brier": 0.00015747934515559538,
+        "log_loss": 0.0018560952805626433,
+        "average_precision": null,
+        "mean_probability": 0.0017453293038499087
+      },
+      "fourier_11@1": {
+        "brier": 0.00016300170726874066,
+        "log_loss": 0.001885369365878878,
+        "average_precision": null,
+        "mean_probability": 0.001767235308357269
+      },
+      "fourier_23@1": {
+        "brier": 0.0001660121614463271,
+        "log_loss": 0.001814625785244298,
+        "average_precision": null,
+        "mean_probability": 0.001695092876131813
+      },
+      "fourier_37@1": {
+        "brier": 0.00011975320004970853,
+        "log_loss": 0.0018252464517019777,
+        "average_precision": null,
+        "mean_probability": 0.0017454193735644222
+      },
+      "hqcnn_11@1": {
+        "brier": 0.0001420125823413676,
+        "log_loss": 0.001847129119240535,
+        "average_precision": null,
+        "mean_probability": 0.001744998755422805
+      },
+      "hqcnn_23@1": {
+        "brier": 0.00011059531381884023,
+        "log_loss": 0.0017428813683700469,
+        "average_precision": null,
+        "mean_probability": 0.001668460566848848
+      },
+      "hqcnn_37@1": {
+        "brier": 0.00013357841738251345,
+        "log_loss": 0.0018267192851209612,
+        "average_precision": null,
+        "mean_probability": 0.0017346902764154987
+      },
+      "no_cnot_11@1": {
+        "brier": 0.00010730952386628172,
+        "log_loss": 0.0017368740388778096,
+        "average_precision": null,
+        "mean_probability": 0.0016674334648981953
+      },
+      "no_cnot_23@1": {
+        "brier": 0.00011011914468859645,
+        "log_loss": 0.0017892847385564618,
+        "average_precision": null,
+        "mean_probability": 0.0017191254858529242
+      },
+      "no_cnot_37@1": {
+        "brier": 0.0001684378555797312,
+        "log_loss": 0.0019448935614610312,
+        "average_precision": null,
+        "mean_probability": 0.0018300140685597733
+      },
+      "direct@0.5": {
+        "brier": 0.00023415161524097217,
+        "log_loss": 0.002027764932819466,
+        "average_precision": null,
+        "mean_probability": 0.00187052187420671
+      },
+      "raw@0.5": {
+        "brier": 0.00010286363907855048,
+        "log_loss": 0.0018612654960765195,
+        "average_precision": null,
+        "mean_probability": 0.001797341024027831
+      },
+      "fourier_11@0.5": {
+        "brier": 0.00017663022897625622,
+        "log_loss": 0.0021544276646295398,
+        "average_precision": null,
+        "mean_probability": 0.0020301590271802447
+      },
+      "fourier_23@0.5": {
+        "brier": 0.00013920030582756845,
+        "log_loss": 0.0019885375517122226,
+        "average_precision": null,
+        "mean_probability": 0.0018958723849209606
+      },
+      "fourier_37@0.5": {
+        "brier": 0.0001370220680818673,
+        "log_loss": 0.0019740653486592175,
+        "average_precision": null,
+        "mean_probability": 0.0018830897017334378
+      },
+      "hqcnn_11@0.5": {
+        "brier": 0.0001561794390754583,
+        "log_loss": 0.0020127076299674422,
+        "average_precision": null,
+        "mean_probability": 0.0019056191545617984
+      },
+      "hqcnn_23@0.5": {
+        "brier": 0.00017513304323994516,
+        "log_loss": 0.0021013763768290743,
+        "average_precision": null,
+        "mean_probability": 0.001977548521692138
+      },
+      "hqcnn_37@0.5": {
+        "brier": 0.00020917998254280752,
+        "log_loss": 0.0021636633959664303,
+        "average_precision": null,
+        "mean_probability": 0.0020071621700253534
+      },
+      "no_cnot_11@0.5": {
+        "brier": 0.00018191592299691856,
+        "log_loss": 0.0019429471574516485,
+        "average_precision": null,
+        "mean_probability": 0.0018130825969577531
+      },
+      "no_cnot_23@0.5": {
+        "brier": 0.00016886368060253874,
+        "log_loss": 0.0019172768910817445,
+        "average_precision": null,
+        "mean_probability": 0.0018006379512425887
+      },
+      "no_cnot_37@0.5": {
+        "brier": 0.00015530451165301633,
+        "log_loss": 0.0019384704734995352,
+        "average_precision": null,
+        "mean_probability": 0.0018330279156730904
+      }
+    }
+  }
+}

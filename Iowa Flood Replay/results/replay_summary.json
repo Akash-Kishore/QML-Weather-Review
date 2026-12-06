@@ -1,0 +1,5845 @@
+{
+  "event": {
+    "start_utc": "2024-06-20T00:00:00+00:00",
+    "end_utc": "2024-07-04T00:00:00+00:00",
+    "issues": 336,
+    "crest_ft": 17.12,
+    "crest_utc": "2024-06-27T10:30:00+00:00",
+    "stage_levels": {
+      "action": {
+        "first_crossing_utc": "2024-06-22T13:00:00+00:00",
+        "hours_on_native_grid": 274.75
+      },
+      "minor": {
+        "first_crossing_utc": "2024-06-23T05:45:00+00:00",
+        "hours_on_native_grid": 258.0
+      },
+      "moderate": {
+        "first_crossing_utc": "2024-06-26T18:45:00+00:00",
+        "hours_on_native_grid": 43.0
+      },
+      "major": {
+        "first_crossing_utc": "2024-06-27T06:00:00+00:00",
+        "hours_on_native_grid": 12.25
+      }
+    },
+    "onsets": [
+      "2024-06-23T05:45:00+00:00"
+    ]
+  },
+  "cutoffs": {
+    "0.01": {
+      "stage_logit": 0.22811786765838088,
+      "anchor": 0.11506920356462089,
+      "pool_fourier": 0.26535381963057425,
+      "pool_hqcnn": 0.2527299024035113,
+      "pool_no_cnot": 0.2637321064774473
+    },
+    "0.02": {
+      "stage_logit": 0.16581853199038,
+      "anchor": 0.04116368994637149,
+      "pool_fourier": 0.1671529239680294,
+      "pool_hqcnn": 0.16477493092709516,
+      "pool_no_cnot": 0.16191582915389705
+    },
+    "0.05": {
+      "stage_logit": 0.030231197773555357,
+      "anchor": 0.006851302187248421,
+      "pool_fourier": 0.07414206943137588,
+      "pool_hqcnn": 0.06994487001004167,
+      "pool_no_cnot": 0.039889477011029566
+    }
+  },
+  "scenarios": {
+    "nominal": {
+      "scenario": "nominal",
+      "seed": null,
+      "arms": {
+        "stage_logit": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 37,
+          "nominally_below_false_flags": 68,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 7.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 12.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.002089835584844926,
+          "log_loss": 0.007693311403752404,
+          "average_precision": 0.9841554986099934,
+          "mean_probability": 0.01575233450451935,
+          "auroc": 0.9995882154769418,
+          "brier_delta_vs_same_nominal": 0.0
+        },
+        "anchor": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 63,
+          "nominally_below_false_flags": 171,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 15.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012690214433427169,
+          "log_loss": 0.005999542293765891,
+          "average_precision": 0.9871068138591768,
+          "mean_probability": 0.018034894947168836,
+          "auroc": 0.9995265988631549,
+          "brier_delta_vs_same_nominal": 0.0
+        },
+        "pool_fourier": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 63,
+          "nominally_below_false_flags": 244,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 22.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0024753688447423094,
+          "log_loss": 0.011080701992516588,
+          "average_precision": 0.9838064402244001,
+          "mean_probability": 0.016681063615338523,
+          "auroc": 0.9993995445879997,
+          "brier_delta_vs_same_nominal": 0.0
+        },
+        "pool_hqcnn": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 64,
+          "nominally_below_false_flags": 266,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 21.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 11.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.002728103073427505,
+          "log_loss": 0.012062713161718,
+          "average_precision": 0.9831983304321833,
+          "mean_probability": 0.016632147043823726,
+          "auroc": 0.9992624844998761,
+          "brier_delta_vs_same_nominal": 0.0
+        },
+        "pool_no_cnot": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 57,
+          "nominally_below_false_flags": 221,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 16.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.002126909686665832,
+          "log_loss": 0.00989411732852815,
+          "average_precision": 0.9817125648968994,
+          "mean_probability": 0.01692655631784513,
+          "auroc": 0.9989760303374828,
+          "brier_delta_vs_same_nominal": 0.0
+        }
+      },
+      "event": {
+        "stage_logit": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 10,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.05614287944394315,
+          "log_loss": 0.19753170180560525,
+          "average_precision": 0.9997786011875522,
+          "mean_probability": 0.7702829670936857,
+          "auroc": 0.9988179669030733,
+          "brier_delta_vs_same_nominal": 0.0
+        },
+        "anchor": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 17,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.039020605094433135,
+          "log_loss": 0.18035563986599729,
+          "average_precision": 0.9983708145160513,
+          "mean_probability": 0.7871618422294369,
+          "auroc": 0.9901825584449698,
+          "brier_delta_vs_same_nominal": 0.0
+        },
+        "pool_fourier": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 11,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.08330763159154861,
+          "log_loss": 0.3574379584334811,
+          "average_precision": 0.9980479365680781,
+          "mean_probability": 0.6255510895194158,
+          "auroc": 0.9883110060415026,
+          "brier_delta_vs_same_nominal": 0.0
+        },
+        "pool_hqcnn": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 12,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 11.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.09271248899592159,
+          "log_loss": 0.3839402231784258,
+          "average_precision": 0.9975435704360027,
+          "mean_probability": 0.6096220972979406,
+          "auroc": 0.9851589177830313,
+          "brier_delta_vs_same_nominal": 0.0
+        },
+        "pool_no_cnot": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 10,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.08471011690337732,
+          "log_loss": 0.3837410731020352,
+          "average_precision": 0.9973655029678884,
+          "mean_probability": 0.6389431185595921,
+          "auroc": 0.9840425531914895,
+          "brier_delta_vs_same_nominal": 0.0
+        }
+      }
+    },
+    "delay_1h": {
+      "scenario": "delay_1h",
+      "seed": null,
+      "arms": {
+        "stage_logit": {
+          "issues": 39955,
+          "available": 39923,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 32,
+          "nominally_below_true_flags": 31,
+          "nominally_below_false_flags": 67,
+          "flags_already_above_in_truth": 6,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 6.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 11.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 8.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.002159665958240914,
+          "log_loss": 0.007987719894074197,
+          "average_precision": 0.9823669466960321,
+          "mean_probability": 0.015760525947396905,
+          "auroc": 0.9995361908784774,
+          "brier_delta_vs_same_nominal": 6.815989810678852e-05,
+          "adaptation": {
+            "intercept": 0.004060658740256052,
+            "brier": 0.002156553944878068,
+            "log_loss": 0.007978810608737695,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 6.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 11.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 8.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 67,
+            "true_flags": 31
+          }
+        },
+        "anchor": {
+          "issues": 39955,
+          "available": 39923,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 32,
+          "nominally_below_true_flags": 57,
+          "nominally_below_false_flags": 172,
+          "flags_already_above_in_truth": 6,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 14.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 15.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0013084493375122804,
+          "log_loss": 0.006291340663403001,
+          "average_precision": 0.9852721790466887,
+          "mean_probability": 0.01803566147433983,
+          "auroc": 0.9994421697473085,
+          "brier_delta_vs_same_nominal": 3.843316315735551e-05,
+          "adaptation": {
+            "intercept": 0.013336360527962672,
+            "brier": 0.0013059422918300352,
+            "log_loss": 0.0062925441309359415,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 14.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 22.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 15.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 175,
+            "true_flags": 57
+          }
+        },
+        "pool_fourier": {
+          "issues": 39955,
+          "available": 39923,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 32,
+          "nominally_below_true_flags": 57,
+          "nominally_below_false_flags": 243,
+          "flags_already_above_in_truth": 6,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 21.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 21.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0025259195725734914,
+          "log_loss": 0.011310961002818736,
+          "average_precision": 0.981870100725139,
+          "mean_probability": 0.016683458981756268,
+          "auroc": 0.9992916932490693,
+          "brier_delta_vs_same_nominal": 4.9334247103450385e-05,
+          "adaptation": {
+            "intercept": 0.0019511792099141281,
+            "brier": 0.002524183835749306,
+            "log_loss": 0.011308482697065117,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 21.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 21.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 244,
+            "true_flags": 57
+          }
+        },
+        "pool_hqcnn": {
+          "issues": 39955,
+          "available": 39923,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 32,
+          "nominally_below_true_flags": 59,
+          "nominally_below_false_flags": 264,
+          "flags_already_above_in_truth": 6,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 20.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0027765596447855527,
+          "log_loss": 0.012300245370440065,
+          "average_precision": 0.9810331454682792,
+          "mean_probability": 0.016629670823562603,
+          "auroc": 0.9991217579696159,
+          "brier_delta_vs_same_nominal": 4.73986539171376e-05,
+          "adaptation": {
+            "intercept": 0.0022594984273094907,
+            "brier": 0.002774049429836565,
+            "log_loss": 0.01229725737172059,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 20.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 10.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 266,
+            "true_flags": 59
+          }
+        },
+        "pool_no_cnot": {
+          "issues": 39955,
+          "available": 39923,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 32,
+          "nominally_below_true_flags": 52,
+          "nominally_below_false_flags": 219,
+          "flags_already_above_in_truth": 6,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 15.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.002182300212997725,
+          "log_loss": 0.010148140101837398,
+          "average_precision": 0.9798560513651042,
+          "mean_probability": 0.01691906823715415,
+          "auroc": 0.9988143661442537,
+          "brier_delta_vs_same_nominal": 5.395624327402763e-05,
+          "adaptation": {
+            "intercept": 0.002365891569030942,
+            "brier": 0.002180947420124926,
+            "log_loss": 0.010145692527845007,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 15.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 219,
+            "true_flags": 52
+          }
+        }
+      },
+      "event": {
+        "stage_logit": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 9,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 8.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.05907590584468593,
+          "log_loss": 0.21282107281436002,
+          "average_precision": 0.9997655017837934,
+          "mean_probability": 0.7673575756668972,
+          "auroc": 0.9987522983976885,
+          "brier_delta_vs_same_nominal": 0.0029330264007427775
+        },
+        "anchor": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 16,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 15.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.04203369042780991,
+          "log_loss": 0.1989655325872013,
+          "average_precision": 0.9979935585336888,
+          "mean_probability": 0.784160037949531,
+          "auroc": 0.9880154977672708,
+          "brier_delta_vs_same_nominal": 0.0030130853333767763
+        },
+        "pool_fourier": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 10,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.08625693847149674,
+          "log_loss": 0.37593344947077467,
+          "average_precision": 0.9974270467563531,
+          "mean_probability": 0.6230925992947502,
+          "auroc": 0.9845022327291831,
+          "brier_delta_vs_same_nominal": 0.002949306879948127
+        },
+        "pool_hqcnn": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 11,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.09552721584297508,
+          "log_loss": 0.4022707186677495,
+          "average_precision": 0.9969454164108789,
+          "mean_probability": 0.6075139598664867,
+          "auroc": 0.9814814814814816,
+          "brier_delta_vs_same_nominal": 0.0028147268470534864
+        },
+        "pool_no_cnot": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 9,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.08765065876462379,
+          "log_loss": 0.40387384529974407,
+          "average_precision": 0.9967870086395745,
+          "mean_probability": 0.6364376951566487,
+          "auroc": 0.9804964539007093,
+          "brier_delta_vs_same_nominal": 0.002940541861246468
+        }
+      }
+    },
+    "delay_3h": {
+      "scenario": "delay_3h",
+      "seed": null,
+      "arms": {
+        "stage_logit": {
+          "issues": 39955,
+          "available": 39859,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 96,
+          "nominally_below_true_flags": 24,
+          "nominally_below_false_flags": 67,
+          "flags_already_above_in_truth": 13,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 4.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 6.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0023088047228200705,
+          "log_loss": 0.008605137902993169,
+          "average_precision": 0.9785470220653538,
+          "mean_probability": 0.01577787381957227,
+          "auroc": 0.9994251877101341,
+          "brier_delta_vs_same_nominal": 0.00021394863461019712,
+          "adaptation": {
+            "intercept": 0.01247678983662701,
+            "brier": 0.002300083063934167,
+            "log_loss": 0.008577748931979672,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 4.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 6.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 67,
+            "true_flags": 24
+          }
+        },
+        "anchor": {
+          "issues": 39955,
+          "available": 39859,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 96,
+          "nominally_below_true_flags": 52,
+          "nominally_below_false_flags": 166,
+          "flags_already_above_in_truth": 13,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 12.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 13.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0014699449764769045,
+          "log_loss": 0.0071052420419108605,
+          "average_precision": 0.9804761144008711,
+          "mean_probability": 0.018045109046811853,
+          "auroc": 0.9992535136701779,
+          "brier_delta_vs_same_nominal": 0.00019793987583087641,
+          "adaptation": {
+            "intercept": 0.040552643559478366,
+            "brier": 0.0014640678331428484,
+            "log_loss": 0.00710929302899582,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 12.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 13.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 175,
+            "true_flags": 52
+          }
+        },
+        "pool_fourier": {
+          "issues": 39955,
+          "available": 39859,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 96,
+          "nominally_below_true_flags": 50,
+          "nominally_below_false_flags": 239,
+          "flags_already_above_in_truth": 13,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 19.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 19.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 7.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0026709997088265967,
+          "log_loss": 0.011863421593645696,
+          "average_precision": 0.9761867054604164,
+          "mean_probability": 0.016687003540452404,
+          "auroc": 0.9990641662545848,
+          "brier_delta_vs_same_nominal": 0.0001917055564667424,
+          "adaptation": {
+            "intercept": 0.006740673188034206,
+            "brier": 0.002665286447457693,
+            "log_loss": 0.011854787880226321,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 19.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 21.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 7.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 242,
+            "true_flags": 51
+          }
+        },
+        "pool_hqcnn": {
+          "issues": 39955,
+          "available": 39859,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 96,
+          "nominally_below_true_flags": 53,
+          "nominally_below_false_flags": 260,
+          "flags_already_above_in_truth": 13,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 18.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 7.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0029075674014863075,
+          "log_loss": 0.01279526856623477,
+          "average_precision": 0.9753158409763822,
+          "mean_probability": 0.016630136673014093,
+          "auroc": 0.9988864348076563,
+          "brier_delta_vs_same_nominal": 0.00017649760029501797,
+          "adaptation": {
+            "intercept": 0.006117095570095505,
+            "brier": 0.0029009912133184973,
+            "log_loss": 0.012787083790563728,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 18.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 7.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 260,
+            "true_flags": 53
+          }
+        },
+        "pool_no_cnot": {
+          "issues": 39955,
+          "available": 39859,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 96,
+          "nominally_below_true_flags": 47,
+          "nominally_below_false_flags": 216,
+          "flags_already_above_in_truth": 13,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 13.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 7.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0023494053137914357,
+          "log_loss": 0.010818415194638229,
+          "average_precision": 0.9725242180667024,
+          "mean_probability": 0.016915016381855472,
+          "auroc": 0.9984451705256269,
+          "brier_delta_vs_same_nominal": 0.0002181475204985554,
+          "adaptation": {
+            "intercept": 0.008576176192842792,
+            "brier": 0.002344757657786565,
+            "log_loss": 0.010809395229873413,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 13.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 7.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 216,
+            "true_flags": 47
+          }
+        }
+      },
+      "event": {
+        "stage_logit": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 7,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 3,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 6.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.06491229514216712,
+          "log_loss": 0.24344713550141903,
+          "average_precision": 0.9997276905724073,
+          "mean_probability": 0.7615050832026486,
+          "auroc": 0.998555292881534,
+          "brier_delta_vs_same_nominal": 0.008769415698223967
+        },
+        "anchor": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 14,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 3,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 13.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.04810973018666694,
+          "log_loss": 0.23640800601713222,
+          "average_precision": 0.9973403935106657,
+          "mean_probability": 0.7781680029678729,
+          "auroc": 0.9844037299711059,
+          "brier_delta_vs_same_nominal": 0.009089125092233807
+        },
+        "pool_fourier": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 8,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 3,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 7.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.09199800508872952,
+          "log_loss": 0.41147281389391754,
+          "average_precision": 0.9962092651506532,
+          "mean_probability": 0.618561623499411,
+          "auroc": 0.9770816916206987,
+          "brier_delta_vs_same_nominal": 0.008690373497180909
+        },
+        "pool_hqcnn": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 8,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 3,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 7.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.10104939051286572,
+          "log_loss": 0.43408720891917013,
+          "average_precision": 0.9958056671453477,
+          "mean_probability": 0.6034485254723297,
+          "auroc": 0.9745862884160756,
+          "brier_delta_vs_same_nominal": 0.008336901516944134
+        },
+        "pool_no_cnot": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 7,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 3,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 7.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0932649369443623,
+          "log_loss": 0.4434986979488172,
+          "average_precision": 0.9956296707765969,
+          "mean_probability": 0.6320391793039755,
+          "auroc": 0.9734699238245337,
+          "brier_delta_vs_same_nominal": 0.008554820040984984
+        }
+      }
+    },
+    "dropout_8h_127": {
+      "scenario": "dropout_8h",
+      "seed": 127,
+      "arms": {
+        "stage_logit": {
+          "issues": 39955,
+          "available": 37928,
+          "positives": 717,
+          "scored_positives": 617,
+          "observed_below": 39316,
+          "below_unavailable": 1930,
+          "nominally_below_true_flags": 34,
+          "nominally_below_false_flags": 45,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 7.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 12.75,
+              "eligible": 24,
+              "available": 23
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0020411677066009383,
+          "log_loss": 0.007383319595443812,
+          "average_precision": 0.9834504330002649,
+          "mean_probability": 0.013978148881193767,
+          "auroc": 0.999604706803869,
+          "brier_delta_vs_same_nominal": 1.0351080061826983e-05,
+          "adaptation": {
+            "intercept": 0.03131078609259035,
+            "brier": 0.002015324534180505,
+            "log_loss": 0.007312695552894879,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 7.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 12.75,
+                "eligible": 24,
+                "available": 23
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 46,
+            "true_flags": 34
+          }
+        },
+        "anchor": {
+          "issues": 39955,
+          "available": 37928,
+          "positives": 717,
+          "scored_positives": 617,
+          "observed_below": 39316,
+          "below_unavailable": 1930,
+          "nominally_below_true_flags": 59,
+          "nominally_below_false_flags": 158,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 15.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 23
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0012878199905386064,
+          "log_loss": 0.006059218768409792,
+          "average_precision": 0.9843793929571784,
+          "mean_probability": 0.01639300840039238,
+          "auroc": 0.9994631614324854,
+          "brier_delta_vs_same_nominal": -6.371355730319141e-07,
+          "adaptation": {
+            "intercept": 0.08502968990212033,
+            "brier": 0.0012728518950668865,
+            "log_loss": 0.006077605511889408,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 15.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 22.75,
+                "eligible": 24,
+                "available": 23
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 16.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 171,
+            "true_flags": 59
+          }
+        },
+        "pool_fourier": {
+          "issues": 39955,
+          "available": 37928,
+          "positives": 717,
+          "scored_positives": 617,
+          "observed_below": 39316,
+          "below_unavailable": 1930,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 198,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 22.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 23
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.002249871315858415,
+          "log_loss": 0.010320146930017142,
+          "average_precision": 0.9824871773153224,
+          "mean_probability": 0.015339013798726653,
+          "auroc": 0.9993343436332405,
+          "brier_delta_vs_same_nominal": 1.1154664170497878e-05,
+          "adaptation": {
+            "intercept": 0.03516869853644745,
+            "brier": 0.002223375011808333,
+            "log_loss": 0.010291015299165858,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 22.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 22.75,
+                "eligible": 24,
+                "available": 23
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 11.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 207,
+            "true_flags": 61
+          }
+        },
+        "pool_hqcnn": {
+          "issues": 39955,
+          "available": 37928,
+          "positives": 717,
+          "scored_positives": 617,
+          "observed_below": 39316,
+          "below_unavailable": 1930,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 199,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 21.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 23
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 11.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.00246774584451661,
+          "log_loss": 0.011019755088415396,
+          "average_precision": 0.9818789802199139,
+          "mean_probability": 0.015046595889401139,
+          "auroc": 0.9992134534173248,
+          "brier_delta_vs_same_nominal": 8.37323043476534e-06,
+          "adaptation": {
+            "intercept": 0.07418020353806672,
+            "brier": 0.0023960843058065846,
+            "log_loss": 0.010945695201777185,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 21.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 22.75,
+                "eligible": 24,
+                "available": 23
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 11.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 216,
+            "true_flags": 60
+          }
+        },
+        "pool_no_cnot": {
+          "issues": 39955,
+          "available": 37928,
+          "positives": 717,
+          "scored_positives": 617,
+          "observed_below": 39316,
+          "below_unavailable": 1930,
+          "nominally_below_true_flags": 53,
+          "nominally_below_false_flags": 176,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 16.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 23
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0020506367244628176,
+          "log_loss": 0.009421158049146736,
+          "average_precision": 0.9792103196492011,
+          "mean_probability": 0.015128379746522948,
+          "auroc": 0.9988708949398866,
+          "brier_delta_vs_same_nominal": 5.7284616884702936e-05,
+          "adaptation": {
+            "intercept": 0.017644720467858043,
+            "brier": 0.0020391181745309907,
+            "log_loss": 0.009401778110032795,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 16.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 22.75,
+                "eligible": 24,
+                "available": 23
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 10.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 177,
+            "true_flags": 54
+          }
+        }
+      },
+      "event": {
+        "stage_logit": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 10,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.05614287944394315,
+          "log_loss": 0.19753170180560525,
+          "average_precision": 0.9997786011875522,
+          "mean_probability": 0.7702829670936857,
+          "auroc": 0.9988179669030733,
+          "brier_delta_vs_same_nominal": 0.0
+        },
+        "anchor": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 17,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.039020605094433135,
+          "log_loss": 0.18035563986599729,
+          "average_precision": 0.9983708145160513,
+          "mean_probability": 0.7871618422294369,
+          "auroc": 0.9901825584449698,
+          "brier_delta_vs_same_nominal": 0.0
+        },
+        "pool_fourier": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 11,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.08330445431533422,
+          "log_loss": 0.35739197466736256,
+          "average_precision": 0.9980009511449851,
+          "mean_probability": 0.6255067454709916,
+          "auroc": 0.9880483320199631,
+          "brier_delta_vs_same_nominal": -3.1772762143916777e-06
+        },
+        "pool_hqcnn": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 12,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 11.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.09269814143928291,
+          "log_loss": 0.38363992697878657,
+          "average_precision": 0.9976151249069813,
+          "mean_probability": 0.6093291643374046,
+          "auroc": 0.9855529288153402,
+          "brier_delta_vs_same_nominal": -1.4347556638677483e-05
+        },
+        "pool_no_cnot": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 10,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.08470998899610634,
+          "log_loss": 0.3837238302907016,
+          "average_precision": 0.997385433262365,
+          "mean_probability": 0.6389259399661203,
+          "auroc": 0.9841738902022591,
+          "brier_delta_vs_same_nominal": -1.279072709831075e-07
+        }
+      }
+    },
+    "dropout_8h_271": {
+      "scenario": "dropout_8h",
+      "seed": 271,
+      "arms": {
+        "stage_logit": {
+          "issues": 39955,
+          "available": 37503,
+          "positives": 717,
+          "scored_positives": 703,
+          "observed_below": 39316,
+          "below_unavailable": 2438,
+          "nominally_below_true_flags": 37,
+          "nominally_below_false_flags": 66,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 7.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 12.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0022213322453740777,
+          "log_loss": 0.00814325881977672,
+          "average_precision": 0.9838374959482042,
+          "mean_probability": 0.01640669411197825,
+          "auroc": 0.9995644829612221,
+          "brier_delta_vs_same_nominal": 3.588928972625069e-06,
+          "adaptation": {
+            "intercept": 0.016134178330649146,
+            "brier": 0.0022078977048929855,
+            "log_loss": 0.008105865291760533,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 7.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 12.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 66,
+            "true_flags": 37
+          }
+        },
+        "anchor": {
+          "issues": 39955,
+          "available": 37503,
+          "positives": 717,
+          "scored_positives": 703,
+          "observed_below": 39316,
+          "below_unavailable": 2438,
+          "nominally_below_true_flags": 63,
+          "nominally_below_false_flags": 153,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 15.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0013518184591801508,
+          "log_loss": 0.006271684020573299,
+          "average_precision": 0.9873032609669895,
+          "mean_probability": 0.018739535689714832,
+          "auroc": 0.9995309117756201,
+          "brier_delta_vs_same_nominal": 6.9680172344671e-06,
+          "adaptation": {
+            "intercept": -0.02646118028887762,
+            "brier": 0.001357860211890571,
+            "log_loss": 0.006272580824277542,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 15.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 16.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 150,
+            "true_flags": 63
+          }
+        },
+        "pool_fourier": {
+          "issues": 39955,
+          "available": 37503,
+          "positives": 717,
+          "scored_positives": 703,
+          "observed_below": 39316,
+          "below_unavailable": 2438,
+          "nominally_below_true_flags": 63,
+          "nominally_below_false_flags": 240,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 22.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.002588392306326491,
+          "log_loss": 0.011488624096164985,
+          "average_precision": 0.9836982876849316,
+          "mean_probability": 0.01734995776308099,
+          "auroc": 0.9993744588409921,
+          "brier_delta_vs_same_nominal": 3.8984128844129964e-05,
+          "adaptation": {
+            "intercept": -0.0035598511029761577,
+            "brier": 0.0025917924724796638,
+            "log_loss": 0.011493630543954239,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 22.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 22.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 10.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 239,
+            "true_flags": 63
+          }
+        },
+        "pool_hqcnn": {
+          "issues": 39955,
+          "available": 37503,
+          "positives": 717,
+          "scored_positives": 703,
+          "observed_below": 39316,
+          "below_unavailable": 2438,
+          "nominally_below_true_flags": 64,
+          "nominally_below_false_flags": 244,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 21.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 11.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0029075651593331213,
+          "log_loss": 0.012580521238454217,
+          "average_precision": 0.9826713908455825,
+          "mean_probability": 0.0170438080693222,
+          "auroc": 0.999251886325685,
+          "brier_delta_vs_same_nominal": 8.442632636801667e-05,
+          "adaptation": {
+            "intercept": 0.04557109342865197,
+            "brier": 0.0028521470912722694,
+            "log_loss": 0.012510032261836094,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 21.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 11.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 258,
+            "true_flags": 64
+          }
+        },
+        "pool_no_cnot": {
+          "issues": 39955,
+          "available": 37503,
+          "positives": 717,
+          "scored_positives": 703,
+          "observed_below": 39316,
+          "below_unavailable": 2438,
+          "nominally_below_true_flags": 57,
+          "nominally_below_false_flags": 208,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 16.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.002158345074179386,
+          "log_loss": 0.010018803660119589,
+          "average_precision": 0.9823043530121183,
+          "mean_probability": 0.017583715218639846,
+          "auroc": 0.9989803018121097,
+          "brier_delta_vs_same_nominal": -6.063057686896958e-05,
+          "adaptation": {
+            "intercept": 0.002133092679457044,
+            "brier": 0.002157011940442558,
+            "log_loss": 0.010016337702605698,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 16.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 10.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 208,
+            "true_flags": 57
+          }
+        }
+      },
+      "event": {
+        "stage_logit": {
+          "issues": 336,
+          "available": 328,
+          "positives": 282,
+          "scored_positives": 274,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 10,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.05751221323339289,
+          "log_loss": 0.20234216253370446,
+          "average_precision": 0.9997656328927209,
+          "mean_probability": 0.7646874959220502,
+          "auroc": 0.9987834549878346,
+          "brier_delta_vs_same_nominal": -1.7462663398637446e-09
+        },
+        "anchor": {
+          "issues": 336,
+          "available": 328,
+          "positives": 282,
+          "scored_positives": 274,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 17,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.03996988567878562,
+          "log_loss": 0.18435104440696742,
+          "average_precision": 0.9984665379121596,
+          "mean_probability": 0.7821968440016879,
+          "auroc": 0.9911800486618004,
+          "brier_delta_vs_same_nominal": -3.3418265315415807e-07
+        },
+        "pool_fourier": {
+          "issues": 336,
+          "available": 328,
+          "positives": 282,
+          "scored_positives": 274,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 11,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.08594761103719119,
+          "log_loss": 0.3633697276663355,
+          "average_precision": 0.9980295001377675,
+          "mean_probability": 0.6192787521065711,
+          "auroc": 0.9885104082184374,
+          "brier_delta_vs_same_nominal": 0.0013396227150858642
+        },
+        "pool_hqcnn": {
+          "issues": 336,
+          "available": 328,
+          "positives": 282,
+          "scored_positives": 274,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 12,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 11.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.09855065677444672,
+          "log_loss": 0.39859251081199276,
+          "average_precision": 0.9973738860682054,
+          "mean_probability": 0.5976391421965845,
+          "auroc": 0.9845228440118952,
+          "brier_delta_vs_same_nominal": 0.004520103022521274
+        },
+        "pool_no_cnot": {
+          "issues": 336,
+          "available": 328,
+          "positives": 282,
+          "scored_positives": 274,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 10,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.08273856126353579,
+          "log_loss": 0.3753343486796475,
+          "average_precision": 0.997279174276708,
+          "mean_probability": 0.645285804060757,
+          "auroc": 0.9839145715058124,
+          "brier_delta_vs_same_nominal": -0.0035688041794852132
+        }
+      }
+    },
+    "dropout_8h_419": {
+      "scenario": "dropout_8h",
+      "seed": 419,
+      "arms": {
+        "stage_logit": {
+          "issues": 39955,
+          "available": 37524,
+          "positives": 717,
+          "scored_positives": 707,
+          "observed_below": 39316,
+          "below_unavailable": 2423,
+          "nominally_below_true_flags": 35,
+          "nominally_below_false_flags": 66,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 7.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 12.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 22
+            }
+          ],
+          "brier": 0.0022239327911640428,
+          "log_loss": 0.008158132980320585,
+          "average_precision": 0.983813057174176,
+          "mean_probability": 0.01651827708800141,
+          "auroc": 0.9995624215629126,
+          "brier_delta_vs_same_nominal": 3.0436487552176154e-05,
+          "adaptation": {
+            "intercept": -0.009031401365417874,
+            "brier": 0.0022314310643824493,
+            "log_loss": 0.008179217394928898,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 7.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 12.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 22
+              }
+            ],
+            "false_flags": 65,
+            "true_flags": 35
+          }
+        },
+        "anchor": {
+          "issues": 39955,
+          "available": 37524,
+          "positives": 717,
+          "scored_positives": 707,
+          "observed_below": 39316,
+          "below_unavailable": 2423,
+          "nominally_below_true_flags": 61,
+          "nominally_below_false_flags": 174,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 15.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 22
+            }
+          ],
+          "brier": 0.0014020629084139807,
+          "log_loss": 0.006425054103407431,
+          "average_precision": 0.9868287349875737,
+          "mean_probability": 0.018801375389180308,
+          "auroc": 0.9995016254367765,
+          "brier_delta_vs_same_nominal": 5.1262187371522864e-05,
+          "adaptation": {
+            "intercept": -0.04445850798838437,
+            "brier": 0.0014140310922608089,
+            "log_loss": 0.006428989278335509,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 15.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 16.75,
+                "eligible": 24,
+                "available": 22
+              }
+            ],
+            "false_flags": 170,
+            "true_flags": 61
+          }
+        },
+        "pool_fourier": {
+          "issues": 39955,
+          "available": 37524,
+          "positives": 717,
+          "scored_positives": 707,
+          "observed_below": 39316,
+          "below_unavailable": 2423,
+          "nominally_below_true_flags": 62,
+          "nominally_below_false_flags": 294,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 21.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 12.75,
+              "eligible": 24,
+              "available": 22
+            }
+          ],
+          "brier": 0.0026999597808547078,
+          "log_loss": 0.011842965311948558,
+          "average_precision": 0.9825603380725031,
+          "mean_probability": 0.017768087848688198,
+          "auroc": 0.999396956213612,
+          "brier_delta_vs_same_nominal": 0.0001053664406529117,
+          "adaptation": {
+            "intercept": -0.0973436808754256,
+            "brier": 0.0027938215693328414,
+            "log_loss": 0.011978196037048252,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 21.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 22.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 11.75,
+                "eligible": 24,
+                "available": 22
+              }
+            ],
+            "false_flags": 264,
+            "true_flags": 61
+          }
+        },
+        "pool_hqcnn": {
+          "issues": 39955,
+          "available": 37524,
+          "positives": 717,
+          "scored_positives": 707,
+          "observed_below": 39316,
+          "below_unavailable": 2423,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 276,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 21.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 11.75,
+              "eligible": 24,
+              "available": 22
+            }
+          ],
+          "brier": 0.002898919186829346,
+          "log_loss": 0.012587829496586496,
+          "average_precision": 0.9822798304841165,
+          "mean_probability": 0.01733944102389155,
+          "auroc": 0.9992732509838118,
+          "brier_delta_vs_same_nominal": 3.9845524000410495e-05,
+          "adaptation": {
+            "intercept": -0.02964118176757602,
+            "brier": 0.0029349514674349205,
+            "log_loss": 0.012635333605282052,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 20.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 11.75,
+                "eligible": 24,
+                "available": 22
+              }
+            ],
+            "false_flags": 269,
+            "true_flags": 59
+          }
+        },
+        "pool_no_cnot": {
+          "issues": 39955,
+          "available": 37524,
+          "positives": 717,
+          "scored_positives": 707,
+          "observed_below": 39316,
+          "below_unavailable": 2423,
+          "nominally_below_true_flags": 56,
+          "nominally_below_false_flags": 234,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 16.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 22
+            }
+          ],
+          "brier": 0.002380530801239832,
+          "log_loss": 0.010798930275182398,
+          "average_precision": 0.9794367542939557,
+          "mean_probability": 0.01769046500903767,
+          "auroc": 0.9988672519563194,
+          "brier_delta_vs_same_nominal": 0.0001501182195231916,
+          "adaptation": {
+            "intercept": -0.07293718776826837,
+            "brier": 0.0024323678470723194,
+            "log_loss": 0.010897120069927274,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 16.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 10.75,
+                "eligible": 24,
+                "available": 22
+              }
+            ],
+            "false_flags": 227,
+            "true_flags": 55
+          }
+        }
+      },
+      "event": {
+        "stage_logit": {
+          "issues": 336,
+          "available": 328,
+          "positives": 282,
+          "scored_positives": 276,
+          "observed_below": 78,
+          "below_unavailable": 4,
+          "nominally_below_true_flags": 8,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 22
+            }
+          ],
+          "brier": 0.057462400327145356,
+          "log_loss": 0.20296613142972086,
+          "average_precision": 0.9997939982541616,
+          "mean_probability": 0.7730374786293311,
+          "auroc": 0.9988851727982162,
+          "brier_delta_vs_same_nominal": 0.0022631451410697057
+        },
+        "anchor": {
+          "issues": 336,
+          "available": 328,
+          "positives": 282,
+          "scored_positives": 276,
+          "observed_below": 78,
+          "below_unavailable": 4,
+          "nominally_below_true_flags": 15,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 22
+            }
+          ],
+          "brier": 0.045956468275880805,
+          "log_loss": 0.1981097471556987,
+          "average_precision": 0.9982709817926301,
+          "mean_probability": 0.780033868987455,
+          "auroc": 0.9893743032329988,
+          "brier_delta_vs_same_nominal": 0.006006144535528987
+        },
+        "pool_fourier": {
+          "issues": 336,
+          "available": 328,
+          "positives": 282,
+          "scored_positives": 276,
+          "observed_below": 78,
+          "below_unavailable": 4,
+          "nominally_below_true_flags": 11,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 12.75,
+              "eligible": 24,
+              "available": 22
+            }
+          ],
+          "brier": 0.08702486657024429,
+          "log_loss": 0.35451886093505447,
+          "average_precision": 0.9983280481758111,
+          "mean_probability": 0.6248065555404198,
+          "auroc": 0.9901755852842808,
+          "brier_delta_vs_same_nominal": 0.003631417920365851
+        },
+        "pool_hqcnn": {
+          "issues": 336,
+          "available": 328,
+          "positives": 282,
+          "scored_positives": 276,
+          "observed_below": 78,
+          "below_unavailable": 4,
+          "nominally_below_true_flags": 10,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 11.75,
+              "eligible": 24,
+              "available": 22
+            }
+          ],
+          "brier": 0.09716854101085548,
+          "log_loss": 0.38977489605576005,
+          "average_precision": 0.9975394023100912,
+          "mean_probability": 0.6082230221386581,
+          "auroc": 0.9848801560758083,
+          "brier_delta_vs_same_nominal": 0.004360214554138264
+        },
+        "pool_no_cnot": {
+          "issues": 336,
+          "available": 328,
+          "positives": 282,
+          "scored_positives": 276,
+          "observed_below": 78,
+          "below_unavailable": 4,
+          "nominally_below_true_flags": 9,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 22
+            }
+          ],
+          "brier": 0.09184048751319975,
+          "log_loss": 0.4042724669038015,
+          "average_precision": 0.9973359186235475,
+          "mean_probability": 0.634138624320335,
+          "auroc": 0.9836956521739131,
+          "brier_delta_vs_same_nominal": 0.007229821963565156
+        }
+      }
+    },
+    "noise_015ft_127": {
+      "scenario": "noise_015ft",
+      "seed": 127,
+      "arms": {
+        "stage_logit": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 33,
+          "nominally_below_false_flags": 65,
+          "flags_already_above_in_truth": 17,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 9.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 19.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0021209314440200785,
+          "log_loss": 0.007749346251696751,
+          "average_precision": 0.9837573715807798,
+          "mean_probability": 0.015748958318556504,
+          "auroc": 0.9995814264528672,
+          "brier_delta_vs_same_nominal": 3.1095859175152545e-05,
+          "adaptation": {
+            "intercept": 0.0031054197529058747,
+            "brier": 0.0021183945877653668,
+            "log_loss": 0.007742538023251893,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 9.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 19.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 65,
+            "true_flags": 33
+          }
+        },
+        "anchor": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 53,
+          "nominally_below_false_flags": 205,
+          "flags_already_above_in_truth": 17,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 18.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 15.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0014858978159835382,
+          "log_loss": 0.007095929425723253,
+          "average_precision": 0.9802604998636878,
+          "mean_probability": 0.018581320644531916,
+          "auroc": 0.9993369504969246,
+          "brier_delta_vs_same_nominal": 0.00021687637264082137,
+          "adaptation": {
+            "intercept": -0.03666956250365008,
+            "brier": 0.0014882884327399486,
+            "log_loss": 0.007074305032509142,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 18.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 15.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 201,
+            "true_flags": 53
+          }
+        },
+        "pool_fourier": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 70,
+          "nominally_below_false_flags": 815,
+          "flags_already_above_in_truth": 17,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 23.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 21.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.003128904531051049,
+          "log_loss": 0.014351664479168774,
+          "average_precision": 0.9858279009423201,
+          "mean_probability": 0.02403783449828117,
+          "auroc": 0.9996315443792816,
+          "brier_delta_vs_same_nominal": 0.0006535356863087397,
+          "adaptation": {
+            "intercept": -1.1788350967370567,
+            "brier": 0.003220720210037838,
+            "log_loss": 0.012802852479739092,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 18.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 13.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 108,
+            "true_flags": 51
+          }
+        },
+        "pool_hqcnn": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 70,
+          "nominally_below_false_flags": 826,
+          "flags_already_above_in_truth": 17,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 23.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 21.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.003129855252576476,
+          "log_loss": 0.014865354078854238,
+          "average_precision": 0.9823777193669334,
+          "mean_probability": 0.024587286854321544,
+          "auroc": 0.9995045434210696,
+          "brier_delta_vs_same_nominal": 0.0004017521791489713,
+          "adaptation": {
+            "intercept": -1.2887906349516924,
+            "brier": 0.0033821683882932266,
+            "log_loss": 0.01319393233077323,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 9.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 13.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 73,
+            "true_flags": 45
+          }
+        },
+        "pool_no_cnot": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 68,
+          "nominally_below_false_flags": 620,
+          "flags_already_above_in_truth": 17,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 23.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 18.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0027768710173812715,
+          "log_loss": 0.017004178686135785,
+          "average_precision": 0.9840080698608229,
+          "mean_probability": 0.028246941535782902,
+          "auroc": 0.9989984945427977,
+          "brier_delta_vs_same_nominal": 0.0006499613307154395,
+          "adaptation": {
+            "intercept": -1.3612606691965243,
+            "brier": 0.0025098995549597707,
+            "log_loss": 0.01188890907297271,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 16.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 12.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 64,
+            "true_flags": 49
+          }
+        }
+      },
+      "event": {
+        "stage_logit": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 8,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.05606370294622184,
+          "log_loss": 0.19626417448943695,
+          "average_precision": 0.9996312308243553,
+          "mean_probability": 0.7703949999232985,
+          "auroc": 0.9980299448384555,
+          "brier_delta_vs_same_nominal": -7.91764977213158e-05
+        },
+        "anchor": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 15,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 15.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.037098359646013414,
+          "log_loss": 0.17404163407368228,
+          "average_precision": 0.9986523146975603,
+          "mean_probability": 0.7889492336317971,
+          "auroc": 0.9923824533753612,
+          "brier_delta_vs_same_nominal": -0.001922245448419721
+        },
+        "pool_fourier": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 20,
+          "nominally_below_false_flags": 24,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 21.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.038321377300514756,
+          "log_loss": 0.18600140368733784,
+          "average_precision": 0.9987265951526769,
+          "mean_probability": 0.7402542624623534,
+          "auroc": 0.9927764644076701,
+          "brier_delta_vs_same_nominal": -0.04498625429103385
+        },
+        "pool_hqcnn": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 20,
+          "nominally_below_false_flags": 16,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 21.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.03734847786631966,
+          "log_loss": 0.1806031290019489,
+          "average_precision": 0.9987626841781754,
+          "mean_probability": 0.7390787736072788,
+          "auroc": 0.9927764644076701,
+          "brier_delta_vs_same_nominal": -0.05536401112960193
+        },
+        "pool_no_cnot": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 18,
+          "nominally_below_false_flags": 1,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 18.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.031350375817099554,
+          "log_loss": 0.15332228686518135,
+          "average_precision": 0.9985168646359501,
+          "mean_probability": 0.7539161827901109,
+          "auroc": 0.9913317572892041,
+          "brier_delta_vs_same_nominal": -0.053359741086277765
+        }
+      }
+    },
+    "noise_015ft_271": {
+      "scenario": "noise_015ft",
+      "seed": 271,
+      "arms": {
+        "stage_logit": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 30,
+          "nominally_below_false_flags": 62,
+          "flags_already_above_in_truth": 19,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 7.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 18.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0021179356153043665,
+          "log_loss": 0.00777364421742491,
+          "average_precision": 0.9832900810956398,
+          "mean_probability": 0.015769285263753863,
+          "auroc": 0.9995612371037867,
+          "brier_delta_vs_same_nominal": 2.8100030459440612e-05,
+          "adaptation": {
+            "intercept": 0.010597376187033318,
+            "brier": 0.0021096979781026434,
+            "log_loss": 0.007750722454814197,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 7.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 18.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 62,
+            "true_flags": 30
+          }
+        },
+        "anchor": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 52,
+          "nominally_below_false_flags": 183,
+          "flags_already_above_in_truth": 19,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 16.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 17.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0015523322101014681,
+          "log_loss": 0.007256058847692286,
+          "average_precision": 0.980242001678802,
+          "mean_probability": 0.01830559847220336,
+          "auroc": 0.9992042623981265,
+          "brier_delta_vs_same_nominal": 0.00028331076675875127,
+          "adaptation": {
+            "intercept": -0.043686317961091695,
+            "brier": 0.0015570165486171767,
+            "log_loss": 0.007242607320115409,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 16.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 17.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 177,
+            "true_flags": 52
+          }
+        },
+        "pool_fourier": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 70,
+          "nominally_below_false_flags": 843,
+          "flags_already_above_in_truth": 19,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 23.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.003099809615994139,
+          "log_loss": 0.014280395310487685,
+          "average_precision": 0.9866049997941806,
+          "mean_probability": 0.02404591845976261,
+          "auroc": 0.9996396485546168,
+          "brier_delta_vs_same_nominal": 0.0006244407712518297,
+          "adaptation": {
+            "intercept": -1.1705750406495041,
+            "brier": 0.003143227683377186,
+            "log_loss": 0.012672896719863352,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 22.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 14.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 99,
+            "true_flags": 53
+          }
+        },
+        "pool_hqcnn": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 69,
+          "nominally_below_false_flags": 816,
+          "flags_already_above_in_truth": 19,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 23.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 20.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.003067484423045692,
+          "log_loss": 0.014701331225929802,
+          "average_precision": 0.9830408416478952,
+          "mean_probability": 0.024563596361213236,
+          "auroc": 0.9995326592223418,
+          "brier_delta_vs_same_nominal": 0.000339381349618187,
+          "adaptation": {
+            "intercept": -1.2812748649077734,
+            "brier": 0.0032782732618801495,
+            "log_loss": 0.012973300082944875,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 10.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 22.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 12.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 65,
+            "true_flags": 43
+          }
+        },
+        "pool_no_cnot": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 66,
+          "nominally_below_false_flags": 609,
+          "flags_already_above_in_truth": 19,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 23.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 18.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0026959445460037275,
+          "log_loss": 0.01676059663495115,
+          "average_precision": 0.9845792494088533,
+          "mean_probability": 0.02806456122164606,
+          "auroc": 0.9989114102025738,
+          "brier_delta_vs_same_nominal": 0.0005690348593378955,
+          "adaptation": {
+            "intercept": -1.3486415304431247,
+            "brier": 0.002452813353941959,
+            "log_loss": 0.011755193925974192,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 23.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 13.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 52,
+            "true_flags": 49
+          }
+        }
+      },
+      "event": {
+        "stage_logit": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 9,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.056322164579503,
+          "log_loss": 0.19874261839048937,
+          "average_precision": 0.999035369250778,
+          "mean_probability": 0.7703890524092416,
+          "auroc": 0.9944181770422905,
+          "brier_delta_vs_same_nominal": 0.00017928513555984932
+        },
+        "anchor": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 16,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 17.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.04116682716631238,
+          "log_loss": 0.18205702628940226,
+          "average_precision": 0.9983313948929082,
+          "mean_probability": 0.786252666424172,
+          "auroc": 0.989952718676123,
+          "brier_delta_vs_same_nominal": 0.002146222071879242
+        },
+        "pool_fourier": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 21,
+          "nominally_below_false_flags": 29,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.040570910871832885,
+          "log_loss": 0.19423297403514783,
+          "average_precision": 0.9982467820112824,
+          "mean_probability": 0.738168638573275,
+          "auroc": 0.9896243761491988,
+          "brier_delta_vs_same_nominal": -0.04273672071971572
+        },
+        "pool_hqcnn": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 21,
+          "nominally_below_false_flags": 17,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 20.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.039452643937439955,
+          "log_loss": 0.18709992469367537,
+          "average_precision": 0.9986735106548907,
+          "mean_probability": 0.7352534390709954,
+          "auroc": 0.992119779353822,
+          "brier_delta_vs_same_nominal": -0.053259845058481636
+        },
+        "pool_no_cnot": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 19,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 18.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.03230863235286953,
+          "log_loss": 0.1610105783397311,
+          "average_precision": 0.998210896493816,
+          "mean_probability": 0.7503011077451002,
+          "auroc": 0.9892960336222747,
+          "brier_delta_vs_same_nominal": -0.05240148455050779
+        }
+      }
+    },
+    "noise_015ft_419": {
+      "scenario": "noise_015ft",
+      "seed": 419,
+      "arms": {
+        "stage_logit": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 28,
+          "nominally_below_false_flags": 64,
+          "flags_already_above_in_truth": 16,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 6.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 17.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.002101250754958294,
+          "log_loss": 0.007697415512668516,
+          "average_precision": 0.9839242332956681,
+          "mean_probability": 0.015774573219342686,
+          "auroc": 0.9995769833742842,
+          "brier_delta_vs_same_nominal": 1.1415170113368133e-05,
+          "adaptation": {
+            "intercept": -0.004076028070079975,
+            "brier": 0.0021044729876360676,
+            "log_loss": 0.007706283453217153,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 6.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 17.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 63,
+            "true_flags": 28
+          }
+        },
+        "anchor": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 56,
+          "nominally_below_false_flags": 183,
+          "flags_already_above_in_truth": 16,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 18.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 17.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0014676739671837307,
+          "log_loss": 0.006813911680892397,
+          "average_precision": 0.9817657792736803,
+          "mean_probability": 0.018414383237339033,
+          "auroc": 0.9993368794076672,
+          "brier_delta_vs_same_nominal": 0.00019865252384101387,
+          "adaptation": {
+            "intercept": -0.17467628336420538,
+            "brier": 0.0014929759711641588,
+            "log_loss": 0.006767909980576783,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 18.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 17.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 157,
+            "true_flags": 55
+          }
+        },
+        "pool_fourier": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 68,
+          "nominally_below_false_flags": 841,
+          "flags_already_above_in_truth": 16,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 23.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 21.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0031046452739452194,
+          "log_loss": 0.014323104473747681,
+          "average_precision": 0.9864428363768034,
+          "mean_probability": 0.024011794630606605,
+          "auroc": 0.9996425987587957,
+          "brier_delta_vs_same_nominal": 0.00062927642920291,
+          "adaptation": {
+            "intercept": -1.1640937908949804,
+            "brier": 0.0031749250474591754,
+            "log_loss": 0.0127662441728707,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 16.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 15.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 108,
+            "true_flags": 53
+          }
+        },
+        "pool_hqcnn": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 69,
+          "nominally_below_false_flags": 815,
+          "flags_already_above_in_truth": 16,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 23.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 21.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.003040098342952964,
+          "log_loss": 0.014633783477538565,
+          "average_precision": 0.983346944139164,
+          "mean_probability": 0.02455188757208587,
+          "auroc": 0.9995709052427829,
+          "brier_delta_vs_same_nominal": 0.00031199526952545905,
+          "adaptation": {
+            "intercept": -1.2880638406127856,
+            "brier": 0.0032815291622879978,
+            "log_loss": 0.012945107855801821,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 9.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 13.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 59,
+            "true_flags": 43
+          }
+        },
+        "pool_no_cnot": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 64,
+          "nominally_below_false_flags": 560,
+          "flags_already_above_in_truth": 16,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 22.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 17.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0026369525616708315,
+          "log_loss": 0.016622326043773037,
+          "average_precision": 0.9844578611293778,
+          "mean_probability": 0.027947877806690762,
+          "auroc": 0.9989734711242191,
+          "brier_delta_vs_same_nominal": 0.0005100428750049995,
+          "adaptation": {
+            "intercept": -1.3873426104364552,
+            "brier": 0.002533467560845271,
+            "log_loss": 0.011829544226576859,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 12.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 13.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 47,
+            "true_flags": 44
+          }
+        }
+      },
+      "event": {
+        "stage_logit": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 9,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 9.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.056000524259440354,
+          "log_loss": 0.1961892223402394,
+          "average_precision": 0.9989273526596878,
+          "mean_probability": 0.7702229997438917,
+          "auroc": 0.9935644864722879,
+          "brier_delta_vs_same_nominal": -0.00014235518450279872
+        },
+        "anchor": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 18,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 17.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.039404591145690164,
+          "log_loss": 0.17032033127452031,
+          "average_precision": 0.9984934656807261,
+          "mean_probability": 0.7865594620502566,
+          "auroc": 0.9910690832676649,
+          "brier_delta_vs_same_nominal": 0.0003839860512570292
+        },
+        "pool_fourier": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 21,
+          "nominally_below_false_flags": 25,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 21.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.04096006298349065,
+          "log_loss": 0.19530536571922236,
+          "average_precision": 0.9981396442762419,
+          "mean_probability": 0.7367323837749832,
+          "auroc": 0.9890333596007355,
+          "brier_delta_vs_same_nominal": -0.04234756860805796
+        },
+        "pool_hqcnn": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 22,
+          "nominally_below_false_flags": 10,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 21.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.037900310833465574,
+          "log_loss": 0.1801517082161867,
+          "average_precision": 0.9988458281436161,
+          "mean_probability": 0.7388414880379591,
+          "auroc": 0.9931048069345942,
+          "brier_delta_vs_same_nominal": -0.05481217816245602
+        },
+        "pool_no_cnot": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 18,
+          "nominally_below_false_flags": 2,
+          "flags_already_above_in_truth": 1,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 17.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.03206130238492847,
+          "log_loss": 0.15868312077544292,
+          "average_precision": 0.9984805904950791,
+          "mean_probability": 0.7521992524318657,
+          "auroc": 0.9909377462568951,
+          "brier_delta_vs_same_nominal": -0.05264881451844885
+        }
+      }
+    },
+    "bias_plus_025ft": {
+      "scenario": "bias_plus_025ft",
+      "seed": null,
+      "arms": {
+        "stage_logit": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 36,
+          "nominally_below_false_flags": 84,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 10.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 19.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 12.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0018085637905312167,
+          "log_loss": 0.006920633714124455,
+          "average_precision": 0.9841554986099934,
+          "mean_probability": 0.017000014737391076,
+          "auroc": 0.9995882154769418,
+          "brier_delta_vs_same_nominal": -0.00028127179431370925,
+          "adaptation": {
+            "intercept": -0.4901604169346637,
+            "brier": 0.002089795679510142,
+            "log_loss": 0.007693201995826034,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 7.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 12.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 49,
+            "true_flags": 23
+          }
+        },
+        "anchor": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 47,
+          "nominally_below_false_flags": 205,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 15.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0013383798328693744,
+          "log_loss": 0.00682408421869618,
+          "average_precision": 0.9813150714820787,
+          "mean_probability": 0.019100566482143033,
+          "auroc": 0.9994815993632677,
+          "brier_delta_vs_same_nominal": 6.935838952665751e-05,
+          "adaptation": {
+            "intercept": -0.5063249628810836,
+            "brier": 0.0013230223307497556,
+            "log_loss": 0.0064841891008927885,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 12.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 22.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 16.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 123,
+            "true_flags": 45
+          }
+        },
+        "pool_fourier": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 50,
+          "nominally_below_false_flags": 270,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 23.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.00257813785521652,
+          "log_loss": 0.011639117106854835,
+          "average_precision": 0.9692520889913697,
+          "mean_probability": 0.01773041219678578,
+          "auroc": 0.9992322004762554,
+          "brier_delta_vs_same_nominal": 0.00010276901047421043,
+          "adaptation": {
+            "intercept": -0.18736999693356676,
+            "brier": 0.0027267553875864087,
+            "log_loss": 0.011792440124807534,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 22.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 22.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 10.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 213,
+            "true_flags": 47
+          }
+        },
+        "pool_hqcnn": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 49,
+          "nominally_below_false_flags": 300,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 21.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0028101969565794784,
+          "log_loss": 0.012627431724285348,
+          "average_precision": 0.9671976309971289,
+          "mean_probability": 0.01774657631399244,
+          "auroc": 0.9990861831417086,
+          "brier_delta_vs_same_nominal": 8.209388315197352e-05,
+          "adaptation": {
+            "intercept": -0.1864138155311786,
+            "brier": 0.0030030291385867184,
+            "log_loss": 0.012786169347608466,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 21.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 10.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 233,
+            "true_flags": 49
+          }
+        },
+        "pool_no_cnot": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 44,
+          "nominally_below_false_flags": 240,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 16.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0023387834921370764,
+          "log_loss": 0.010550695459289543,
+          "average_precision": 0.969944988250606,
+          "mean_probability": 0.01802944601575522,
+          "auroc": 0.9989875823417982,
+          "brier_delta_vs_same_nominal": 0.0002118738054712444,
+          "adaptation": {
+            "intercept": -0.2774823822425921,
+            "brier": 0.0024709376699158445,
+            "log_loss": 0.010731130208871172,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 15.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 199,
+            "true_flags": 42
+          }
+        }
+      },
+      "event": {
+        "stage_logit": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 11,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 12.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.04845383285005815,
+          "log_loss": 0.16550700776796254,
+          "average_precision": 0.9997786011875522,
+          "mean_probability": 0.7777379330382915,
+          "auroc": 0.9988179669030733,
+          "brier_delta_vs_same_nominal": -0.007689046593885002
+        },
+        "anchor": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 15,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.035736145209345614,
+          "log_loss": 0.16479171875357324,
+          "average_precision": 0.9984016424708717,
+          "mean_probability": 0.7908160002821628,
+          "auroc": 0.9904452324665092,
+          "brier_delta_vs_same_nominal": -0.0032844598850875206
+        },
+        "pool_fourier": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 9,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0807746804555906,
+          "log_loss": 0.34598563043170955,
+          "average_precision": 0.9979791922408788,
+          "mean_probability": 0.6280456386628214,
+          "auroc": 0.9879169950091936,
+          "brier_delta_vs_same_nominal": -0.0025329511359580142
+        },
+        "pool_hqcnn": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 9,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.09009750611521394,
+          "log_loss": 0.37255130488261434,
+          "average_precision": 0.9975131587965658,
+          "mean_probability": 0.6122519059342815,
+          "auroc": 0.9849619122668767,
+          "brier_delta_vs_same_nominal": -0.0026149828807076475
+        },
+        "pool_no_cnot": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 9,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 0,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.08200038930205154,
+          "log_loss": 0.36786110624549384,
+          "average_precision": 0.9971845616869358,
+          "mean_probability": 0.6411910691791691,
+          "auroc": 0.9829261885999474,
+          "brier_delta_vs_same_nominal": -0.002709727601325776
+        }
+      }
+    },
+    "bias_minus_025ft": {
+      "scenario": "bias_minus_025ft",
+      "seed": null,
+      "arms": {
+        "stage_logit": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 25,
+          "nominally_below_false_flags": 42,
+          "flags_already_above_in_truth": 64,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 4.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 7.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 5.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0025857716807651354,
+          "log_loss": 0.009058719654334154,
+          "average_precision": 0.9841554986099934,
+          "mean_probability": 0.014577757895847155,
+          "auroc": 0.9995882154769418,
+          "brier_delta_vs_same_nominal": 0.0004959360959202095,
+          "adaptation": {
+            "intercept": 0.49026018589595755,
+            "brier": 0.002089795695278367,
+            "log_loss": 0.007693202039057572,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 7.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 12.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 68,
+            "true_flags": 37
+          }
+        },
+        "anchor": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 63,
+          "nominally_below_false_flags": 121,
+          "flags_already_above_in_truth": 61,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 15.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0021145808975440057,
+          "log_loss": 0.008328271004089572,
+          "average_precision": 0.9848916342927226,
+          "mean_probability": 0.01661523558713888,
+          "auroc": 0.9995145314617239,
+          "brier_delta_vs_same_nominal": 0.0008455594542012888,
+          "adaptation": {
+            "intercept": 0.38891631868045995,
+            "brier": 0.0018876278363833497,
+            "log_loss": 0.00799053134342861,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 16.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 16.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 146,
+            "true_flags": 64
+          }
+        },
+        "pool_fourier": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 201,
+          "flags_already_above_in_truth": 64,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 21.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 22.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.002844139646044322,
+          "log_loss": 0.011619671021768366,
+          "average_precision": 0.9819541468798428,
+          "mean_probability": 0.015503090146467714,
+          "auroc": 0.9993692961090076,
+          "brier_delta_vs_same_nominal": 0.0003687708013020126,
+          "adaptation": {
+            "intercept": 0.18354330600075977,
+            "brier": 0.0026310729670159733,
+            "log_loss": 0.011269654545410396,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 22.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 10.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 256,
+            "true_flags": 64
+          }
+        },
+        "pool_hqcnn": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 60,
+          "nominally_below_false_flags": 221,
+          "flags_already_above_in_truth": 64,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 20.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 11.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.0031257754249006953,
+          "log_loss": 0.01263027789937667,
+          "average_precision": 0.9804618786713494,
+          "mean_probability": 0.015394921567210756,
+          "auroc": 0.9992379587060987,
+          "brier_delta_vs_same_nominal": 0.00039767235147319035,
+          "adaptation": {
+            "intercept": 0.1781840637620682,
+            "brier": 0.0028833431709234646,
+            "log_loss": 0.012276021849197953,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 21.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 11.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 264,
+            "true_flags": 63
+          }
+        },
+        "pool_no_cnot": {
+          "issues": 39955,
+          "available": 39955,
+          "positives": 717,
+          "scored_positives": 717,
+          "observed_below": 39316,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 54,
+          "nominally_below_false_flags": 186,
+          "flags_already_above_in_truth": 64,
+          "onsets": [
+            {
+              "utc": "2024-05-04T21:30:00+00:00",
+              "lead_hours": 15.5,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-05-23T08:45:00+00:00",
+              "lead_hours": 23.75,
+              "eligible": 24,
+              "available": 24
+            },
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 7.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.002406011264635027,
+          "log_loss": 0.01038316897902079,
+          "average_precision": 0.982105606219814,
+          "mean_probability": 0.015741493275637924,
+          "auroc": 0.9990021556395497,
+          "brier_delta_vs_same_nominal": 0.000279101577969195,
+          "adaptation": {
+            "intercept": 0.28375624384186116,
+            "brier": 0.002167846782593354,
+            "log_loss": 0.009956546198863934,
+            "onsets": [
+              {
+                "utc": "2024-05-04T21:30:00+00:00",
+                "lead_hours": 16.5,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-05-23T08:45:00+00:00",
+                "lead_hours": 23.75,
+                "eligible": 24,
+                "available": 24
+              },
+              {
+                "utc": "2024-06-23T05:45:00+00:00",
+                "lead_hours": 9.75,
+                "eligible": 24,
+                "available": 24
+              }
+            ],
+            "false_flags": 220,
+            "true_flags": 56
+          }
+        }
+      },
+      "event": {
+        "stage_logit": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 6,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 3,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 5.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.06351116437265429,
+          "log_loss": 0.23305717833413248,
+          "average_precision": 0.9997786011875522,
+          "mean_probability": 0.7634460471959098,
+          "auroc": 0.9988179669030733,
+          "brier_delta_vs_same_nominal": 0.0073682849287111385
+        },
+        "anchor": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 17,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 3,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 16.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.041499504832069434,
+          "log_loss": 0.18954677119986835,
+          "average_precision": 0.9982857942840077,
+          "mean_probability": 0.7847578074803566,
+          "auroc": 0.9897228789072761,
+          "brier_delta_vs_same_nominal": 0.002478899737636299
+        },
+        "pool_fourier": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 10,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 3,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 10.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.08514111820482406,
+          "log_loss": 0.36675802567634835,
+          "average_precision": 0.9980721457463603,
+          "mean_probability": 0.6237865510393463,
+          "auroc": 0.9884423430522722,
+          "brier_delta_vs_same_nominal": 0.0018334866132754535
+        },
+        "pool_hqcnn": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 9,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 3,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 11.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.09461708454352087,
+          "log_loss": 0.39341131593743583,
+          "average_precision": 0.9975864585683614,
+          "mean_probability": 0.6076892922106991,
+          "auroc": 0.9854215918045706,
+          "brier_delta_vs_same_nominal": 0.0019045955475992804
+        },
+        "pool_no_cnot": {
+          "issues": 336,
+          "available": 336,
+          "positives": 282,
+          "scored_positives": 282,
+          "observed_below": 78,
+          "below_unavailable": 0,
+          "nominally_below_true_flags": 8,
+          "nominally_below_false_flags": 0,
+          "flags_already_above_in_truth": 3,
+          "onsets": [
+            {
+              "utc": "2024-06-23T05:45:00+00:00",
+              "lead_hours": 7.75,
+              "eligible": 24,
+              "available": 24
+            }
+          ],
+          "brier": 0.08659682693335076,
+          "log_loss": 0.39351300774050707,
+          "average_precision": 0.9975008004484688,
+          "mean_probability": 0.6375848190829084,
+          "auroc": 0.9848305752561072,
+          "brier_delta_vs_same_nominal": 0.0018867100299734402
+        }
+      }
+    }
+  },
+  "budget_sensitivity": {
+    "0.01": {
+      "stage_logit": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 26,
+        "nominally_below_false_flags": 48,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 4.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 8.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 5.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.002089835584844926,
+        "log_loss": 0.007693311403752404,
+        "average_precision": 0.9841554986099934,
+        "mean_probability": 0.01575233450451935,
+        "auroc": 0.9995882154769418
+      },
+      "anchor": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 53,
+        "nominally_below_false_flags": 77,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 10.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 22.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 13.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.0012690214433427169,
+        "log_loss": 0.005999542293765891,
+        "average_precision": 0.9871068138591768,
+        "mean_probability": 0.018034894947168836,
+        "auroc": 0.9995265988631549
+      },
+      "pool_fourier": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 53,
+        "nominally_below_false_flags": 105,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 16.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 22.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 10.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.0024753688447423094,
+        "log_loss": 0.011080701992516588,
+        "average_precision": 0.9838064402244001,
+        "mean_probability": 0.016681063615338523,
+        "auroc": 0.9993995445879997
+      },
+      "pool_hqcnn": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 54,
+        "nominally_below_false_flags": 115,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 16.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 23.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 6.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.002728103073427505,
+        "log_loss": 0.012062713161718,
+        "average_precision": 0.9831983304321833,
+        "mean_probability": 0.016632147043823726,
+        "auroc": 0.9992624844998761
+      },
+      "pool_no_cnot": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 51,
+        "nominally_below_false_flags": 114,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 14.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 22.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 6.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.002126909686665832,
+        "log_loss": 0.00989411732852815,
+        "average_precision": 0.9817125648968994,
+        "mean_probability": 0.01692655631784513,
+        "auroc": 0.9989760303374828
+      }
+    },
+    "0.02": {
+      "stage_logit": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 37,
+        "nominally_below_false_flags": 68,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 7.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 12.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 9.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.002089835584844926,
+        "log_loss": 0.007693311403752404,
+        "average_precision": 0.9841554986099934,
+        "mean_probability": 0.01575233450451935,
+        "auroc": 0.9995882154769418
+      },
+      "anchor": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 63,
+        "nominally_below_false_flags": 171,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 15.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 23.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 16.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.0012690214433427169,
+        "log_loss": 0.005999542293765891,
+        "average_precision": 0.9871068138591768,
+        "mean_probability": 0.018034894947168836,
+        "auroc": 0.9995265988631549
+      },
+      "pool_fourier": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 63,
+        "nominally_below_false_flags": 244,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 22.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 22.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 10.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.0024753688447423094,
+        "log_loss": 0.011080701992516588,
+        "average_precision": 0.9838064402244001,
+        "mean_probability": 0.016681063615338523,
+        "auroc": 0.9993995445879997
+      },
+      "pool_hqcnn": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 64,
+        "nominally_below_false_flags": 266,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 21.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 23.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 11.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.002728103073427505,
+        "log_loss": 0.012062713161718,
+        "average_precision": 0.9831983304321833,
+        "mean_probability": 0.016632147043823726,
+        "auroc": 0.9992624844998761
+      },
+      "pool_no_cnot": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 57,
+        "nominally_below_false_flags": 221,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 16.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 23.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 10.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.002126909686665832,
+        "log_loss": 0.00989411732852815,
+        "average_precision": 0.9817125648968994,
+        "mean_probability": 0.01692655631784513,
+        "auroc": 0.9989760303374828
+      }
+    },
+    "0.05": {
+      "stage_logit": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 64,
+        "nominally_below_false_flags": 319,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 16.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 23.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 16.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.002089835584844926,
+        "log_loss": 0.007693311403752404,
+        "average_precision": 0.9841554986099934,
+        "mean_probability": 0.01575233450451935,
+        "auroc": 0.9995882154769418
+      },
+      "anchor": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 72,
+        "nominally_below_false_flags": 533,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 23.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 23.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 17.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.0012690214433427169,
+        "log_loss": 0.005999542293765891,
+        "average_precision": 0.9871068138591768,
+        "mean_probability": 0.018034894947168836,
+        "auroc": 0.9995265988631549
+      },
+      "pool_fourier": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 68,
+        "nominally_below_false_flags": 532,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 23.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 23.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 13.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.0024753688447423094,
+        "log_loss": 0.011080701992516588,
+        "average_precision": 0.9838064402244001,
+        "mean_probability": 0.016681063615338523,
+        "auroc": 0.9993995445879997
+      },
+      "pool_hqcnn": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 70,
+        "nominally_below_false_flags": 606,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 23.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 23.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 15.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.002728103073427505,
+        "log_loss": 0.012062713161718,
+        "average_precision": 0.9831983304321833,
+        "mean_probability": 0.016632147043823726,
+        "auroc": 0.9992624844998761
+      },
+      "pool_no_cnot": {
+        "issues": 39955,
+        "available": 39955,
+        "positives": 717,
+        "scored_positives": 717,
+        "observed_below": 39316,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 69,
+        "nominally_below_false_flags": 500,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-05-04T21:30:00+00:00",
+            "lead_hours": 23.5,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-05-23T08:45:00+00:00",
+            "lead_hours": 23.75,
+            "eligible": 24,
+            "available": 24
+          },
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 16.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.002126909686665832,
+        "log_loss": 0.00989411732852815,
+        "average_precision": 0.9817125648968994,
+        "mean_probability": 0.01692655631784513,
+        "auroc": 0.9989760303374828
+      }
+    }
+  },
+  "shot_sensitivity": {
+    "128_127": {
+      "issues": 336,
+      "available": 336,
+      "positives": 282,
+      "scored_positives": 282,
+      "observed_below": 78,
+      "below_unavailable": 0,
+      "nominally_below_true_flags": 12,
+      "nominally_below_false_flags": 0,
+      "flags_already_above_in_truth": 0,
+      "onsets": [
+        {
+          "utc": "2024-06-23T05:45:00+00:00",
+          "lead_hours": 11.75,
+          "eligible": 24,
+          "available": 24
+        }
+      ],
+      "brier": 0.09341149610665073,
+      "log_loss": 0.38548560707931884,
+      "average_precision": 0.9974370726198598,
+      "mean_probability": 0.6086324835632952,
+      "auroc": 0.9845022327291831,
+      "brier_delta_vs_same_nominal": 0.0006990071107291357,
+      "shots": 128,
+      "seed": 127,
+      "mean_abs_probability_shift": 0.014579764827462342
+    },
+    "128_271": {
+      "issues": 336,
+      "available": 336,
+      "positives": 282,
+      "scored_positives": 282,
+      "observed_below": 78,
+      "below_unavailable": 0,
+      "nominally_below_true_flags": 12,
+      "nominally_below_false_flags": 0,
+      "flags_already_above_in_truth": 0,
+      "onsets": [
+        {
+          "utc": "2024-06-23T05:45:00+00:00",
+          "lead_hours": 11.75,
+          "eligible": 24,
+          "available": 24
+        }
+      ],
+      "brier": 0.09262924741510126,
+      "log_loss": 0.3844615490034655,
+      "average_precision": 0.9973565274100178,
+      "mean_probability": 0.6100522571159894,
+      "auroc": 0.9841082216968742,
+      "brier_delta_vs_same_nominal": -8.324158082033406e-05,
+      "shots": 128,
+      "seed": 271,
+      "mean_abs_probability_shift": 0.015748195688117368
+    },
+    "128_419": {
+      "issues": 336,
+      "available": 336,
+      "positives": 282,
+      "scored_positives": 282,
+      "observed_below": 78,
+      "below_unavailable": 0,
+      "nominally_below_true_flags": 12,
+      "nominally_below_false_flags": 0,
+      "flags_already_above_in_truth": 0,
+      "onsets": [
+        {
+          "utc": "2024-06-23T05:45:00+00:00",
+          "lead_hours": 11.75,
+          "eligible": 24,
+          "available": 24
+        }
+      ],
+      "brier": 0.09369040942207145,
+      "log_loss": 0.3857948695744409,
+      "average_precision": 0.997469457524123,
+      "mean_probability": 0.6075650649077238,
+      "auroc": 0.9847649067507224,
+      "brier_delta_vs_same_nominal": 0.0009779204261498586,
+      "shots": 128,
+      "seed": 419,
+      "mean_abs_probability_shift": 0.015055032057447178
+    },
+    "512_127": {
+      "issues": 336,
+      "available": 336,
+      "positives": 282,
+      "scored_positives": 282,
+      "observed_below": 78,
+      "below_unavailable": 0,
+      "nominally_below_true_flags": 12,
+      "nominally_below_false_flags": 0,
+      "flags_already_above_in_truth": 0,
+      "onsets": [
+        {
+          "utc": "2024-06-23T05:45:00+00:00",
+          "lead_hours": 11.75,
+          "eligible": 24,
+          "available": 24
+        }
+      ],
+      "brier": 0.0927547941720784,
+      "log_loss": 0.38322202590695265,
+      "average_precision": 0.9975926317834983,
+      "mean_probability": 0.6089793575583752,
+      "auroc": 0.9854215918045706,
+      "brier_delta_vs_same_nominal": 4.230517615680385e-05,
+      "shots": 512,
+      "seed": 127,
+      "mean_abs_probability_shift": 0.008139231729390548
+    },
+    "512_271": {
+      "issues": 336,
+      "available": 336,
+      "positives": 282,
+      "scored_positives": 282,
+      "observed_below": 78,
+      "below_unavailable": 0,
+      "nominally_below_true_flags": 12,
+      "nominally_below_false_flags": 0,
+      "flags_already_above_in_truth": 0,
+      "onsets": [
+        {
+          "utc": "2024-06-23T05:45:00+00:00",
+          "lead_hours": 11.75,
+          "eligible": 24,
+          "available": 24
+        }
+      ],
+      "brier": 0.09307284939267299,
+      "log_loss": 0.38440793391200867,
+      "average_precision": 0.9974903995933082,
+      "mean_probability": 0.6092459557158137,
+      "auroc": 0.984896243761492,
+      "brier_delta_vs_same_nominal": 0.00036036039675139964,
+      "shots": 512,
+      "seed": 271,
+      "mean_abs_probability_shift": 0.007614915430280068
+    },
+    "512_419": {
+      "issues": 336,
+      "available": 336,
+      "positives": 282,
+      "scored_positives": 282,
+      "observed_below": 78,
+      "below_unavailable": 0,
+      "nominally_below_true_flags": 12,
+      "nominally_below_false_flags": 0,
+      "flags_already_above_in_truth": 0,
+      "onsets": [
+        {
+          "utc": "2024-06-23T05:45:00+00:00",
+          "lead_hours": 11.75,
+          "eligible": 24,
+          "available": 24
+        }
+      ],
+      "brier": 0.09257924040533581,
+      "log_loss": 0.38390480484254336,
+      "average_precision": 0.9975132170679235,
+      "mean_probability": 0.6097964020591858,
+      "auroc": 0.9849619122668769,
+      "brier_delta_vs_same_nominal": -0.0001332485905857772,
+      "shots": 512,
+      "seed": 419,
+      "mean_abs_probability_shift": 0.008175348493476375
+    }
+  },
+  "map_seed_event": {
+    "pool_fourier": {
+      "11": {
+        "issues": 336,
+        "available": 336,
+        "positives": 282,
+        "scored_positives": 282,
+        "observed_below": 78,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 12,
+        "nominally_below_false_flags": 0,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 11.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.07440758319840432,
+        "log_loss": 0.32937854319942095,
+        "average_precision": 0.9979252426873766,
+        "mean_probability": 0.6464597466669643,
+        "auroc": 0.9875229839768848
+      },
+      "23": {
+        "issues": 336,
+        "available": 336,
+        "positives": 282,
+        "scored_positives": 282,
+        "observed_below": 78,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 11,
+        "nominally_below_false_flags": 0,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 10.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.08646695248863498,
+        "log_loss": 0.3709219337780685,
+        "average_precision": 0.9979469285483471,
+        "mean_probability": 0.6183160116472967,
+        "auroc": 0.9876543209876543
+      },
+      "37": {
+        "issues": 336,
+        "available": 336,
+        "positives": 282,
+        "scored_positives": 282,
+        "observed_below": 78,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 11,
+        "nominally_below_false_flags": 0,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 10.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.09188538477744292,
+        "log_loss": 0.37778750050347104,
+        "average_precision": 0.99806754432892,
+        "mean_probability": 0.6118775102439864,
+        "auroc": 0.9885736800630418
+      }
+    },
+    "pool_hqcnn": {
+      "11": {
+        "issues": 336,
+        "available": 336,
+        "positives": 282,
+        "scored_positives": 282,
+        "observed_below": 78,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 12,
+        "nominally_below_false_flags": 0,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 11.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.09965336997069366,
+        "log_loss": 0.408540248273673,
+        "average_precision": 0.9977347832275862,
+        "mean_probability": 0.5920948439565927,
+        "auroc": 0.9862096138691884
+      },
+      "23": {
+        "issues": 336,
+        "available": 336,
+        "positives": 282,
+        "scored_positives": 282,
+        "observed_below": 78,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 12,
+        "nominally_below_false_flags": 0,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 11.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.09638561078599188,
+        "log_loss": 0.3968392588333019,
+        "average_precision": 0.9973933811978851,
+        "mean_probability": 0.6048940557123791,
+        "auroc": 0.984502232729183
+      },
+      "37": {
+        "issues": 336,
+        "available": 336,
+        "positives": 282,
+        "scored_positives": 282,
+        "observed_below": 78,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 12,
+        "nominally_below_false_flags": 0,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 11.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.0857053282269508,
+        "log_loss": 0.3541870880354666,
+        "average_precision": 0.9974891973577723,
+        "mean_probability": 0.6318773922248498,
+        "auroc": 0.9849619122668768
+      }
+    },
+    "pool_no_cnot": {
+      "11": {
+        "issues": 336,
+        "available": 336,
+        "positives": 282,
+        "scored_positives": 282,
+        "observed_below": 78,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 10,
+        "nominally_below_false_flags": 0,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 10.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.08718648403007012,
+        "log_loss": 0.391396093512017,
+        "average_precision": 0.9972982409106874,
+        "mean_probability": 0.6311641553604203,
+        "auroc": 0.9836485421591805
+      },
+      "23": {
+        "issues": 336,
+        "available": 336,
+        "positives": 282,
+        "scored_positives": 282,
+        "observed_below": 78,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 10,
+        "nominally_below_false_flags": 0,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 10.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.08234825962314044,
+        "log_loss": 0.3760417963050472,
+        "average_precision": 0.9975776839693364,
+        "mean_probability": 0.6465720743691844,
+        "auroc": 0.9853559232991855
+      },
+      "37": {
+        "issues": 336,
+        "available": 336,
+        "positives": 282,
+        "scored_positives": 282,
+        "observed_below": 78,
+        "below_unavailable": 0,
+        "nominally_below_true_flags": 10,
+        "nominally_below_false_flags": 0,
+        "flags_already_above_in_truth": 0,
+        "onsets": [
+          {
+            "utc": "2024-06-23T05:45:00+00:00",
+            "lead_hours": 10.75,
+            "eligible": 24,
+            "available": 24
+          }
+        ],
+        "brier": 0.08488650128793752,
+        "log_loss": 0.3841523700772596,
+        "average_precision": 0.9973640987257024,
+        "mean_probability": 0.6390931259491716,
+        "auroc": 0.9840425531914895
+      }
+    }
+  }
+}

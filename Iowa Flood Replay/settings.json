@@ -1,0 +1,27 @@
+{
+  "prototype": "../Fort Dodge HQCNN",
+  "event": {"start_utc": "2024-06-20", "end_utc_exclusive": "2024-07-04", "source": "https://www.weather.gov/dmx/202406-HeavyRainfall-RecordRiverFlooding"},
+  "stages_ft": {"action": 9.0, "minor": 10.5, "moderate": 16.0, "major": 17.0},
+  "scenarios": {
+    "nominal": {},
+    "delay_1h": {"lag_hours": 1},
+    "delay_3h": {"lag_hours": 3},
+    "dropout_8h": {"outage_hours": 8, "hourly_start_probability": 0.012},
+    "noise_015ft": {"noise_sd_ft": 0.15},
+    "bias_plus_025ft": {"bias_ft": 0.25},
+    "bias_minus_025ft": {"bias_ft": -0.25}
+  },
+  "scenario_seeds": [127, 271, 419],
+  "shots_per_basis": [128, 512],
+  "max_latest_age_hours": 6,
+  "max_archive_fill_hours": 12,
+  "event_lookback_hours": 24,
+  "review_budget": [0.01, 0.02, 0.05],
+  "primary_review_budget": 0.02,
+  "adapt_intercept_bounds": [-4.0, 4.0],
+  "timing_repeats": 3,
+  "timing_issues": 96,
+  "timing_warmups": 6,
+  "threads": 2,
+  "float_absolute_tolerance": 1e-12
+}

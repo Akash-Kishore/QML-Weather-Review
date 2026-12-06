@@ -1,0 +1,293 @@
+{
+  "partitions": {
+    "train": {
+      "issues": 70857,
+      "positives": 1140
+    },
+    "select": {
+      "issues": 7786,
+      "positives": 932
+    },
+    "calibrate": {
+      "issues": 14831,
+      "positives": 538
+    }
+  },
+  "models": {
+    "stage_logit": {
+      "selected": 1.0,
+      "grid": [
+        {
+          "option": 0.01,
+          "selection_brier": 0.02527285451387137
+        },
+        {
+          "option": 0.1,
+          "selection_brier": 0.022425324400152987
+        },
+        {
+          "option": 1.0,
+          "selection_brier": 0.02210561824141082
+        }
+      ],
+      "calibration": [
+        1.010527831468551,
+        -0.4474428901339913
+      ]
+    },
+    "anchor": {
+      "selected": 15,
+      "grid": [
+        {
+          "option": 7,
+          "selection_brier": 0.01696991748276163
+        },
+        {
+          "option": 15,
+          "selection_brier": 0.016918401555682066
+        },
+        {
+          "option": 31,
+          "selection_brier": 0.017298080911727968
+        }
+      ],
+      "calibration": [
+        0.745713191019371,
+        0.2828986941708305
+      ]
+    },
+    "raw": {
+      "selected": 1.0,
+      "grid": [
+        {
+          "option": 0.01,
+          "selection_brier": 0.07881567305290803
+        },
+        {
+          "option": 0.1,
+          "selection_brier": 0.0729789559599446
+        },
+        {
+          "option": 1.0,
+          "selection_brier": 0.06364520047021613
+        }
+      ],
+      "calibration": [
+        0.8505838515406705,
+        0.4309947797790917
+      ]
+    },
+    "fourier_11": {
+      "selected": 1.0,
+      "grid": [
+        {
+          "option": 0.01,
+          "selection_brier": 0.06999584037489656
+        },
+        {
+          "option": 0.1,
+          "selection_brier": 0.06533326406288298
+        },
+        {
+          "option": 1.0,
+          "selection_brier": 0.05834141071730235
+        }
+      ],
+      "calibration": [
+        0.8795644600428968,
+        0.5925163008304637
+      ]
+    },
+    "fourier_23": {
+      "selected": 1.0,
+      "grid": [
+        {
+          "option": 0.01,
+          "selection_brier": 0.07409593587480313
+        },
+        {
+          "option": 0.1,
+          "selection_brier": 0.06959016064593442
+        },
+        {
+          "option": 1.0,
+          "selection_brier": 0.0641516546305495
+        }
+      ],
+      "calibration": [
+        0.7820728700758894,
+        0.3522582126718153
+      ]
+    },
+    "fourier_37": {
+      "selected": 1.0,
+      "grid": [
+        {
+          "option": 0.01,
+          "selection_brier": 0.07763814795046589
+        },
+        {
+          "option": 0.1,
+          "selection_brier": 0.07221468282287996
+        },
+        {
+          "option": 1.0,
+          "selection_brier": 0.0662309905289219
+        }
+      ],
+      "calibration": [
+        0.7228770942200021,
+        0.3222143195036558
+      ]
+    },
+    "hqcnn_11": {
+      "selected": 1.0,
+      "grid": [
+        {
+          "option": 0.01,
+          "selection_brier": 0.07838164541188528
+        },
+        {
+          "option": 0.1,
+          "selection_brier": 0.07598430682768043
+        },
+        {
+          "option": 1.0,
+          "selection_brier": 0.06963917978707357
+        }
+      ],
+      "calibration": [
+        0.7321885852630741,
+        0.16467856828928495
+      ]
+    },
+    "hqcnn_23": {
+      "selected": 1.0,
+      "grid": [
+        {
+          "option": 0.01,
+          "selection_brier": 0.07675068712076281
+        },
+        {
+          "option": 0.1,
+          "selection_brier": 0.07613490207928746
+        },
+        {
+          "option": 1.0,
+          "selection_brier": 0.07149386960027214
+        }
+      ],
+      "calibration": [
+        0.7398221419577695,
+        0.3496935841142394
+      ]
+    },
+    "hqcnn_37": {
+      "selected": 1.0,
+      "grid": [
+        {
+          "option": 0.01,
+          "selection_brier": 0.06986313651445787
+        },
+        {
+          "option": 0.1,
+          "selection_brier": 0.06790963552522618
+        },
+        {
+          "option": 1.0,
+          "selection_brier": 0.06584841495362552
+        }
+      ],
+      "calibration": [
+        0.7156165252189957,
+        0.4163211988929247
+      ]
+    },
+    "no_cnot_11": {
+      "selected": 1.0,
+      "grid": [
+        {
+          "option": 0.01,
+          "selection_brier": 0.0638112177173333
+        },
+        {
+          "option": 0.1,
+          "selection_brier": 0.05762482919350257
+        },
+        {
+          "option": 1.0,
+          "selection_brier": 0.0516112562838792
+        }
+      ],
+      "calibration": [
+        0.7416865298140635,
+        0.3931087364446541
+      ]
+    },
+    "no_cnot_23": {
+      "selected": 1.0,
+      "grid": [
+        {
+          "option": 0.01,
+          "selection_brier": 0.06039141163323564
+        },
+        {
+          "option": 0.1,
+          "selection_brier": 0.05477035262859239
+        },
+        {
+          "option": 1.0,
+          "selection_brier": 0.049750977448761696
+        }
+      ],
+      "calibration": [
+        0.787841528550877,
+        0.4264422060014531
+      ]
+    },
+    "no_cnot_37": {
+      "selected": 1.0,
+      "grid": [
+        {
+          "option": 0.01,
+          "selection_brier": 0.0631652015014398
+        },
+        {
+          "option": 0.1,
+          "selection_brier": 0.05757408593892672
+        },
+        {
+          "option": 1.0,
+          "selection_brier": 0.051454050180070494
+        }
+      ],
+      "calibration": [
+        0.7645686296227792,
+        0.4083178096476401
+      ]
+    }
+  },
+  "alert_cutoffs": {
+    "stage_logit": 0.16581853199038,
+    "anchor": 0.04116368994637149,
+    "pool_raw": 0.1801790544293055,
+    "pool_fourier": 0.1671529239680294,
+    "pool_hqcnn": 0.16477493092709516
+  },
+  "calibration_below_count": 14380,
+  "calibration_flags": {
+    "stage_logit": 287,
+    "anchor": 287,
+    "pool_raw": 287,
+    "pool_fourier": 287,
+    "pool_hqcnn": 287
+  },
+  "circuit_check": {
+    "dense_cases": 5,
+    "amplitude_max_error": 3.510833468576701e-16,
+    "expectation_max_error": 5.551115123125783e-16,
+    "norm_max_error": 1.1102230246251565e-15,
+    "gradient_max_error": 2.9460451439478064e-11,
+    "matched_parameters": 25
+  }
+}

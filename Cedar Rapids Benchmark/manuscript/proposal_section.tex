@@ -1,0 +1,27 @@
+\section{Follow-up pilot of the proposed GRU architecture}
+\label{sec:proposal}
+
+The compact feature-map comparison above uses four hand-built predictors. We separately implemented the earlier proposal's stage-only GRU at Cedar Rapids to see whether its recurrent encoder and probabilistic output change the comparison. We supplied all 73 hourly readings from \(t-72\,\mathrm{h}\) through \(t\) to a single unidirectional 32-unit GRU. Four UTC calendar terms were appended once to its final hidden state, followed by a 32-unit tanh layer, layer normalization, and dropout with probability 0.1 during training. The same 24-hour target, 95\% outcome rule and calendar partitions gave \PilotFit{} training, \PilotSelect{} selection, \PilotCal{} calibration and \PilotN{} test issues once complete hourly histories were required.
+
+The full-width reference C1 fits an affine \(32\to3\) Student-\(t\) head. C3 fits a direct head after a learned four-feature tanh bottleneck. C4 expands \(\tanh(Au)\) through a fixed orthonormal \(8\times4\) matrix and uses an \(8\to3\) head. The fixed expansion uses QR seed 27182. The quantum arm uses the same bottleneck and eight exact circuit readouts described above, followed by the same form of head. The nonlinear capacity control instead maps \(4\to8\to8\) with a tanh hidden layer. In each head, scale is \(\operatorname{softplus}(a_\sigma)+10^{-4}\) and degrees of freedom are \(2.1+\operatorname{softplus}(a_\nu)\). Input and target scaling were learned on training data. Each arm used three paired seeds, AdamW at 0.003 with weight decay \(10^{-4}\), 128 issues per update and gradient norm clipping at one. We selected among checkpoints at 200, 400 and 600 updates by 2018--2019 negative log likelihood (NLL). The 2020 partition fitted a single positive multiplier for each frozen forecast's scale. We evaluated densities after returning to the original gage-height scale, including the target-scaling Jacobian. A difference greater than \(+0.10\) nats for uncalibrated C3 versus C1 on validation stopped Candidate A. We chose this engineering rule for the pilot and did not treat it as an operational non-inferiority margin.
+
+The adapter pilot starts from the same frozen encoders and 99-value C1 heads. With a seed-31415 fixed orthonormal \(99\times8\) basis, B4 and B8 fit four and eight linear coefficients. BQ fits four \(R_y\) angles in a four-qubit circuit with one block of the same CNOT pattern and eight exact \(X/Z\) readouts. The generator supplies one set of coefficients per adapter update. We used 250 Adam steps at 0.02 per candidate and the same batches for the classical controls. B0 keeps the base head. We selected the adapter scale from three multiples (0.01, 0.03, 0.10) of the head's root mean square by validation NLL. We verified that the materialized 99-value head gives the same outputs as the generated head. The deployed predictor uses the frozen classical encoder and materialized head.
+
+\begin{table}[!htbp]
+\centering
+\caption{Cedar Rapids GRU pilot on \PilotN{} common hourly test issues, averaged over three fits. Lower NLL and MAE are better. Parameter counts are total fitted values for the main GRU arms and additional fitted values for the frozen-head adapter arms.}
+\label{tab:pilot}
+\small
+\setlength{\tabcolsep}{3.8pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Model & Parameters & Mean NLL & MAE (ft) & Coverage (\%) & Width (ft) \\
+\midrule
+\PilotRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\PilotFindings
+
+The frozen-head pilot's paired BQ-minus-B8 NLL difference was \PilotBQ{} nats (14-day block interval \PilotBQInterval{}). Compared with unadapted B0, BQ changed mean NLL by \PilotBQZero{} nats (\PilotBQZeroInterval{}). Table~\ref{tab:pilot} reports both comparisons on the same issue set. We interpret the adapter runs as tests of the training-only mechanism on continuous forecasts. They use the same retrospective test years already analyzed elsewhere in this study. A follow-up designed to support formal non-inferiority, real-time warning or hardware claims requires independent evaluation and a decision-specific margin.

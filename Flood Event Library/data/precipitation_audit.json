@@ -1,0 +1,244 @@
+{
+  "checked_sources": [
+    {
+      "kind": "official_event_report",
+      "source_path": "data/raw/reports/cedar_2016.html.gz",
+      "source_url": "https://www.weather.gov/dvn/summary_09272016",
+      "original_receipt_utc": null,
+      "report_id": "cedar_2016"
+    },
+    {
+      "kind": "official_event_report",
+      "source_path": "data/raw/reports/cedar_2019.html.gz",
+      "source_url": "https://www.weather.gov/dvn/summary_lateMay-earlyJuneFlooding",
+      "original_receipt_utc": null,
+      "report_id": "cedar_2019"
+    },
+    {
+      "kind": "official_event_report",
+      "source_path": "data/raw/reports/little_sioux_2024.html.gz",
+      "source_url": "https://pubs.usgs.gov/publication/ofr20261066/full",
+      "original_receipt_utc": null,
+      "report_id": "little_sioux_2024"
+    },
+    {
+      "kind": "official_event_report",
+      "source_path": "data/raw/reports/des_moines_2024.html.gz",
+      "source_url": "https://www.weather.gov/dmx/202406-HeavyRainfall-RecordRiverFlooding",
+      "original_receipt_utc": null,
+      "report_id": "des_moines_2024"
+    },
+    {
+      "kind": "HRRR_forecast_APCP",
+      "source_path": "data/raw/weather/20240622-hrrr-apcp.grib2.gz",
+      "source_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240622/conus/hrrr.t00z.wrfsfcf06.grib2",
+      "original_receipt_utc": null,
+      "initialization_utc": "2024-06-22T00:00:00+00:00",
+      "valid_end_utc": "2024-06-22T06:00:00+00:00",
+      "grid_columns_rows": [
+        1799,
+        1059
+      ],
+      "gages_inside_hrrr_grid": {
+        "CRRI4": {
+          "nwps_coordinates": [
+            42.4822222222222,
+            -95.7925
+          ],
+          "nearest_column_row": [
+            946,
+            677
+          ]
+        },
+        "FODI4": {
+          "nwps_coordinates": [
+            42.5083333,
+            -94.2033333
+          ],
+          "nearest_column_row": [
+            989,
+            679
+          ]
+        },
+        "DEWI4": {
+          "nwps_coordinates": [
+            41.766944444444,
+            -90.534722222222
+          ],
+          "nearest_column_row": [
+            1092,
+            658
+          ]
+        }
+      }
+    },
+    {
+      "kind": "Stage_IV_retrospective_QPE",
+      "source_path": "data/raw/weather/20240622-stageiv.tar.gz",
+      "source_url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2024/06/22/ncep_stage_iv_source_files_20240622.tar",
+      "original_receipt_utc": null,
+      "accumulation_start_utc": "2024-06-21T12:00:00+00:00",
+      "accumulation_end_utc": "2024-06-22T12:00:00+00:00",
+      "conus_member": "ncep_stage_iv_source_files_20240622/conus_20240622_24h.grb2",
+      "sample_sites": [
+        "CRRI4",
+        "FODI4",
+        "DEWI4"
+      ]
+    },
+    {
+      "kind": "HRRR_forecast_APCP",
+      "source_path": "data/raw/weather/20190528-hrrr-apcp.grib2.gz",
+      "source_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20190528/conus/hrrr.t00z.wrfsfcf06.grib2",
+      "original_receipt_utc": null,
+      "initialization_utc": "2019-05-28T00:00:00+00:00",
+      "valid_end_utc": "2019-05-28T06:00:00+00:00",
+      "grid_columns_rows": [
+        1799,
+        1059
+      ],
+      "gages_inside_hrrr_grid": {
+        "CIDI4": {
+          "nwps_coordinates": [
+            41.971944444444,
+            -91.666944444444
+          ],
+          "nearest_column_row": [
+            1060,
+            663
+          ]
+        }
+      }
+    },
+    {
+      "kind": "Stage_IV_retrospective_QPE",
+      "source_path": "data/raw/weather/20190528-stageiv.tar.gz",
+      "source_url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2019/05/28/ncep_stage_iv_source_files_20190528.tar",
+      "original_receipt_utc": null,
+      "accumulation_start_utc": "2019-05-27T12:00:00+00:00",
+      "accumulation_end_utc": "2019-05-28T12:00:00+00:00",
+      "conus_member": "ncep_stage_iv_source_files_20190528/conus_20190528_24h.grb.gz",
+      "sample_sites": [
+        "CIDI4"
+      ]
+    },
+    {
+      "kind": "HRRR_forecast_APCP",
+      "source_path": "data/raw/weather/20190314-hrrr-apcp.grib2.gz",
+      "source_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20190314/conus/hrrr.t00z.wrfsfcf06.grib2",
+      "original_receipt_utc": null,
+      "initialization_utc": "2019-03-14T00:00:00+00:00",
+      "valid_end_utc": "2019-03-14T06:00:00+00:00",
+      "grid_columns_rows": [
+        1799,
+        1059
+      ],
+      "gages_inside_hrrr_grid": {
+        "CRRI4": {
+          "nwps_coordinates": [
+            42.4822222222222,
+            -95.7925
+          ],
+          "nearest_column_row": [
+            946,
+            677
+          ]
+        }
+      }
+    },
+    {
+      "kind": "Stage_IV_retrospective_QPE",
+      "source_path": "data/raw/weather/20190314-stageiv.tar.gz",
+      "source_url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2019/03/14/ncep_stage_iv_source_files_20190314.tar",
+      "original_receipt_utc": null,
+      "accumulation_start_utc": "2019-03-13T12:00:00+00:00",
+      "accumulation_end_utc": "2019-03-14T12:00:00+00:00",
+      "conus_member": "ncep_stage_iv_source_files_20190314/conus_20190314_24h.grb.gz",
+      "sample_sites": [
+        "CRRI4"
+      ]
+    },
+    {
+      "kind": "HRRR_forecast_APCP",
+      "source_path": "data/raw/weather/20160922-hrrr-apcp.grib2.gz",
+      "source_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20160922/conus/hrrr.t00z.wrfsfcf06.grib2",
+      "original_receipt_utc": null,
+      "initialization_utc": "2016-09-22T00:00:00+00:00",
+      "valid_end_utc": "2016-09-22T06:00:00+00:00",
+      "grid_columns_rows": [
+        1799,
+        1059
+      ],
+      "gages_inside_hrrr_grid": {
+        "CIDI4": {
+          "nwps_coordinates": [
+            41.971944444444,
+            -91.666944444444
+          ],
+          "nearest_column_row": [
+            1060,
+            663
+          ]
+        }
+      }
+    },
+    {
+      "kind": "Stage_IV_retrospective_QPE",
+      "source_path": "data/raw/weather/20160922-stageiv.tar.gz",
+      "source_url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2016/09/22/ncep_stage_iv_source_files_20160922.tar",
+      "original_receipt_utc": null,
+      "accumulation_start_utc": "2016-09-21T12:00:00+00:00",
+      "accumulation_end_utc": "2016-09-22T12:00:00+00:00",
+      "conus_member": "ncep_stage_iv_source_files_20160922/conus_20160922_24h.grb.gz",
+      "sample_sites": [
+        "CIDI4"
+      ]
+    },
+    {
+      "kind": "HRRR_forecast_APCP",
+      "source_path": "data/weather-supplement/weather/20240702-hrrr-apcp.grib2.gz",
+      "source_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240702/conus/hrrr.t00z.wrfsfcf06.grib2",
+      "original_receipt_utc": null,
+      "initialization_utc": "2024-07-02T00:00:00+00:00",
+      "valid_end_utc": "2024-07-02T06:00:00+00:00",
+      "grid_columns_rows": [
+        1799,
+        1059
+      ],
+      "gages_inside_hrrr_grid": {
+        "DEWI4": {
+          "nwps_coordinates": [
+            41.766944444444,
+            -90.534722222222
+          ],
+          "nearest_column_row": [
+            1092,
+            658
+          ]
+        }
+      }
+    },
+    {
+      "kind": "Stage_IV_retrospective_QPE",
+      "source_path": "data/weather-supplement/weather/20240702-stageiv.tar.gz",
+      "source_url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2024/07/02/ncep_stage_iv_source_files_20240702.tar",
+      "original_receipt_utc": null,
+      "accumulation_start_utc": "2024-07-01T12:00:00+00:00",
+      "accumulation_end_utc": "2024-07-02T12:00:00+00:00",
+      "conus_member": "ncep_stage_iv_source_files_20240702/conus_20240702_24h.grb2",
+      "sample_sites": [
+        "DEWI4"
+      ]
+    },
+    {
+      "kind": "official_event_report",
+      "source_path": "data/weather-supplement/reports/wapsipinicon_2024.html.gz",
+      "source_url": "https://www.weather.gov/dvn/summary_07022024",
+      "original_receipt_utc": null,
+      "report_id": "wapsipinicon_2024"
+    }
+  ],
+  "used_in_retrieval": false,
+  "used_as_issue_time_inputs": false,
+  "scope": "Archive point coverage and product clocks. No basin rainfall extraction or paired QPF/QPE residuals."
+}

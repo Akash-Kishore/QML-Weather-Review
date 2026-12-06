@@ -1,0 +1,6 @@
+{
+  "local_http_forecasts_verified": 46,
+  "abstentions_verified": 3,
+  "maximum_absolute_batch_vs_single_probability_difference": 4.440892098500626e-16,
+  "external_network_required": false
+}

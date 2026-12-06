@@ -1,0 +1,50 @@
+{
+  "chosen_at_cedar_rapids": {
+    "ridge": {
+      "model": "ridge",
+      "alpha": 0.01,
+      "validation_mae_ft": 0.22259336903523047
+    },
+    "hist_gradient_boosting": {
+      "model": "hist_gradient_boosting",
+      "max_leaf_nodes": 15,
+      "max_iter": 100,
+      "validation_mae_ft": 0.19810167147215654
+    },
+    "fourier": {
+      "model": "fourier",
+      "lr": 0.01,
+      "steps": 600,
+      "seed_validation_mae_ft": [
+        0.1831563699108462,
+        0.186452116329908
+      ],
+      "validation_mae_ft": 0.18480424312037708
+    },
+    "ideal_quantum": {
+      "model": "ideal_quantum",
+      "lr": 0.01,
+      "steps": 1200,
+      "seed_validation_mae_ft": [
+        0.214751979719581,
+        0.2133369911144753
+      ],
+      "validation_mae_ft": 0.21404448541702814
+    }
+  },
+  "iowa_city_local_fit_seconds": 47.8764342999998,
+  "feature_mean": [
+    12.886253624042427,
+    -0.00024796700058927546,
+    -0.002962993517972892,
+    0.494818267530937
+  ],
+  "feature_scale": [
+    3.248723600316789,
+    0.30118154641070205,
+    0.7526451502152927,
+    0.9082705606188081
+  ],
+  "residual_mean_ft": 0.19486293459045378,
+  "residual_sd_ft": 0.5680450721193662
+}

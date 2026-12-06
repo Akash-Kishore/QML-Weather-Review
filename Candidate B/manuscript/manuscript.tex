@@ -1,0 +1,167 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parskip}{0.30em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\input{numbers.tex}
+\input{splits.tex}
+\input{mean_scores.tex}
+\input{contrasts.tex}
+\input{sensitivity.tex}
+\input{seed_scores.tex}
+\title{A low-label test of a four-angle adapter for probabilistic river-stage forecasting}
+\author{Akash Kishore}
+\date{}
+\hypersetup{pdftitle={A low-label test of a four-angle adapter for probabilistic river-stage forecasting},pdfauthor={Akash Kishore}}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We tested whether a simulated four-angle circuit could adapt a frozen gated recurrent unit (GRU) forecaster with fewer labeled examples than classical head adapters. The target was the maximum observed gage height over the 24 hours after issuance at the Des Moines River gage in Fort Dodge, Iowa. Three paired fits used nested budgets of 32, 128, and 384 distinct daily adaptation forecasts. A zero-label head and two classical adapters shared each frozen base model. With no independently justified practical margin, the prespecified primary comparison used 128 labels for both the circuit and the validation-selected eight-coefficient classical adapter. Across \TestIssues{} hourly issues in 2021--2025, the circuit's calibrated mean negative log likelihood was \PrimaryEffect{} nats per issue higher (95\% paired 14-day moving-block interval \PrimaryInterval{}). The mean difference was concentrated in one of the three paired fits. The equal-budget result favored the classical adapter, and the tested budgets provided no evidence of a label-saving benefit for the circuit at this gage.
+\end{abstract}
+
+\section{Introduction}
+Next-day maximum gage height is a local forecasting target. A predictive distribution assigns probabilities to possible levels at the measurement site, and a density score evaluates that distribution over the levels that occur \citep[Sec.~4]{gneiting2007}. Recurrent models have been used for daily rainfall--runoff modeling from meteorological inputs \citep[Secs.~2 and 3]{kratzert2018}. Here the predictor uses recent stage at one gage. The outcome is measured stage in feet relative to the local gage datum.
+
+Quantum-Train uses a parameterized circuit and a learned map to generate classical model weights \citep[abstract]{liu2025}. A related water-level LSTM study reported fewer trainable parameters alongside higher mean absolute and mean squared errors in its Wupper River example \citep[Sec.~III-A and Fig.~4]{lin2024}. Parameter reduction and adaptation-label efficiency are separate questions. To test label efficiency, one needs a common pretrained predictor, classical updates that can use the same head directions, and a reference that spends zero adaptation labels. We ask whether constraining the update to four circuit angles improves held-out predictive density scores at a fixed label budget, and we examine whether the tested budgets support a label-saving interpretation.
+
+\section{Data and methods}
+\label{sec:methods}
+\subsection{Archive and causal windows}
+We used the USGS instantaneous gage-height series (parameter 00065, in feet) for USGS-05480500, Des Moines River at Fort Dodge, Iowa \citep{usgsdata,usgshistory}. We downloaded and hashed annual snapshots from 2008 through 2025. All \RawCount{} returned rows carried the Approved flag. We excluded \QualifiedCount{} flagged rows and \OffGridCount{} otherwise valid timestamps off the 15-minute reference grid. The audit required numeric finite values and removed conflicting duplicates. The station history documents a July 2009 relocation at the same gage datum \citep[p.~1]{usgshistory}. We removed observations on July 14--15 UTC around the change. The monthly timestamp audit assigned 30-minute sampling in early training and 15-minute sampling thereafter, with the July 2009 transition month unresolved. We excluded target windows with an unresolved cadence or a cadence change and evaluated every retained test target at 15-minute resolution.
+
+For an issue at UTC hour $t$, the inputs were all 73 exact hourly stage readings from $t-72$ h through $t$ and sine/cosine pairs for UTC hour and fractional UTC year. We defined the outcome as the maximum valid native-grid reading on $(t,t+24\,\mathrm{h}]$. A target needed at least 95\% completeness, a reading at $t+24$ h, and no more than 45 minutes of consecutive missing slots by scheduled duration. Neither the histories nor the targets were interpolated. The issue and the target endpoint had to lie in the same partition (Table~\ref{tab:splits}). Historical inputs could precede a partition boundary. Adapter issues were drawn only from eligible 00:00 UTC issues so their outcome windows never overlapped. The three random permutations used seeds 11, 23, and 37. Prefixes of each permutation defined nested budgets shared by all arms.
+
+\begin{table}[htbp]
+\centering
+\caption{Chronological partitions and eligible issue counts. Only the adaptation pool uses once-daily issuance.}
+\label{tab:splits}
+\begin{tabular}{@{}llr@{}}
+\toprule
+Use & Dates in UTC & Eligible issues\\
+\midrule
+\SplitRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Shared base predictor and head adapters}
+For each seed, we trained the same 32-unit unidirectional GRU architecture on 2008--2017. A 32-unit affine layer fused the final hidden state with the four calendar terms, followed by tanh, layer normalization and 0.1 dropout during training. The model had 4,707 trainable values, including the $32\times3$ affine head and its three biases. Input and target centering and scaling used the base period only. Base training used \BaseUpdates{} AdamW updates at learning rate 0.003, batches of 128 sampled issues, weight decay $10^{-4}$, gradient norm clipping at one, and a fixed terminal checkpoint. Every arm then shared the frozen encoder and initial 99-value head $w_0$ within its seed.
+
+The head emits location $a_\mu$, raw scale $a_\sigma$ and raw degrees of freedom $a_\nu$. In standardized units the Student-$t$ scale is $10^{-4}+\operatorname{softplus}(a_\sigma)$ and its degrees of freedom are $2.1+\operatorname{softplus}(a_\nu)$. We map the location and scale back to feet using the training target mean and standard deviation. For NLL, this affine conversion adds the log of the training target standard deviation to the standardized NLL.
+
+Let $D$ be the fixed $99\times8$ orthonormal matrix obtained by thin QR with positive diagonal convention from a seed-31415 standard Gaussian matrix. B0 retains $w_0$. B4 and B8 add $rD_k\alpha_k$ for $k=4,8$, where $D_k$ contains the first $k$ columns and $r=\operatorname{RMS}(w_0)$. BQ adds $r\lambda Dq(\omega)$, where $q(\omega)$ consists of four Pauli-$X$ expectations followed by four Pauli-$Z$ expectations. The circuit applies four independent $R_y$ rotations to $\lvert0000\rangle$, then two CNOT layers with edges $(1\to2,3\to4)$ and $(2\to3,4\to1)$ in order. A classical exact statevector simulation evaluates the circuit once per training update. BQ fits four angles, B4 fits four coefficients, and B8 fits eight. Inference applies the stored affine head to the frozen encoder output.
+
+For a particular BQ update, B8 gives the same head by choosing $\alpha_8=\lambda q(\omega)$. This follows directly from the shared basis and head scaling. BQ limits the update with its prescribed multipliers and bounded expectations. B8 has free coefficients with a validation-selected quadratic penalty. The comparison captures the joint effects of update size, the circuit constraint and optimization dynamics.
+
+\subsection{Fitting, calibration and inference}
+Each adapter arm used three candidate settings, \AdapterUpdates{} Adam updates per setting at learning rate 0.02, and the same minibatches within a paired seed and budget. Batches sampled $\min(128,\text{budget})$ distinct issues per update. B4 and B8 started at zero and tuned the coefficient penalty $\gamma\lVert\alpha_k\rVert_2^2$ with $\gamma\in\{0,0.01,0.1\}$. BQ angles started from a seeded uniform draw on $[-0.1,0.1]$ radians, and BQ tuned $\lambda\in\{0.01,0.03,0.10\}$. We selected the terminal fit by raw mean validation NLL separately for each arm, seed and budget. At each budget, the classical comparator family was selected by averaging validation NLL over seeds. In the second half of 2020, we calibrated each frozen fit, including B0, by minimizing NLL over a single multiplicative scale factor with log factor in $[-2,2]$. Base training, selection and calibration consumed separate label sets outside the stated adapter budgets.
+
+The primary score was calibrated mean NLL in nats per issue, calculated using densities on the original scale in feet. Lower scores are better. We also measured location mean absolute error (MAE), empirical coverage of the central 80\% interval and its mean width. We found no independent basis for a practical NLL margin, so the frozen primary contrast uses BQ and the validation-selected classical family at \PrimaryBudget{} labels each. An interval wholly below zero favors BQ, and one wholly above zero favors the comparator. Comparisons against the \ReferenceBudget{}-label comparator and B0 are descriptive.
+
+On each common test issue, we averaged the three paired NLL differences. To account for dependence among nearby issues, we sampled consecutive calendar-day blocks with replacement from the entire test calendar \citep[Sec.~3]{kunsch1989}. Blocks were concatenated and truncated to the calendar length. Each resampled mean was weighted by the count of eligible hourly issues. The primary interval used the 2.5th and 97.5th percentiles of \BootstrapDraws{} resamples of \PrimaryBlock{}-day blocks. We checked 7- and 28-day blocks. The interval describes temporal variation conditional on the fitted seeds and gage. The individual seed effects report variation across the paired base fits and adaptation draws.
+
+\section{Results}
+\label{sec:results}
+\subsection{Fort Dodge adapter experiment}
+B8 was selected on validation at every budget. On the \TestIssues{} common test issues, mean calibrated NLL at \PrimaryBudget{} labels was \BQPrimaryNll{} for BQ and \ClassicPrimaryNll{} for B8. The paired BQ-minus-B8 difference was \PrimaryEffect{} nats per issue (95\% interval \PrimaryInterval{}), favoring B8 under the frozen rule. Both sensitivity intervals were above zero (Table~\ref{tab:blocks}). Seed-specific differences were \SeedEffects{} nats. The largest difference came from seed 37.
+
+\begin{table}[htbp]
+\centering
+\caption{Paired mean NLL differences in nats per issue on the same test cohort. Parentheses in model names give counts of distinct adapter-fitting labels. Intervals are two-sided 95\% moving-block intervals with 14-day calendar blocks and condition on the three paired fits. Secondary intervals are descriptive and unadjusted.}
+\label{tab:contrasts}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Contrast & Difference & 95\% interval\\
+\midrule
+\ContrastRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{adapter_learning_curve.pdf}
+\caption{Calibrated test NLL by the number of distinct forecasts supplied to adapter fitting. Filled markers show means across the three seeds and open markers show individual seeds. Markers are shifted horizontally within each budget for legibility. The dotted horizontal line extends the mean zero-label B0 reference. Lines connect only tested budgets. The points show seed variation. Paired temporal intervals are in Table~\ref{tab:contrasts}.}
+\label{fig:learning}
+\end{figure}
+
+BQ had higher mean NLL than both classical arms at all three budgets (Fig.~\ref{fig:learning}; Table~\ref{tab:scores}). B4 had lower mean test NLL than B8 at these budgets. The primary comparator remains B8 because the family was selected on validation. BQ at 128 labels was worse than B8 at 384 labels and improved on B0 in the seed average (Table~\ref{tab:contrasts}). Seed 37 accounted for the net BQ improvement over B0 (Table~\ref{tab:seeds}). With no practical equivalence margin, these secondary comparisons supply no estimate of label savings.
+
+\begin{table}[htbp]
+\centering
+\caption{Test scores averaged over the three fitted seeds. Coverage and width refer to the central 80\% interval. MAE uses the predictive location.}
+\label{tab:scores}
+\small
+\begin{tabular}{@{}rlrrrr@{}}
+\toprule
+Labels & Arm & NLL (nats) & MAE (ft) & Coverage (\%) & Width (ft)\\
+\midrule
+\MeanRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+With \PrimaryBudget{} labels the location MAE was \BQPrimaryMAE{} ft for BQ and \ClassicPrimaryMAE{} ft for B8. Their central 80\% intervals had \BQPrimaryCover{}\% and \ClassicPrimaryCover{}\% coverage and mean widths of \BQPrimaryWidth{} and \ClassicPrimaryWidth{} ft, respectively (Table~\ref{tab:scores}). At this budget the two location errors were close, while predictive interval behavior and density scores differed.
+
+\subsection{Earlier studies on the same forecast target}
+The two-gage feature-map study compared a four-qubit feature map and a parameter-matched Fourier map in point forecasts with hand-built stage predictors. The ideal circuit's MAE exceeded the Fourier map's by \CedarMAE{} ft at Cedar Rapids (95\% interval \CedarMAEInterval{}) and \IowaMAE{} ft at Iowa City (\IowaMAEInterval{}). Those results concern point accuracy and separately refitted feature-map models. The earlier Cedar Rapids GRU pilot reported a C3-minus-C1 raw validation NLL difference of \PilotGate{} nats, above the pilot's \PilotTolerance{}-nat compression gate. This stopped gated fitting of Candidate A. In a separate ungated diagnostic on \PilotIssues{} common hourly issues, A minus its matched classical map C4 was \PilotAEffect{} nats (95\% interval \PilotAInterval{}), and A minus full GRU C1 was \PilotABaseEffect{} nats (\PilotABaseInterval{}). In the same pilot's frozen-head feasibility check, BQ minus B8 was \PilotQEffect{} nats (\PilotQInterval{}) and BQ minus B0 was \PilotQBaseEffect{} nats (\PilotQBaseInterval{}). The Cedar Rapids adapter check used the base-training rows for its adapter fits and reused evaluation years previously examined at that gage. It addressed architectural feasibility. The supplied reproduction bundle archives the earlier protocols and source result files.
+
+\section{Discussion}
+The equal-budget comparison estimates a mean held-out log-score difference for two specific adaptation procedures at Fort Dodge. The temporal interval conditions on three fits, with seed 37 contributing most of the difference. Changing the seed changes both the base fit and the chosen label dates, so their contributions to seed variation are confounded. B4's lower mean test NLL across all three budgets illustrates the sensitivity of the classical ranking to the validation and test periods.
+
+Both arms' central intervals undercovered at 128 labels. A single scale factor minimizes NLL over the calibration period, and coverage can drift in a later period. The cross-budget comparisons apply to the tested values of 128 and 384. The budgets count added adapter-fitting forecasts after extensive local base training and separate from selection and calibration.
+
+Fort Dodge adds one gage to the earlier body of evidence, with a distinct adapter design and chronological test. The data are the final approved archive and lack original receipt times or the issue-time vintages of the forecasts' inputs. Eligibility screening excludes poorly observed windows. The relocation and change in sampling resolution occurred during base fitting, and the experiment estimates no between-gage variation in adapter performance. Evaluation concerns measured stage at the gage, so it supplies no direct evidence about inundation or warning decisions.
+
+\section{Conclusion}
+On the Fort Dodge hindcast, the validation-selected eight-coefficient classical adapter had better mean calibrated NLL than the simulated four-angle adapter at 128 labeled forecasts under the prespecified paired interval. At the tested budgets we found no evidence that the circuit reduced adaptation-label requirements. This evidence is limited to the shared frozen GRU, the specified adaptation procedures and one gage.
+
+\section*{Data, code and verification}
+The accompanying bundle contains pinned USGS response snapshots and metadata, exact sample dates, the prescore protocol and timestamped checksum manifest, model checkpoints, calibration, prediction parameters, and scripts for scoring and figure generation. Audit and scoring use the same held-out issue-index digest. Generated and materialized BQ predictions agreed within \MaxOutputDifference{} maximum absolute raw-output difference on test. We replayed the full fit for seed \ReplaySeed{} and repeated scoring for all seeds. Independent Student-$t$ and calendar-block calculations reproduced the archived primary contrast and other reported scores within the archived tolerances. Inference and model fitting ran on CPU with float32 model arithmetic and complex64 simulation. Scores and intervals used float64. The reproduction guide records the full environment and the verification results.
+
+\begin{thebibliography}{9}
+\bibitem[Gneiting and Raftery(2007)]{gneiting2007} Gneiting T, Raftery AE (2007). Strictly proper scoring rules, prediction, and estimation. \emph{Journal of the American Statistical Association} 102(477), 359--378. \url{https://doi.org/10.1198/016214506000001437}.
+\bibitem[Kratzert et al.(2018)]{kratzert2018} Kratzert F, Klotz D, Brenner C, Schulz K, Herrnegger M (2018). Rainfall--runoff modelling using Long Short-Term Memory (LSTM) networks. \emph{Hydrology and Earth System Sciences} 22, 6005--6022. \url{https://doi.org/10.5194/hess-22-6005-2018}.
+\bibitem[K\"unsch(1989)]{kunsch1989} K\"unsch HR (1989). The jackknife and the bootstrap for general stationary observations. \emph{The Annals of Statistics} 17, 1217--1241. \url{https://doi.org/10.1214/aos/1176347265}.
+\bibitem[Lin et al.(2024)]{lin2024} Lin C-HA, Liu C-Y, Chen K-C (2024). Quantum-Train Long Short-Term Memory: Application on Flood Prediction Problem. \emph{IEEE International Conference on Quantum Computing and Engineering}, 268--273. \url{https://doi.org/10.1109/QCE60285.2024.10290}. Results cited from the preprint, \url{https://arxiv.org/abs/2407.08617v1}.
+\bibitem[Liu et al.(2025)]{liu2025} Liu C-Y, Kuo E-J, Lin C-HA, Young JG, Chang Y-J, Hsieh M-H, Goan H-S (2025). Quantum-Train: rethinking hybrid quantum-classical machine learning in the model compression perspective. \emph{Quantum Machine Intelligence} 7, article 80. \url{https://doi.org/10.1007/s42484-025-00305-0}.
+\bibitem[U.S. Geological Survey(2026a)]{usgsdata} U.S. Geological Survey (2026a). Des Moines River at Fort Dodge, IA. USGS-05480500. \url{https://waterdata.usgs.gov/monitoring-location/USGS-05480500/}. Continuous observations retrieved from the USGS Water Data OGC API, December 5, 2026 UTC.
+\bibitem[U.S. Geological Survey(n.d.)]{usgshistory} U.S. Geological Survey (n.d.). Des Moines River Basin, station 05480500 Des Moines River at Fort Dodge, Iowa. \emph{Streamgage statistics}, p. 1. \url{https://streamstats.usgs.gov/gagePages/IA/05480500_stats.pdf}.
+\end{thebibliography}
+
+\clearpage
+\appendix
+\section{Temporal block sensitivity and seed-level scores}
+\begin{table}[h!]
+\centering
+\caption{Primary BQ-minus-B8 contrast at 128 labels under alternative calendar block lengths. The 14-day interval is primary.}
+\label{tab:blocks}
+\begin{tabular}{@{}rrr@{}}
+\toprule
+Block (days) & Difference (nats) & 95\% interval\\
+\midrule
+\SensitivityRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h!]
+\centering
+\caption{Seed-level Fort Dodge scores. Each row uses the same \TestIssues{} test issues. Multiplier is the factor fitted on calibration for the predictive scale. Coverage and width use the central 80\% interval.}
+\label{tab:seeds}
+\small
+\begin{tabular}{@{}rrlrrrrr@{}}
+\toprule
+Seed & Labels & Arm & NLL (nats) & MAE (ft) & Coverage (\%) & Width (ft) & Multiplier\\
+\midrule
+\SeedRows
+\bottomrule
+\end{tabular}
+\end{table}
+\end{document}

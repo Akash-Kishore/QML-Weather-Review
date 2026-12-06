@@ -1,0 +1,21 @@
+{
+  "started_utc": "2026-12-05T09:37:20.509460+00:00",
+  "prototype_seal": "57ee0de05950bf9f2e0591c9553b1ca050df849b7909c3fb80f77d3f832560e1",
+  "code": {
+    "offline.py": "85d8f33a72913ce94137c94330ab5b629b5c8084063d84205838da1c62c67700",
+    "settings.json": "e98e8a2d9071faa9587bbe33bd8219647f2082e48cc44b77bdeb02a4c83e95f0",
+    "protocol.md": "f43b655a5fb7753f9ad559d3ca7e110d276b7dca893abc679d28bf8246aa558b"
+  },
+  "environment": {
+    "python": "3.13.18",
+    "os": "Windows-11-10.0.26300-SP0",
+    "device": "cpu",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1",
+    "torch": "2.14.0+cpu",
+    "joblib": "1.4.2"
+  },
+  "threads": 2
+}

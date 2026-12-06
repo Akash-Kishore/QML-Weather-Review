@@ -1,0 +1,78 @@
+{
+  "requests": [
+    {
+      "kind": "HRRR_index",
+      "initialization_utc": "2024-07-02T00:00:00+00:00",
+      "sample_sites": [
+        "DEWI4"
+      ],
+      "request_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240702/conus/hrrr.t00z.wrfsfcf06.grib2.idx",
+      "resolved_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240702/conus/hrrr.t00z.wrfsfcf06.grib2.idx",
+      "http_status": 200,
+      "last_modified_header": "Tue, 02 Jul 2024 00:59:05 GMT",
+      "retrieved_utc": "2026-12-06T03:16:41.933349+00:00",
+      "path": "weather/20240702-hrrr.idx.gz",
+      "bytes": 10355,
+      "sha256": "ebe1e2416e6f1c2da9b5b3b747cbc351ed243899f03be547244c16e4ca16016d",
+      "gzip_sha256": "cc7a34a85f132c41f9c774e8d5bb77cd8be818b5920d21826a9508f1df97135f"
+    },
+    {
+      "kind": "HRRR_forecast_APCP",
+      "sample_sites": [
+        "DEWI4"
+      ],
+      "initialization_utc": "2024-07-02T00:00:00+00:00",
+      "valid_end_utc": "2024-07-02T06:00:00+00:00",
+      "index_record": "84:62820805:d=2024070200:APCP:surface:0-6 hour acc fcst:",
+      "byte_range": [
+        62820805,
+        63437378
+      ],
+      "original_publication_or_receipt_utc": null,
+      "request_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240702/conus/hrrr.t00z.wrfsfcf06.grib2",
+      "resolved_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240702/conus/hrrr.t00z.wrfsfcf06.grib2",
+      "http_status": 206,
+      "last_modified_header": "Tue, 02 Jul 2024 00:59:01 GMT",
+      "retrieved_utc": "2026-12-06T03:16:42.709378+00:00",
+      "path": "weather/20240702-hrrr-apcp.grib2.gz",
+      "bytes": 616574,
+      "sha256": "3cb6c4029ff67b5bfa297360770353a00f6f3a51c69ef489563e779265ea12ce",
+      "gzip_sha256": "56abf0eb08ae59a869f089467db22fbf51d3a7b67e6be86941f6c7d71dd91fce"
+    },
+    {
+      "kind": "Stage_IV_retrospective_QPE",
+      "sample_sites": [
+        "DEWI4"
+      ],
+      "archive_date": "20240702",
+      "members": [
+        "ncep_stage_iv_source_files_20240702/pr_20240702_24h.grb2",
+        "ncep_stage_iv_source_files_20240702/ak_20240702_24h.grb2",
+        "ncep_stage_iv_source_files_20240702/conus_20240702_24h.grb2"
+      ],
+      "original_publication_or_receipt_utc": null,
+      "request_url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2024/07/02/ncep_stage_iv_source_files_20240702.tar",
+      "resolved_url": "https://water.noaa.gov/resources/downloads/precip/stageIV/2024/07/02/ncep_stage_iv_source_files_20240702.tar",
+      "http_status": 200,
+      "last_modified_header": "Tue, 09 Jul 2024 13:07:29 GMT",
+      "retrieved_utc": "2026-12-06T03:16:44.953779+00:00",
+      "path": "weather/20240702-stageiv.tar.gz",
+      "bytes": 1013760,
+      "sha256": "1ff68cfaae53efbace492dc696cff0b840182d34210b1ddacca3f364c348d674",
+      "gzip_sha256": "b71b7e6d7783c99ee67279ff77115638984ae55e278d717f43f07842eae39b81"
+    },
+    {
+      "kind": "official_event_report",
+      "case": "wapsipinicon_2024",
+      "request_url": "https://www.weather.gov/dvn/summary_07022024",
+      "resolved_url": "https://www.weather.gov/dvn/summary_07022024",
+      "http_status": 200,
+      "last_modified_header": null,
+      "retrieved_utc": "2026-12-06T03:16:47.505978+00:00",
+      "path": "reports/wapsipinicon_2024.html.gz",
+      "bytes": 116193,
+      "sha256": "bc01e084012b98d5903af7dc9be5f14fdd57c361580e20cf102b981c380c3228",
+      "gzip_sha256": "81a83fd50f865c90569c4852cce3ce4fc3c8c4ea71d965993cdf5004a9c057fc"
+    }
+  ]
+}

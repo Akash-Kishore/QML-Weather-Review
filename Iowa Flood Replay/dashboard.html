@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fort Dodge flood replay</title>
+<style>
+  :root{color-scheme:light;--ink:#182b38;--muted:#536773;--border:#d0dce2;--panel:#fff;--bg:#edf3f6}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+  main{max-width:1070px;margin:auto;padding:32px 22px 48px}h1{font-size:clamp(27px,5vw,42px);line-height:1.1;margin:.1em 0}
+  h2{font-size:19px;margin:0 0 8px}p{margin:.5em 0;color:var(--muted)}
+  .panel{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:18px;margin-top:17px}
+  .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}label{font-weight:600}
+  select,button{font:inherit;color:var(--ink);background:#fff;border:1px solid #9cafba;border-radius:6px;padding:7px 10px}
+  button{cursor:pointer}button:hover{background:#edf3f6}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #206b91;outline-offset:2px}
+  input[type=range]{width:100%;margin:15px 0 5px;accent-color:#1c5270}time{font-weight:700}
+  .chart{width:100%;height:auto;display:block;overflow:visible}table{border-collapse:collapse;width:100%}
+  th,td{text-align:left;padding:.57em .4em;border-bottom:1px solid #e5ecf0}th{color:var(--muted);font-size:14px}
+  .detected{font-weight:700;color:#864114}.stage{font-variant-numeric:tabular-nums}.fine{font-size:14px}
+  @media(max-width:570px){main{padding:20px 12px}.panel{padding:12px}td,th{font-size:13px}}
+</style>
+<main>
+  <header>
+    <h1>Fort Dodge flood replay</h1>
+    <p>Des Moines River, Iowa · June 20 to July 3, 2024 · USGS 05480500</p>
+    <p class="fine">Historical research replay. Forecasts estimate a 10.5 ft exceedance in the next 24 hours. Review flags are experimental.</p>
+  </header>
+  <section class="panel">
+    <div class="row"><label for="scenario">Telemetry</label><select id="scenario"></select>
+      <button id="play" type="button">Play</button><button id="previous" type="button">Back 1 h</button><button id="next" type="button">Forward 1 h</button>
+      <label><input id="retrospective" type="checkbox"> Show retrospective context</label></div>
+    <label class="fine" for="clock">Replay hour</label> <time id="issue"></time>
+    <input id="clock" type="range" min="0" value="0" aria-label="UTC replay hour">
+    <p id="status" class="stage" aria-live="polite"></p>
+  </section>
+  <section class="panel"><h2>Stage at the gage</h2><svg class="chart" id="stage" viewBox="0 0 850 224" role="img" aria-label="Observed and latest supplied stage on replay timeline"></svg></section>
+  <section class="panel"><h2>Next-day minor-stage forecast</h2><table><thead><tr><th>Model</th><th>Probability</th><th>Review decision</th></tr></thead><tbody id="models"></tbody></table></section>
+</main>
+<script id="payload" type="application/json">__REPLAY_DATA__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('payload').textContent);
+const $=id=>document.getElementById(id);
+const clock=$('clock'), scenario=$('scenario'), play=$('play');
+const arms=['stage_logit','anchor','pool_fourier','pool_hqcnn','pool_no_cnot'];
+const max=data.issues.length-1;
+clock.max=max;
+let timer=null;
+Object.entries(data.scenarios).forEach(([key,row])=>scenario.add(new Option(row.title,key)));
+function stageName(value){
+  const levels=Object.entries(data.levels).reverse();
+  return !Number.isFinite(value)?'Unknown':levels.find(([,height])=>value>=height)?.[0]??'Below action stage';
+}
+function move(delta){clock.value=Math.max(0,Math.min(max,Number(clock.value)+delta));draw();}
+function svg(name, attributes, text){
+  const item=document.createElementNS('http://www.w3.org/2000/svg',name);
+  for(const [key,value] of Object.entries(attributes))item.setAttribute(key,value);
+  if(text)item.textContent=text;
+  return item;
+}
+function plot(run,i,retrospective){
+  const el=$('stage');el.replaceChildren();
+  const x=j=>42+776*j/max, y=v=>188-8.6*v;
+  for (const [key,v] of Object.entries(data.levels)) {
+    const offset=key==='major'?-1:key==='moderate'?7:4;
+    el.append(svg('line',{x1:42,x2:818,y1:y(v),y2:y(v),stroke:'#a5b7c0','stroke-dasharray':'5 5'}),
+      svg('text',{x:38,y:y(v)+offset,'text-anchor':'end',fill:'#546c7b','font-size':12},`${v} ft`));
+  }
+  function line(arr,c,n,dash){
+    let d='',pen=false;
+    arr.slice(0,n+1).forEach((v,j)=>{if(!Number.isFinite(v)){pen=false;return;}d+=`${pen?'L':'M'}${x(j)} ${y(v)}`;pen=true;});
+    el.append(svg('path',{d,fill:'none',stroke:c,'stroke-width':2.2,'stroke-dasharray':dash??''}));
+  }
+  if(retrospective)line(data.truth,'#85949f',max,'4 4');
+  line(run.latest,'#1c5270',i);
+  el.append(svg('line',{x1:x(i),x2:x(i),y1:14,y2:188,stroke:'#9a4f19'}));
+  if(Number.isFinite(run.latest[i]))el.append(svg('circle',{cx:x(i),cy:y(run.latest[i]),r:3.5,fill:'#1c5270',stroke:'#fff'}));
+  for(let j=0;j<=max;j+=72){el.append(svg('text',{x:x(j),y:211,'text-anchor':'middle',fill:'#546c7b','font-size':13},data.issues[j].slice(5,10)));}
+}
+function draw(){
+  const i=Number(clock.value), run=data.scenarios[scenario.value], retrospective=$('retrospective').checked;
+  $('issue').textContent=`${data.issues[i]} UTC`;
+  const val=run.latest[i];
+  const current=Number.isFinite(val)?`${val.toFixed(2)} ft · ${stageName(val)}`:'Missing stage';
+  const outcome=retrospective?` · Verified 24 h maximum ${data.target[i].toFixed(2)} ft`:'';
+  $('status').textContent=`${current} · Input age ${run.age[i]} h · ${run.availability[i]?'Forecast available':'Forecast unavailable'}${outcome}`;
+  plot(run,i,retrospective);
+  $('models').replaceChildren(...arms.map(arm=>{
+    const tr=document.createElement('tr');
+    const p=run.predictions[arm][i], flagged=run.flags[arm][i];
+    for(const [idx,field] of [data.labels[arm],p===null?'—':`${(p*100).toFixed(1)}%`,p===null?'Abstained':flagged?'Review flag':'No flag'].entries()){
+      const td=document.createElement('td');td.textContent=field;if(idx===2&&flagged)td.className='detected';tr.append(td);
+    }
+    return tr;
+  }));
+}
+play.onclick=()=>{
+  if(timer!==null){clearInterval(timer);timer=null;play.textContent='Play';return;}
+  if(Number(clock.value)===max)clock.value=0;
+  play.textContent='Pause';timer=setInterval(()=>{move(1);if(Number(clock.value)===max)play.click();},260);
+};
+$('next').onclick=()=>move(1);$('previous').onclick=()=>move(-1);
+[clock,scenario,$('retrospective')].forEach(el=>el.addEventListener('input',draw));
+draw();
+</script>
+</html>

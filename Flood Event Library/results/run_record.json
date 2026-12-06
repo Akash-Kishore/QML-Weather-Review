@@ -1,0 +1,26 @@
+{
+  "cpu_threads": 2,
+  "offline_pipeline_wall_s": 35.83427859999938,
+  "python": "3.13.18",
+  "numpy": "2.1.3",
+  "pandas": "2.2.3",
+  "scipy": "1.15.3",
+  "scikit_learn": "1.6.1",
+  "torch": "2.14.0+cpu",
+  "device": "CPU",
+  "code_and_protocol_hashes": {
+    "settings.json": "82c76ca6766efb6748fcac63ffdee85408097d17c8b21976b592de0ee89dfe5f",
+    "protocol.md": "6815b922a1449852bd17a477d5cd05fbd1f23a024ae486d8d316221f1017c0c7",
+    "legacy_inputs.json": "bce9d1221a1e3191062fbc5c2bae0acabe7f0da374a3b0e86e1670c57e3065e2",
+    "acquire.py": "d6f26d19a6da75100c01e974585538ee1bbfe3069657bdbb029d11692823ae54",
+    "library.py": "5c42c0db4bfa4c737d7c0e3f4f57ca2903a0272b76d3c9c077618ccf8b6b10cd",
+    "retrieve.py": "1820be43b48101963c7436f3c29759306fdbb94dc54d1a28240cf7fad319fb9a",
+    "run.py": "a23fe7cd3ae3cd39b5600dc5e05d1fad5a393379328cf077742a33dfbd6af38d"
+  },
+  "source_manifest_sha256": "e8be82db1f73bb9079a7841f21bf8197845d20f3a3d3c8c581d2a5498a09cd95",
+  "seeds": [
+    11,
+    23,
+    37
+  ]
+}

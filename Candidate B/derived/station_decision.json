@@ -1,0 +1,15 @@
+{
+  "station_key": "fort_dodge",
+  "station_id": "USGS-05480500",
+  "station_series": "ca8101189d2f4c34b759e13f5a706b7c",
+  "decision_utc": "2026-12-05T02:21:57.876969+00:00",
+  "audit_pass": true,
+  "eligibility": {
+    "train": 70857,
+    "adapt": 588,
+    "select": 4020,
+    "calibrate": 4392,
+    "test": 39955
+  },
+  "basis": "continuous archive identity, quality flags, documented history, cadence and eligible window counts"
+}

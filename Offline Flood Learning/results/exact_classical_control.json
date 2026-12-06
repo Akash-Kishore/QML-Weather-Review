@@ -1,0 +1,18 @@
+{
+  "nodes": 625,
+  "test_patch_vectors": 544,
+  "checked_seeds": {
+    "11": {
+      "max_abs_error": 1.5752713447204896e-15,
+      "coefficient_setup_s": 0.011191300000064075
+    },
+    "23": {
+      "max_abs_error": 1.6157221668849592e-15,
+      "coefficient_setup_s": 0.008045300000958377
+    },
+    "37": {
+      "max_abs_error": 2.2209042666672006e-15,
+      "coefficient_setup_s": 0.005262900001980597
+    }
+  }
+}

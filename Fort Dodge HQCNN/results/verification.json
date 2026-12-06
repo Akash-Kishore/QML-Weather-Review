@@ -1,0 +1,13 @@
+{
+  "scoring_replay_arrays_equal": 45,
+  "scoring_replay_json_equal": true,
+  "independent_brier_and_log_loss_arms": 10,
+  "primary_block_lengths_verified": [
+    14,
+    7,
+    28
+  ],
+  "forecasts": 39955,
+  "positive_forecasts": 717,
+  "below_stage_alert_counts_checked": true
+}

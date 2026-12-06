@@ -1,0 +1,12 @@
+{
+  "score_json_byte_identical": true,
+  "bitwise_equal_prediction_and_state_arrays": 255,
+  "scenario_model_scores_checked": 55,
+  "adapted_model_scores_checked": 50,
+  "scenario_count": 11,
+  "shot_runs_equal": 6,
+  "nominal_prototype_brier_equal": true,
+  "observed_crest_and_crossings_checked": true,
+  "single_issue_timings": 1440,
+  "refit_timing_trials": 15
+}

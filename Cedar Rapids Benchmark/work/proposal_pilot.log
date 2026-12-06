@@ -1,0 +1,35 @@
+{'train': 79968, 'select': 16963, 'calibrate': 8632, 'test': 41697}
+C1 seed 11 | best 600 | validation NLL 0.23649
+C1 seed 23 | best 600 | validation NLL 0.21869
+C1 seed 37 | best 600 | validation NLL 0.16647
+C3 seed 11 | best 600 | validation NLL 0.33092
+C3 seed 23 | best 600 | validation NLL 0.36979
+C3 seed 37 | best 600 | validation NLL 0.31083
+C4 seed 11 | best 600 | validation NLL 0.35258
+C4 seed 23 | best 600 | validation NLL 0.34688
+C4 seed 37 | best 600 | validation NLL 0.34005
+MLP seed 11 | best 600 | validation NLL 0.29672
+MLP seed 23 | best 600 | validation NLL 0.34609
+MLP seed 37 | best 600 | validation NLL 0.31102
+C3 validation gate {'limit_nll': 0.1, 'delta_raw_validation_nll': 0.12995798449953208, 'a_ran': False}
+B4 seed 11 | rho multiplier 0.03 | validation NLL 0.19623
+B8 seed 11 | rho multiplier 0.1 | validation NLL 0.17968
+BQ seed 11 | rho multiplier 0.1 | validation NLL 0.19895
+B4 seed 23 | rho multiplier 0.1 | validation NLL 0.19032
+B8 seed 23 | rho multiplier 0.1 | validation NLL 0.17481
+BQ seed 23 | rho multiplier 0.1 | validation NLL 0.20498
+B4 seed 37 | rho multiplier 0.03 | validation NLL 0.16404
+B8 seed 37 | rho multiplier 0.03 | validation NLL 0.16299
+BQ seed 37 | rho multiplier 0.03 | validation NLL 0.16553
+           nll    mae_ft  coverage80  width80_ft
+mode                                            
+C1   -0.311287  0.169407    0.780967    0.435977
+C3   -0.328068  0.190903    0.837710    0.504499
+C4   -0.230170  0.210772    0.796100    0.567636
+MLP  -0.416720  0.164469    0.786252    0.412415
+B0   -0.311287  0.169407    0.780967    0.435977
+B4   -0.421243  0.157196    0.782510    0.385135
+B8   -0.454562  0.154543    0.790105    0.371283
+BQ   -0.366926  0.163318    0.780104    0.407017
+[{'comparison': 'C3 minus C1', 'delta_nll': -0.016780405943002855, 'interval_14d': [-0.04537669672793078, 0.010041992389006554], 'paired_seed_effects': [-0.20094929562096545, 0.09715192868510757, 0.05345614910685115]}, {'comparison': 'BQ minus B8', 'delta_nll': 0.08763627792320772, 'interval_14d': [0.06431449491696994, 0.11286643559518365], 'paired_seed_effects': [0.12423113851617693, 0.08826904140749812, 0.05040865384594933]}, {'comparison': 'BQ minus B0', 'delta_nll': -0.0556388649762636, 'interval_14d': [-0.06369675943857706, -0.04739786197212391], 'paired_seed_effects': [-0.13647239365943567, -0.007685083123144008, -0.022759118146210646]}]
+Elapsed 173.7 seconds
