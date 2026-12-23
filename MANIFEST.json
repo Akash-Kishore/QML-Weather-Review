@@ -412,6 +412,66 @@
       "sha256": "c0037400aa7323a760e973fb531895ac0bfef44def3bcb019adb480c71894183"
     },
     {
+      "path": "Candidate B/replay/fit/base_11.pt",
+      "bytes": 22341,
+      "sha256": "3c92d207ee64ab69747fc86576b45f24b560bc7c638d3a5c0d5bef4b9e50c79e"
+    },
+    {
+      "path": "Candidate B/replay/fit/basis.npy",
+      "bytes": 3296,
+      "sha256": "b539af952006692ccd4acd2244f6ce5c7a12c3363d45c90e3255563e32792835"
+    },
+    {
+      "path": "Candidate B/replay/fit/fit_11.json",
+      "bytes": 17142,
+      "sha256": "3073abeaed6866f7f809f279c961a3d89c9db0e314129fa71b7b97378657619b"
+    },
+    {
+      "path": "Candidate B/replay/fit/heads_11.npz",
+      "bytes": 6412,
+      "sha256": "842cf2dec89e21768e74755d17af6ce29f906e5dda6a2af2eb9e6f742c4105cd"
+    },
+    {
+      "path": "Candidate B/replay/fit/preprocessing.json",
+      "bytes": 269,
+      "sha256": "35121c1d631bfdfa473c42c6108cdbf7000de9e46faaaa7bb2a929327ba93bf2"
+    },
+    {
+      "path": "Candidate B/replay/score/contrasts.json",
+      "bytes": 3595,
+      "sha256": "0f091e76e9eb33043ef7898ce99f73f26e76952ee92e1bd3a2f546248386b977"
+    },
+    {
+      "path": "Candidate B/replay/score/mean_scores.csv",
+      "bytes": 902,
+      "sha256": "36dc5dc9471b5783560e9e81fb5bdc50ffb7511e07d0427765b315c85b232f1e"
+    },
+    {
+      "path": "Candidate B/replay/score/predictions_11.npz",
+      "bytes": 18103091,
+      "sha256": "4620f1817bb36967e7c07f857d4c5b32a54b4af98038658e4276c85327360a1e"
+    },
+    {
+      "path": "Candidate B/replay/score/predictions_23.npz",
+      "bytes": 18165269,
+      "sha256": "034419ff7b53bca6269cb5d21f82c1ae1477e662a836071cbfda0a659c8437e0"
+    },
+    {
+      "path": "Candidate B/replay/score/predictions_37.npz",
+      "bytes": 18134931,
+      "sha256": "095600086c1db105398e5ecee851380841c1f088baaf0d5c2ff774b5407c7b1b"
+    },
+    {
+      "path": "Candidate B/replay/score/score_checks.json",
+      "bytes": 1361,
+      "sha256": "4a619691c9daa579b65cc07b86fd751c9c9c0f9f367103bd76490c65fc3b270d"
+    },
+    {
+      "path": "Candidate B/replay/score/seed_scores.csv",
+      "bytes": 3492,
+      "sha256": "3d3a9f564bcffe6eb024fdb00239134950da268e75edcda0726c13329e101d66"
+    },
+    {
       "path": "Candidate B/replay/score/test_access.json",
       "bytes": 172,
       "sha256": "abd827c73a4cbeccc9d148f1d81c6371189a0d62f24fa481c184c0e005e72842"
