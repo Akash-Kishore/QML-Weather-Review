@@ -1,5 +1,5 @@
 """Join files that are stored in parts (*.part1, *.part2, ...). python -B join_parts.py
-The repository on GitHub stores fresh-rivers/features.npz in two parts, because GitHub takes no file above 100 MiB."""
+GitHub holds fresh-rivers/features.npz in parts, and Zenodo also holds fresh-rivers/fresh_hourly.npz and new-rivers/new_hourly.npz in parts."""
 import glob, os
 H = os.path.dirname(os.path.abspath(__file__))
 for first in glob.glob(f'{H}/**/*.part1', recursive=True):

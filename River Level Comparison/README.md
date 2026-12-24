@@ -2,7 +2,7 @@
 
 Material for the paper "Gains and losses of quantum machine learning for river level prediction: a controlled comparison with classical models".
 
-Author: Akash Kishore, ORCID [0009-0005-8128-5355](https://orcid.org/0009-0005-8128-5355). Repository: https://github.com/Akash-Kishore/QML-Weather-Review. Licenses: MIT for the code, CC BY 4.0 for the result files; `LICENSES.md` gives the details and the exceptions.
+Author: Akash Kishore, ORCID [0009-0005-8128-5355](https://orcid.org/0009-0005-8128-5355). Repository: https://github.com/Akash-Kishore/QML-Weather-Review. Archived copy: https://doi.org/10.5281/zenodo.25589811. Licenses: MIT for the code, CC BY 4.0 for the result files; `LICENSES.md` gives the details and the exceptions.
 
 All quantum circuits were simulated on an ordinary computer. None was run on quantum hardware.
 
@@ -24,7 +24,9 @@ This works on a temporary copy (about 550 MB) and changes nothing in the folder.
 
 `python -B run_checks.py quick` does steps 1, 2 and 5 only.
 
-On GitHub, `experiments/fresh-rivers/features.npz` is stored in two parts, because GitHub takes no file above 100 MiB. `run_checks.py` reads the parts as they are. Run `python -B join_parts.py` once before you use the scripts of Experiments 1 and 4 yourself.
+On Zenodo, this folder is split into many small, ordinary zip files. Unpack all of them into the same place, and they fill one folder, `code-and-results`.
+
+Some large files are stored in parts (`.part1`, `.part2` and so on): `experiments/fresh-rivers/features.npz` on GitHub, which takes no file above 100 MiB, and on Zenodo also `experiments/fresh-rivers/fresh_hourly.npz` and `experiments/new-rivers/new_hourly.npz`. `run_checks.py` reads the parts as they are. Run `python -B join_parts.py` once before you use the scripts of the experiments yourself.
 
 ## What is where
 
