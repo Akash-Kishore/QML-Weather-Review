@@ -1,0 +1,584 @@
+{
+"qt.trueC": [
+0.1178,
+"qtlstm.txt",
+3,
+"a warning (True Warning) 11.78% of the time"
+],
+"qt.missC": [
+0.0247,
+"qtlstm.txt",
+3,
+"missed warnings 2.47% of the"
+],
+"qt.trueQ": [
+0.1041,
+"qtlstm.txt",
+3,
+"slightly less frequently at 10.41% (True Warning)"
+],
+"qt.missQ": [
+0.0384,
+"qtlstm.txt",
+3,
+"missed warnings 3.84% of the time"
+],
+"qt.mseC": [
+38.02,
+"qtlstm.txt",
+3,
+"Mean Squared Error (MSE) of 38.02"
+],
+"qt.mseQ": [
+475.91,
+"qtlstm.txt",
+3,
+"higher MSE of 475.91"
+],
+"qk.rmseQ": [
+9.2,
+"qklstm.txt",
+6,
+"RMSE 9.20 15.94"
+],
+"qk.rmseC": [
+15.94,
+"qklstm.txt",
+6,
+"RMSE 9.20 15.94"
+],
+"qk.r2Q": [
+0.84,
+"qklstm.txt",
+6,
+"R2 0.84 0.78"
+],
+"qk.r2C": [
+0.78,
+"qklstm.txt",
+6,
+"R2 0.84 0.78"
+],
+"wu.acc": [
+0.97,
+"wupper.txt",
+16,
+"Accuracy 97% Precision 0.97 Recall 1.00"
+],
+"wu.bal": [
+0.5,
+"wupper.txt",
+16,
+"Balanced Accuracy 0.50"
+],
+"wu.accC": [
+0.998,
+"wupper.txt",
+15,
+"Accuracy 99.8%"
+],
+"br.testT": [
+14,
+"brazil.txt",
+4,
+"Test set 14"
+],
+"br.testW": [
+5,
+"brazil.txt",
+10,
+"Test set 5"
+],
+"br.maeQ": [
+0.304,
+"brazil.txt",
+6,
+"1 0.304 69.6"
+],
+"br.maeC": [
+0.357,
+"brazil.txt",
+6,
+"RNN - - 0.357"
+],
+"br.maeText": [
+0.347,
+"brazil.txt",
+6,
+"the MAE of 0.347 achieved"
+],
+"ra.csiQ": [
+0.0922,
+"rainnet.txt",
+12,
+"QERainNet 0.0922 0.3276 0.8863"
+],
+"ra.csiC": [
+0.082,
+"rainnet.txt",
+12,
+"RainNet 0.0820 0.3084 0.8996"
+],
+"ra.csiQ15": [
+0.1275,
+"rainnet.txt",
+12,
+"QERainNet 0.1275 0.3956 0.8416"
+],
+"ra.csiC15": [
+0.1291,
+"rainnet.txt",
+12,
+"RainNet 0.1291 0.3586 0.8322"
+],
+"dn.c20u": [
+0.9658,
+"downscaling.txt",
+7,
+"Classical Corrdiff 0.9658"
+],
+"dn.q20u": [
+0.925,
+"downscaling.txt",
+7,
+"n_circuit=9(nch = 9), A 0.9250"
+],
+"dn.c21u": [
+0.9733,
+"downscaling.txt",
+10,
+"Classical Corrdiff 0.9733"
+],
+"dn.q21u": [
+0.9871,
+"downscaling.txt",
+10,
+"nch = 9, A 0.9871"
+],
+"cl.n": [
+10,
+"schwabe.txt",
+4,
+"ten instances of classical (red, left) and quantum (blue, right) neural networks"
+],
+"cl.r2Clo": [
+0.92,
+"schwabe.txt",
+4,
+"R2 between 0.92 and 0.94 for the"
+],
+"cl.r2Chi": [
+0.94,
+"schwabe.txt",
+4,
+"R2 between 0.92 and 0.94 for the"
+],
+"cl.r2Qlo": [
+0.89,
+"schwabe.txt",
+4,
+"between 0.89 and 0.91 for the quantum"
+],
+"cl.r2Qhi": [
+0.91,
+"schwabe.txt",
+4,
+"between 0.89 and 0.91 for the quantum"
+],
+"mi.r2Q": [
+0.489,
+"herbort.txt",
+6,
+"best QNN model exhibiting a score of 0.489"
+],
+"mi.r2C": [
+0.585,
+"herbort.txt",
+6,
+"0.56 with best trial 0.585"
+],
+"mi.hoursQ": [
+18,
+"herbort.txt",
+9,
+"QNN required close to 18 hours while the FCNN training took less than 5 minutes"
+],
+"mi.minC": [
+5,
+"herbort.txt",
+9,
+"QNN required close to 18 hours while the FCNN training took less than 5 minutes"
+],
+"ns.nodes": [
+10000,
+"ninespin.txt",
+5,
+"accuracy than ESN(10000)"
+],
+"ns.test": [
+600,
+"ninespin.txt",
+4,
+"374 washout steps, 600 training steps, and 600 testing steps"
+],
+"ka.majority": [
+0.91,
+"kalu.txt",
+15,
+"No Flood: 91%"
+],
+"ka.accQ": [
+0.718,
+"kalu.txt",
+17,
+"HQC-PINN (8q, 3L) 71.8"
+],
+"ka.accC": [
+0.694,
+"kalu.txt",
+17,
+"cPINN 69.4"
+],
+"ka.accRF": [
+0.903,
+"kalu.txt",
+17,
+"Random Forest 90.3"
+],
+"pa.nse": [
+0.88,
+"pamba.txt",
+1,
+"NSE of 0.88"
+],
+"fe.tasks": [
+27,
+"fellner.txt",
+1,
+"three chaotic systems across 27 time series prediction tasks"
+],
+"bo.models": [
+12,
+"bowles.txt",
+1,
+"systematically tests 12 popular quantum"
+],
+"bo.sets": [
+160,
+"bowles.txt",
+1,
+"used to create 160 individual datasets"
+],
+"ka2.papers": [
+329,
+"kapoor.txt",
+1,
+"collectively affecting 329 papers"
+],
+"ka2.fields": [
+17,
+"kapoor.txt",
+1,
+"we find 17 fields where errors have been"
+],
+"dev.ion1": [
+3e-05,
+"quantinuum_helios.txt",
+4,
+"1-qubit gate infidelity 0.3"
+],
+"dev.ion2": [
+0.0008,
+"quantinuum_helios.txt",
+4,
+"2-qubit gate infidelity 8"
+],
+"dev.ionm": [
+0.0005,
+"quantinuum_helios.txt",
+4,
+"State preparation and measurement (SPAM) error 5"
+],
+"dev.ionw": [
+0.0006,
+"quantinuum_helios.txt",
+4,
+"Memory error per qubit at average depth-1 circuit 6"
+],
+"dev.sc": [
+0.0027,
+"mcmit.txt",
+3,
+"2-qubit gate 1.6e-2-2.7e-3"
+],
+"dev.scm": [
+0.004,
+"mcmit.txt",
+3,
+"Measurement 4e-3-3e-2"
+],
+"dev.sc1": [
+0.0002,
+"mcmit.txt",
+3,
+"1-qubit gate 2e-4"
+],
+"dev.read": [
+1560,
+"mcmit.txt",
+4,
+"readout length spans 1560-2584ns"
+],
+"dev.gate": [
+68,
+"mcmit.txt",
+4,
+"two-qubit gate only spans 68-88ns"
+],
+"dev.feed": [
+500,
+"mcmit.txt",
+4,
+"IBM reports a 500ns feedback latency"
+],
+"ma.shots": [
+100000,
+"markov.txt",
+20,
+"we use 100, 000 shots"
+],
+"qt.parC": [
+40451,
+"qtlstm.txt",
+3,
+"using a total of 40,451 parameters"
+],
+"qt.parQ": [
+18830,
+"qtlstm.txt",
+3,
+"significantly fewer parameters (18,830)"
+],
+"qk.parQ": [
+209,
+"qklstm.txt",
+6,
+"requires only 209 trainable parameters"
+],
+"qk.parC": [
+1873,
+"qklstm.txt",
+6,
+"compared to 1,873 parameters in the standard LSTM"
+],
+"br.runs": [
+10,
+"brazil.txt",
+4,
+"obtained from 10 runs of each experiment"
+],
+"ka.ent": [
+0.691,
+"kalu.txt",
+19,
+"Entanglement (product state only) 69.1"
+],
+"ns.train": [
+600,
+"ninespin.txt",
+4,
+"374 washout steps, 600 training steps, and 600 testing steps"
+],
+"cl.parQ": [
+200,
+"schwabe.txt",
+3,
+"200 resp. 201 trainable parameters"
+],
+"zh.qubits": [
+60,
+"zhao.txt",
+1,
+"fewer than 60 logical qubits"
+],
+"mz.acc": [
+0.919,
+"ar5iv version of arXiv:2302.08270",
+"Table I",
+"RBF kernel 0.919 at 1,280 training points"
+],
+"mz.accQ": [
+0.911,
+"ar5iv version of arXiv:2302.08270",
+"Table I",
+"best quantum kernel listed 0.911 at 1,280 training points"
+],
+"mz.rep": [
+20,
+"ar5iv version of arXiv:2302.08270",
+"Sect. IV-B",
+"we randomly sample 20 sets (which remain unchanged across all investigated SVM models)"
+],
+"bo.ent": [
+"yes",
+"bowles.txt",
+1,
+"removing entanglement from a quantum model often results in as good or better performance"
+],
+"bo.out": [
+"yes",
+"bowles.txt",
+1,
+"out-of-the-box classical machine learning models outperform the quantum classi"
+],
+"dn.text": [
+"yes",
+"downscaling.txt",
+10,
+"the classical baseline remains best on average for all four metrics"
+],
+"th.text": [
+"yes",
+"thanasilp.txt",
+1,
+"exponentially concentrated (in the number of qubits)"
+],
+"hu.text": [
+"yes",
+"powerdata.txt",
+1,
+"classical machine learning models can be competitive with quantum models even if they are tailored to quantum problems"
+],
+"el.text": [
+"yes",
+"elliott.txt",
+1,
+"must devote unboundedly many bits to tracking the past"
+],
+"mk.text": [
+"yes",
+"markov.txt",
+1,
+"any QHMM can be implemented as a quantum circuit with mid-circuit measurement"
+],
+"fe.text": [
+"yes",
+"fellner.txt",
+1,
+"quantum models struggle to match the accuracy of simple classical counterparts of comparable complexity"
+],
+"cl.text": [
+"yes",
+"schwabe.txt",
+5,
+"found in limited tests that the quantum models"
+],
+"zh.text": [
+"yes",
+"zhao.txt",
+1,
+"requires exponentially larger size"
+],
+"qk.def": [
+"yes",
+"qklstm.txt",
+5,
+"measures the proportion of variance in the"
+],
+"mi.trial": [
+"yes",
+"herbort.txt",
+6,
+"marks the R2 test performance of a single HPO trial"
+],
+"qt.none": [
+0.8575,
+"qtlstm.txt",
+3,
+"85.75% of the time"
+],
+"qt.slight": [
+"yes",
+"qtlstm.txt",
+3,
+"slightly less frequently"
+],
+"ns.delhi": [
+"yes",
+"ninespin.txt",
+16,
+"daily weather data for Delhi, India"
+],
+"ra.copy": [
+"yes",
+"rainnet.txt",
+15,
+"the backbone with a classical Bridge"
+],
+"kr.basins": [
+531,
+"hess.copernicus.org/articles/23/5089/2019",
+"abstract",
+"a single LSTM trained on 531 basins"
+],
+"ga.basins": [
+516,
+"hess.copernicus.org/articles/25/2045/2021",
+"abstract",
+"516 basins across the continental United States"
+],
+"ne.lead": [
+5,
+"arxiv.org/abs/2307.16104",
+"abstract",
+"up to a 5-day lead time"
+],
+"ra.seC": [
+3146448,
+"rainnet.txt",
+7,
+"branches contain 3,146,448 parameters in total"
+],
+"ra.seQ": [
+251032,
+"rainnet.txt",
+7,
+"replacements contain 251,032, a reduction of"
+],
+"zb.test": [
+60,
+"link.springer.com/article/10.1007/s00477-026-03383-z",
+"Sect. on experimental configurations",
+"the final 60 months (January 2006 to December 2010) were reserved"
+],
+"zb.qubits": [
+4,
+"link.springer.com/article/10.1007/s00477-026-03383-z",
+"abstract",
+"a static 4-qubit system"
+],
+"zb.seed": [
+"yes",
+"link.springer.com/article/10.1007/s00477-026-03383-z",
+"Sect. 2.7",
+"pseudo-random initialization controlled by seed 42"
+],
+"zb.esn": [
+"yes",
+"link.springer.com/article/10.1007/s00477-026-03383-z",
+"abstract",
+"ESN achieved slightly lower errors throughout"
+],
+"zb.bpnn": [
+"yes",
+"link.springer.com/article/10.1007/s00477-026-03383-z",
+"abstract",
+"QRC consistently outperformed BPNN"
+],
+"zb.ablation": [
+"yes",
+"link.springer.com/article/10.1007/s00477-026-03383-z",
+"conclusions, future work",
+"Conducting systematically designed ablation experiments to isolate the specific contributions of dual-axis encoding, cyclic entanglement topologies"
+]
+}

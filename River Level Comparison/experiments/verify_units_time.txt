@@ -1,0 +1,3 @@
+05480500: archive unit m; best time shift 0 h; correlation of 3-hour changes 1.00000; feet per archive unit 3.2808; constant offset +0.00 ft; 21006 hours compared
+05464500: archive unit m; best time shift 0 h; correlation of 3-hour changes 1.00000; feet per archive unit 3.2808; constant offset -1.50 ft; 24710 hours compared
+units and time stamps agree

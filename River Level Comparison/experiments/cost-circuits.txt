@@ -1,0 +1,4 @@
+2 states: direct circuit 3 qubits, two-qubit gates 10 (10-10), 2 readings | measure-and-adapt 2 qubits, 2 two-qubit gates, 2 readings | 40 rivers
+3 states: direct circuit 4 qubits, two-qubit gates 57 (57-57), 2 readings | measure-and-adapt 3 qubits, 10 two-qubit gates, 2 readings | 40 rivers
+4 states: direct circuit 4 qubits, two-qubit gates 57 (57-57), 2 readings | measure-and-adapt 3 qubits, 10 two-qubit gates, 2 readings | 40 rivers
+16 s

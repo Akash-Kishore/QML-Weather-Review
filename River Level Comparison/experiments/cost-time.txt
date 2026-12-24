@@ -1,0 +1,15 @@
+quantum 2      stored numbers   3, multiplications per step   20,    89.6 nanoseconds per step (middle half 84.2-113.9)
+quantum 3      stored numbers   8, multiplications per step   90,   153.7 nanoseconds per step (middle half 131.0-242.9)
+quantum 4      stored numbers  15, multiplications per step  272,   326.4 nanoseconds per step (middle half 280.0-401.5)
+classical 2    stored numbers   1, multiplications per step    6,    82.5 nanoseconds per step (middle half 77.4-101.2)
+classical 3    stored numbers   2, multiplications per step   12,    87.5 nanoseconds per step (middle half 80.5-112.1)
+classical 4    stored numbers   3, multiplications per step   20,    93.7 nanoseconds per step (middle half 85.3-122.4)
+classical 5    stored numbers   4, multiplications per step   30,    95.0 nanoseconds per step (middle half 89.2-118.0)
+classical 9    stored numbers   8, multiplications per step   90,   148.8 nanoseconds per step (middle half 133.1-183.5)
+classical 16   stored numbers  15, multiplications per step  272,   311.6 nanoseconds per step (middle half 274.6-379.0)
+quantum 2: 14 s to train 20 starts
+classical 2: 11 s to train 20 starts
+quantum 3: 27 s to train 20 starts
+classical 3: 14 s to train 20 starts
+quantum 4: 43 s to train 20 starts
+classical 4: 16 s to train 20 starts

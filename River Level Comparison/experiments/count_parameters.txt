@@ -1,0 +1,14 @@
+quantum 2 states, sequences up to 4 steps: rank [(21, 0.013085023311352771, 2.772720924728125e-16), (21, 0.01590947416591107, 5.129247753400892e-16)]; rule-file count 25, without operator phases 21
+quantum 2 states, sequences up to 5 steps: rank [(21, 0.01413938717654293, 3.620241828181263e-16), (21, 0.0181540928383148, 5.244768135873755e-16)]; rule-file count 25, without operator phases 21
+quantum 3 states, sequences up to 4 steps: rank [(51, 0.014865457305064604, 5.938951815073015e-16), (51, 0.008792639448463547, 5.128664485362106e-16)]; rule-file count 55, without operator phases 51
+quantum 3 states, sequences up to 5 steps: rank [(51, 0.019255043604700265, 5.844804905183674e-16), (51, 0.011636215228826293, 5.050599071620755e-16)]; rule-file count 55, without operator phases 51
+quantum 4 states, sequences up to 4 steps: rank [(93, 0.01012167667266616, 4.672953001816149e-16), (93, 0.0077489907693294845, 3.327947309870389e-16)]; rule-file count 97, without operator phases 93
+quantum 4 states, sequences up to 5 steps: rank [(93, 0.014160764557273347, 4.93624939711873e-16), (93, 0.010936692261900338, 3.4973285428061727e-16)]; rule-file count 97, without operator phases 93
+classical 2 states, sequences up to 4 steps: rank [(13, 0.0019086889831029111, 1.430641139408256e-16), (13, 0.008480209702951685, 1.441158978382522e-16)]; rule-file count 14, without operator phases 14
+classical 2 states, sequences up to 5 steps: rank [(13, 0.002015980783500761, 1.1569753001493335e-16), (13, 0.008992492147970365, 1.8747867231954295e-16)]; rule-file count 14, without operator phases 14
+classical 3 states, sequences up to 4 steps: rank [(29, 0.0006135433416421046, 1.4488487009518123e-16), (29, 0.001430531058627072, 1.0980864034968852e-16)]; rule-file count 33, without operator phases 33
+classical 3 states, sequences up to 5 steps: rank [(29, 0.000656297891333482, 2.482720717107091e-16), (29, 0.001513129726819997, 1.7395020162840552e-16)]; rule-file count 33, without operator phases 33
+classical 4 states, sequences up to 4 steps: rank [(51, 0.00019756319682855505, 1.857586868201357e-16), (51, 0.00101843319232216, 1.1085968201828322e-16)]; rule-file count 60, without operator phases 60
+classical 4 states, sequences up to 5 steps: rank [(51, 0.00021305565294143266, 2.179716404514387e-16), (51, 0.0010661166069868585, 1.7839515794997127e-16)]; rule-file count 60, without operator phases 60
+classical 5 states, sequences up to 4 steps: rank [(79, 1.6550923991841186e-05, 1.3872766554252246e-16), (79, 1.4178907513690415e-05, 1.0332266006462123e-16)]; rule-file count 95, without operator phases 95
+classical 5 states, sequences up to 5 steps: rank [(79, 2.750141438652454e-05, 1.2861393518593618e-16), (79, 2.5332741749958988e-05, 1.317137539625841e-16)]; rule-file count 95, without operator phases 95

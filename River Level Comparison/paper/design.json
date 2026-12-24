@@ -1,0 +1,707 @@
+{
+"archive": [
+5767,
+"new-rivers/choose.txt",
+"5767 gauge files read"
+],
+"unused": [
+5727,
+"new-rivers/choose.txt",
+"not used before: 5727 left"
+],
+"complete": [
+3370,
+"new-rivers/choose.txt",
+"85% of hours present in both periods: 3370 left"
+],
+"moves": [
+3321,
+"new-rivers/choose.txt",
+"level moves: 3321 left"
+],
+"eligible": [
+3184,
+"new-rivers/choose.txt",
+"not tidal or on a daily cycle: 3184 left"
+],
+"rivers": [
+40,
+"RULES-2-3.md",
+"The first 40 are taken, with at most 4 per two-digit number prefix"
+],
+"prefixmax": [
+4,
+"RULES-2-3.md",
+"at most 4 per two-digit number prefix"
+],
+"present": [
+0.85,
+"RULES-2-3.md",
+"At least 85% of hours present in 2012-2020, and at least 85% in 2021-2024"
+],
+"moveshare": [
+0.05,
+"RULES-2-3.md",
+"at least 5% of 3-hour steps change by more than 0.02 ft"
+],
+"steady": [
+0.02,
+"RULES-2-3.md",
+"steady (within 0.02 ft)"
+],
+"tidecorr": [
+0.5,
+"RULES-2-3.md",
+"one 12 or 24 hours earlier is below 0.5"
+],
+"jump": [
+10,
+"RULES-2-3.md",
+"A one-hour jump above 10 ft that reverses within 3 hours is treated as missing"
+],
+"gap": [
+3,
+"DEVLOG.md",
+"Up to 3 missing hours are filled in a straight line"
+],
+"devrivers": [
+8,
+"RULES-2-3.md",
+"All code is finished on the eight development rivers first"
+],
+"minevents": [
+5,
+"RULES-1-4-FINAL.md",
+"at least 5 separate high-water events in 2012-2020 and at least 5 in 2021-2024"
+],
+"usable": [
+0.6,
+"RULES-1-4-FINAL.md",
+"at least 60% of 3-hour rows usable in each period"
+],
+"high": [
+95,
+"RULES-1-4-FINAL.md",
+"High water = 95th percentile of the level in 2012-2018"
+],
+"reps": [
+2000,
+"RULES-2-3.md",
+"95% ranges: 2,000 resamples of rivers and time blocks together (9 days in experiment 2, 14 days in experiment 3)"
+],
+"blockmem": [
+9,
+"RULES-2-3.md",
+"9 days in experiment 2, 14 days in experiment 3"
+],
+"blocklong": [
+14,
+"RULES-1-4-FINAL.md",
+"14-day calendar blocks shared by all rivers"
+],
+"need": [
+0.75,
+"RULES-2-3.md",
+"better on at least 75% of rivers"
+],
+"starts": [
+20,
+"RULES-2-3.md",
+"20 random starts per model"
+],
+"lead": [
+24,
+"RULES.md",
+"will it reach that level within 24 hours?"
+],
+"hist": [
+72,
+"RULES.md",
+"past 72-hour maximum minus level now; past 72-hour mean"
+],
+"inputs": [
+6,
+"RULES.md",
+"Six inputs, all from the river's own past"
+],
+"qubits1": [
+6,
+"RULES.md",
+"6-qubit kernel with pairwise entanglement, two repetitions"
+],
+"draws": [
+20,
+"RULES.md",
+"20 random draws each"
+],
+"folds": [
+3,
+"RULES.md",
+"3 folds, grouped by 7-day block, scored by average precision"
+],
+"foldblock": [
+7,
+"RULES.md",
+"3 folds, grouped by 7-day block"
+],
+"main1": [
+100,
+"RULES-1-4-FINAL.md",
+"main size 100"
+],
+"trendweight": [
+8,
+"RULES.md",
+"level now plus 8 times the last 3-hour rise"
+],
+"shots1": [
+1000,
+"RULES-1-4-FINAL.md",
+"size 100 with 1,000 simulated measurements per kernel entry"
+],
+"nbw": [
+8,
+"RULES-1-4-FINAL.md",
+"bandwidth 0.03, 0.06, 0.1, 0.15, 0.2, 0.3, 0.6, 1.2"
+],
+"layers4": [
+4,
+"RULES.md",
+"6 qubits, 4 layers, ring entanglement, 79 parameters"
+],
+"parq4": [
+79,
+"RULES.md",
+"ring entanglement, 79 parameters"
+],
+"parn4": [
+81,
+"RULES.md",
+"tanh network (81)"
+],
+"rows4": [
+6000,
+"RULES.md",
+"6,000 training rows, 20 random starts"
+],
+"steps4": [
+1500,
+"RULES-1-4-FINAL.md",
+"1,500 training steps for every model instead of 500"
+],
+"settings4": [
+4,
+"RULES.md",
+"Every model gets four settings"
+],
+"window": [
+96,
+"RULES-2-3.md",
+"96-step windows with the first 24 steps as warm-up"
+],
+"warm": [
+24,
+"RULES-2-3.md",
+"96-step windows with the first 24 steps as warm-up"
+],
+"bigpct": [
+75,
+"RULES-2-3.md",
+"above the 75th percentile of training rises"
+],
+"steps2": [
+1500,
+"DEVLOG.md",
+"Training length, experiment 2: 1,500 steps for every model"
+],
+"parq2": [
+25,
+"RULES-2-3.md",
+"quantum 2, 3, 4 states (25, 55, 97)"
+],
+"parq3": [
+55,
+"RULES-2-3.md",
+"quantum 2, 3, 4 states (25, 55, 97)"
+],
+"parq4s": [
+97,
+"RULES-2-3.md",
+"quantum 2, 3, 4 states (25, 55, 97)"
+],
+"parc3": [
+33,
+"RULES-2-3.md",
+"classical 3, 4, 5 states (33, 60, 95)"
+],
+"parc4": [
+60,
+"RULES-2-3.md",
+"classical 3, 4, 5 states (33, 60, 95)"
+],
+"parc5": [
+95,
+"RULES-2-3.md",
+"classical 3, 4, 5 states (33, 60, 95)"
+],
+"chainmax": [
+5,
+"RULES-2-3.md",
+"a chain that remembers the last 1 to 5 steps"
+],
+"retrain": [
+3,
+"RULES-2-3.md",
+"retrained on the three years before it"
+],
+"extra": [
+0.5,
+"RULES-2-3.md",
+"added as 50% extra rows"
+],
+"toprises": [
+0.05,
+"RULES-2-3.md",
+"the largest 5% of rises"
+],
+"rounds": [
+100,
+"DEVLOG.md",
+"Boosted trees, absolute-error loss, 100 rounds"
+],
+"lastchanges": [
+8,
+"RULES-2-3.md",
+"correction from the last eight 3-hour changes"
+],
+"ionp1": [
+3e-05,
+"RULES-5.md",
+"Ion trap: 0.00003, 0.0008, 0.0005, 0.0006"
+],
+"ionp2": [
+0.0008,
+"RULES-5.md",
+"Ion trap: 0.00003, 0.0008, 0.0005, 0.0006"
+],
+"ionpm": [
+0.0005,
+"RULES-5.md",
+"Ion trap: 0.00003, 0.0008, 0.0005, 0.0006"
+],
+"ionpw": [
+0.0006,
+"RULES-5.md",
+"Ion trap: 0.00003, 0.0008, 0.0005, 0.0006"
+],
+"goodp1": [
+0.0002,
+"RULES-5.md",
+"Superconducting, good end: 0.0002, 0.0027, 0.004, 0.003"
+],
+"goodp2": [
+0.0027,
+"RULES-5.md",
+"Superconducting, good end: 0.0002, 0.0027, 0.004, 0.003"
+],
+"goodpm": [
+0.004,
+"RULES-5.md",
+"Superconducting, good end: 0.0002, 0.0027, 0.004, 0.003"
+],
+"goodpw": [
+0.003,
+"RULES-5.md",
+"Superconducting, good end: 0.0002, 0.0027, 0.004, 0.003"
+],
+"poorp1": [
+0.0002,
+"RULES-5.md",
+"Superconducting, poor end: 0.0002, 0.016, 0.03, 0.01"
+],
+"poorp2": [
+0.016,
+"RULES-5.md",
+"Superconducting, poor end: 0.0002, 0.016, 0.03, 0.01"
+],
+"poorpm": [
+0.03,
+"RULES-5.md",
+"Superconducting, poor end: 0.0002, 0.016, 0.03, 0.01"
+],
+"poorpw": [
+0.01,
+"RULES-5.md",
+"Superconducting, poor end: 0.0002, 0.016, 0.03, 0.01"
+],
+"sweeplo": [
+0.0003,
+"RULES-5.md",
+"error e = 0.0003, 0.001, 0.003, 0.01, 0.03"
+],
+"sweep2": [
+0.001,
+"RULES-5.md",
+"error e = 0.0003, 0.001, 0.003, 0.01, 0.03"
+],
+"sweep3": [
+0.003,
+"RULES-5.md",
+"error e = 0.0003, 0.001, 0.003, 0.01, 0.03"
+],
+"sweep4": [
+0.01,
+"RULES-5.md",
+"error e = 0.0003, 0.001, 0.003, 0.01, 0.03"
+],
+"sweephi": [
+0.03,
+"RULES-5.md",
+"error e = 0.0003, 0.001, 0.003, 0.01, 0.03"
+],
+"matchtol": [
+1e-06,
+"RULES-5.md",
+"saved experiment 2 score to within 0.000001 bits"
+],
+"runsmin": [
+100,
+"RULES-5.md",
+"Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"
+],
+"runsmax": [
+10000000,
+"RULES-5.md",
+"Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"
+],
+"widesteady": [
+0.05,
+"RULES-6.md",
+"Wide: steady means within 0.05 ft; a big rise is above the 90th percentile"
+],
+"widepct": [
+90,
+"RULES-6.md",
+"Wide: steady means within 0.05 ft; a big rise is above the 90th percentile"
+],
+"narrowsteady": [
+0.01,
+"RULES-6.md",
+"Narrow: steady means within 0.01 ft; a big rise is above the 50th percentile"
+],
+"narrowpct": [
+50,
+"RULES-6.md",
+"Narrow: steady means within 0.01 ft; a big rise is above the 50th percentile"
+],
+"ft2m": [
+0.3048,
+"choose.py",
+"'m': 1 / .3048"
+],
+"sizeb": [
+250,
+"RULES-1-4-FINAL.md",
+"sizes 50, 100, 250, 1,000"
+],
+"sizea": [
+50,
+"RULES-1-4-FINAL.md",
+"sizes 50, 100, 250, 1,000"
+],
+"sizec": [
+1000,
+"RULES-1-4-FINAL.md",
+"sizes 50, 100, 250, 1,000"
+],
+"bwlo": [
+0.03,
+"RULES-1-4-FINAL.md",
+"bandwidth 0.03, 0.06, 0.1, 0.15, 0.2, 0.3, 0.6, 1.2"
+],
+"bwhi": [
+1.2,
+"RULES-1-4-FINAL.md",
+"bandwidth 0.03, 0.06, 0.1, 0.15, 0.2, 0.3, 0.6, 1.2"
+],
+"oldsteps4": [
+500,
+"RULES-1-4-FINAL.md",
+"1,500 training steps for every model instead of 500"
+],
+"eventgap": [
+72,
+"choose_final.py",
+"(np.diff(p)>72)"
+],
+"em": [
+80,
+"memory_models.py",
+"em_steps=80"
+],
+"batch2": [
+64,
+"memory_models.py",
+"batch=64"
+],
+"lrc": [
+0.1,
+"memory_models.py",
+"lr = .1 if kind == 'classical' else .03"
+],
+"lrq": [
+0.03,
+"memory_models.py",
+"lr = .1 if kind == 'classical' else .03"
+],
+"smooth": [
+4,
+"exp2.py",
+"orders=5, a=4."
+],
+"repeats3": [
+20,
+"RULES-2-3.md",
+"20 repeats with different random starts."
+],
+"steps3": [
+600,
+"DEVLOG.md",
+"memories** use 600 steps"
+],
+"corrounds": [
+50,
+"exp3.py",
+"max_iter=50, max_leaf_nodes=8"
+],
+"corleaves": [
+8,
+"exp3.py",
+"max_iter=50, max_leaf_nodes=8"
+],
+"val4": [
+1500,
+"exp4_final.py",
+"pick(0,6000),pick(1,1500),pick(2,2500)"
+],
+"test4": [
+2500,
+"exp4_final.py",
+"pick(0,6000),pick(1,1500),pick(2,2500)"
+],
+"hidden4": [
+10,
+"exp4_final.py",
+"if kind=='network': h=10;"
+],
+"lr4": [
+0.02,
+"exp4_final.py",
+"torch.optim.Adam(P,lr=.02)"
+],
+"batch4": [
+128,
+"exp4_final.py",
+"torch.randint(len(Xa),(S,128)"
+],
+"pen4": [
+0.003,
+"RULES.md",
+"penalty 0 or 0.003"
+],
+"pen4n": [
+0.01,
+"RULES.md",
+"Network: penalty 0, 0.001, 0.003, 0.01."
+],
+"pen4a": [
+0.001,
+"RULES.md",
+"Network: penalty 0, 0.001, 0.003, 0.01."
+],
+"tol4": [
+0.01,
+"RULES-1-4-FINAL.md",
+"R2 no more than 0.01 below every control"
+],
+"hmax": [
+24,
+"RULES-5.md",
+"h (0-8, 10, 12, 14, 16, 20, 24)"
+],
+"starts6": [
+20,
+"RULES-6.md",
+"1,500 steps, 20 starts"
+],
+"models5": [
+360,
+"DEVLOG.md",
+"All 360 models rebuilt; the 280 from experiment 2"
+],
+"models2": [
+280,
+"DEVLOG.md",
+"All 360 models rebuilt; the 280 from experiment 2"
+],
+"wait": [
+2.2,
+"RULES-5.md",
+"about 2.2 microseconds of reading and feedback"
+],
+"cohlo": [
+100,
+"RULES-5.md",
+"coherence time of 100 to 350 microseconds"
+],
+"cohhi": [
+350,
+"RULES-5.md",
+"coherence time of 100 to 350 microseconds"
+],
+"parc2": [
+14,
+"count_parameters.txt",
+"classical 2 states, sequences up to 5 steps: rank [(13, 0.002015980783500761, 1.1569753001493335e-16), (13, 0.008992492147970365, 1.8747867231954295e-16)]; rule-file count 14"
+],
+"useq2": [
+21,
+"count_parameters.txt",
+"quantum 2 states, sequences up to 5 steps: rank [(21,"
+],
+"useq3": [
+51,
+"count_parameters.txt",
+"quantum 3 states, sequences up to 5 steps: rank [(51,"
+],
+"useq4": [
+93,
+"count_parameters.txt",
+"quantum 4 states, sequences up to 5 steps: rank [(93,"
+],
+"usec2": [
+13,
+"count_parameters.txt",
+"classical 2 states, sequences up to 5 steps: rank [(13,"
+],
+"usec3": [
+29,
+"count_parameters.txt",
+"classical 3 states, sequences up to 5 steps: rank [(29,"
+],
+"usec4": [
+51,
+"count_parameters.txt",
+"classical 4 states, sequences up to 5 steps: rank [(51,"
+],
+"usec5": [
+79,
+"count_parameters.txt",
+"classical 5 states, sequences up to 5 steps: rank [(79,"
+],
+"v.python": [
+"3.13.18",
+"environment.txt",
+"Python 3.13.18"
+],
+"v.numpy": [
+"2.1.3",
+"environment.txt",
+"numpy 2.1.3"
+],
+"v.sklearn": [
+"1.6.1",
+"environment.txt",
+"scikit-learn 1.6.1"
+],
+"v.torch": [
+"2.14.0",
+"environment.txt",
+"torch 2.14.0"
+],
+"v.numba": [
+"0.61.0",
+"environment.txt",
+"numba 0.61.0"
+],
+"v.cirq": [
+"1.6.1",
+"environment.txt",
+"cirq-core 1.6.1"
+],
+"v.qiskit": [
+"2.2.3",
+"environment.txt",
+"qiskit 2.2.3"
+],
+"v.cpu": [
+"Intel Core i5-13450HX",
+"environment.txt",
+"i5-13450HX"
+],
+"seedsheld": [
+11,
+"DEVLOG.md",
+"The 50-case label is \"hurts\" under 11 of 12 other resampling seeds"
+],
+"seedsall": [
+12,
+"DEVLOG.md",
+"The 50-case label is \"hurts\" under 11 of 12 other resampling seeds"
+],
+"dev4.q0": [
+0.034,
+"DEVLOG.md",
+"Importance spread went from 0.034 to 0.037 (quantum), 0.030 to 0.023 (no entanglement), 0.057 to 0.042 (network)"
+],
+"dev4.q1": [
+0.037,
+"DEVLOG.md",
+"Importance spread went from 0.034 to 0.037 (quantum), 0.030 to 0.023 (no entanglement), 0.057 to 0.042 (network)"
+],
+"dev4.n0": [
+0.057,
+"DEVLOG.md",
+"0.057 to 0.042 (network)"
+],
+"dev4.n1": [
+0.042,
+"DEVLOG.md",
+"0.057 to 0.042 (network)"
+],
+"dev4.rivers": [
+3,
+"DEVLOG.md",
+"500 against 1,500 steps on three rivers, unpenalised setting"
+],
+"runs3": [
+1000,
+"RULES-5.md",
+"Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"
+],
+"runs4": [
+10000,
+"RULES-5.md",
+"Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"
+],
+"runs5": [
+100000,
+"RULES-5.md",
+"Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"
+],
+"runs6": [
+1000000,
+"RULES-5.md",
+"Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"
+],
+"Million": [
+"One million",
+"RULES-5.md",
+"Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"
+],
+"two": [
+2,
+"RULES-1-4-FINAL.md",
+"leaving out the 40 rivers of experiments 2 and 3"
+]
+}

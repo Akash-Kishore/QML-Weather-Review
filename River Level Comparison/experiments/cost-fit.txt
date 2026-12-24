@@ -1,0 +1,11 @@
+40 rivers, 360 models ready; largest difference from the saved experiment 2 score 6.784092285716525e-07
+quantum 2      test bits 0.9723  training seconds 4
+quantum 3      test bits 0.9031  training seconds 5
+quantum 4      test bits 0.8803  training seconds 6
+classical 2    test bits 1.0080  training seconds 2
+classical 3    test bits 0.9234  training seconds 2
+classical 4    test bits 0.8968  training seconds 2
+classical 5    test bits 0.8834  training seconds 3
+classical 9    test bits 0.8653  training seconds 58
+classical 16   test bits 0.8515  training seconds 91
+701 s

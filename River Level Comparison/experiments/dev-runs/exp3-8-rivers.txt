@@ -1,0 +1,38 @@
+8 rivers, 20 river-years; big-rise windows: real 0.330, generated q3/c3/c4 [0.512 0.489 0.419]
+
+error as a share of the no-change error     all hours | largest 5% of rises | year-to-year change | spread between repeats
+no extra data                                  0.7490 | 0.6602 | 0.0380 | 0.0917
+extra: quantum 3                               0.7712 | 0.7085 | 0.0370 | 0.1137
+extra: classical 3                             0.7750 | 0.6995 | 0.0362 | 0.1167
+extra: classical 4                             0.7730 | 0.6847 | 0.0353 | 0.1342
+extra: repeated real                           0.7853 | 0.6356 | 0.0401 | 0.1701
+correct: quantum 3                             0.7490 | 0.6618 | 0.0432 | 0.1021
+correct: classical 3                           0.7486 | 0.6641 | 0.0435 | 0.0925
+correct: classical 4                           0.7496 | 0.6644 | 0.0425 | 0.0968
+correct: last 8 changes                        0.7513 | 0.6555 | 0.0481 | 0.0946
+
+3a quantum-generated extra data
+  minus no extra data            +0.0222 [+0.0068, +0.0371] better on 0/8   | large rises +0.0483 [+0.0327, +0.0629]
+  minus extra: classical 3       -0.0038 [-0.0079, -0.0008] better on 8/8   | large rises +0.0090 [+0.0028, +0.0155]
+  minus extra: classical 4       -0.0018 [-0.0097, +0.0042] better on 3/8   | large rises +0.0238 [+0.0129, +0.0374]
+  minus extra: repeated real     -0.0141 [-0.0366, +0.0048] better on 7/8   | large rises +0.0729 [+0.0510, +0.0958]
+  label: HURTS
+
+3b quantum-memory correction
+  minus no extra data            -0.0000 [-0.0081, +0.0073] better on 4/8   | large rises +0.0016 [-0.0093, +0.0150]
+  minus correct: classical 3     +0.0004 [-0.0020, +0.0027] better on 3/8   | large rises -0.0023 [-0.0080, +0.0035]
+  minus correct: classical 4     -0.0006 [-0.0028, +0.0013] better on 5/8   | large rises -0.0027 [-0.0074, +0.0006]
+  minus correct: last 8 changes  -0.0023 [-0.0078, +0.0019] better on 5/8   | large rises +0.0062 [-0.0017, +0.0156]
+  label: NO CLEAR DIFFERENCE
+
+by river (all hours)
+FortDodge     0.884 0.891 0.892 0.898 0.926 0.869 0.863 0.869 0.880
+CedarRapids   0.791 0.799 0.804 0.806 0.816 0.796 0.800 0.801 0.797
+ERKM7         0.777 0.813 0.822 0.828 0.839 0.782 0.781 0.782 0.781
+KINN7         0.516 0.528 0.530 0.524 0.550 0.513 0.513 0.513 0.513
+MRRM6         0.600 0.653 0.660 0.650 0.636 0.601 0.601 0.601 0.605
+WTVO1         0.821 0.831 0.833 0.829 0.839 0.829 0.829 0.829 0.828
+RMDV2         0.853 0.860 0.862 0.858 0.879 0.852 0.852 0.851 0.855
+Chehalis      0.751 0.794 0.796 0.792 0.796 0.749 0.750 0.751 0.753
+
+all 20 river-years finished, seconds each 205 (memory fits 41), total 838 s

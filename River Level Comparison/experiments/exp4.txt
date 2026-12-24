@@ -1,0 +1,38 @@
+
+spread in input importance (lower = steadier)
+quantum               0.0356     0.032 0.034 0.033 0.038 0.041 0.039 0.035 0.033
+no-entangle           0.0354  quantum minus this +0.0002 [-0.0166,+0.0153] quantum better 3/8   0.057 0.077 0.050 0.017 0.017 0.023 0.018 0.023
+network               0.0505  quantum minus this -0.0149 [-0.0216,-0.0067] quantum better 7/8   0.047 0.061 0.052 0.054 0.036 0.051 0.048 0.054
+network, no penalty   0.0542  quantum minus this -0.0187 [-0.0258,-0.0091] quantum better 7/8   0.061 0.061 0.052 0.054 0.036 0.051 0.056 0.063
+
+spread in predictions (lower = steadier)
+quantum               0.2459     0.280 0.254 0.173 0.294 0.299 0.244 0.172 0.251
+no-entangle           0.0958  quantum minus this +0.1501 [+0.1245,+0.1688] quantum better 0/8   0.114 0.089 0.095 0.105 0.111 0.078 0.061 0.113
+network               0.0875  quantum minus this +0.1584 [+0.1336,+0.1759] quantum better 0/8   0.081 0.102 0.069 0.105 0.117 0.094 0.052 0.079
+network, no penalty   0.0958  quantum minus this +0.1501 [+0.1261,+0.1669] quantum better 0/8   0.106 0.102 0.069 0.105 0.117 0.094 0.069 0.103
+
+R2 (higher = better)
+quantum               0.3910     0.307 0.346 0.376 0.637 0.592 0.189 0.265 0.415
+no-entangle           0.4325  quantum minus this -0.0414 [-0.0569,-0.0254] quantum better 0/8   0.335 0.346 0.413 0.671 0.641 0.262 0.339 0.453
+network               0.4303  quantum minus this -0.0393 [-0.0565,-0.0238] quantum better 0/8   0.362 0.357 0.388 0.668 0.641 0.275 0.314 0.437
+network, no penalty   0.4303  quantum minus this -0.0392 [-0.0558,-0.0240] quantum better 0/8   0.356 0.357 0.388 0.668 0.641 0.275 0.315 0.441
+
+chosen settings
+quantum [('wide', 0), ('wide', 0), ('wide', 0), ('wide', 0), ('wide', 0), ('near-zero', 0), ('wide', 0), ('wide', 0)]
+no-entangle [('wide', 0), ('wide', 0), ('wide', 0), ('wide', 0), ('wide', 0), ('wide', 0), ('wide', 0), ('wide', 0)]
+network [('std', 0.001), ('std', 0), ('std', 0), ('std', 0), ('std', 0), ('std', 0), ('std', 0.001), ('std', 0.001)]
+every setting: importance spread, prediction spread, R2
+quantum ('wide', 0) [0.0357 0.2465 0.39  ]
+quantum ('wide', 0.003) [0.0368 0.2632 0.3466]
+quantum ('near-zero', 0) [0.0335 0.2428 0.3846]
+quantum ('near-zero', 0.003) [0.0325 0.2265 0.3779]
+no-entangle ('wide', 0) [0.0354 0.0958 0.4325]
+no-entangle ('wide', 0.003) [0.048  0.1372 0.4193]
+no-entangle ('near-zero', 0) [0.0527 0.1036 0.4221]
+no-entangle ('near-zero', 0.003) [0.1138 0.1458 0.3949]
+network ('std', 0) [0.0542 0.0958 0.4303]
+network ('std', 0.001) [0.0441 0.0718 0.4308]
+network ('std', 0.003) [0.0315 0.0517 0.4261]
+network ('std', 0.01) [0.0146 0.0341 0.4087]
+seconds per 20-run job {'quantum': np.float64(103.7), 'no-entangle': np.float64(70.0), 'network': np.float64(1.1)}
+total 593 s

@@ -1,0 +1,2034 @@
+name,value,source
+e1.50.q,0.18366545052737462,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.noent,0.17805094754271342,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.noent.d,0.005614502984661207,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.noent.lo,-0.023825241454514368,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.noent.hi,0.03664368375177098,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.noent.w,25,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.noent.n,40,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.noent.worse,15,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.rbf,0.17567666192240639,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.rbf.d,0.007988788604968239,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.rbf.lo,-0.02339551326404198,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.rbf.hi,0.0401177423545992,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.rbf.w,28,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.rbf.n,40,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.rbf.worse,12,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.logit,0.18655031534688438,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.logit.d,-0.0028848648195097526,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.logit.lo,-0.038504884843793226,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.logit.hi,0.029672176201531366,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.logit.w,15,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.logit.n,40,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.logit.worse,25,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trees,0.15547198030176562,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trees.d,0.028193470225609002,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trees.lo,-0.014428299943136168,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trees.hi,0.07340106306577791,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trees.w,31,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trees.n,40,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trees.worse,9,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.level,0.1923023754588792,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.level.d,-0.008636924931504586,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.level.lo,-0.05725237439491295,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.level.hi,0.03346211953704016,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.level.w,17,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.level.n,40,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.level.worse,23,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trend,0.23651030844046442,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trend.d,-0.05284485791308979,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trend.lo,-0.09600822958258198,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trend.hi,-0.0016216381144151693,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trend.w,7,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trend.n,40,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.trend.worse,33,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.label,HURTS,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.pos,25.0,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.50.few,0,"experiments/fresh-rivers/exp1.txt, 50 cases"
+e1.100.q,0.21180501395305198,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.noent,0.203256252604542,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.noent.d,0.008548761348509987,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.noent.lo,-0.01746434888281083,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.noent.hi,0.04020063687067571,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.noent.w,29,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.noent.n,40,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.noent.worse,11,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.rbf,0.20166644084262417,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.rbf.d,0.010138573110427818,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.rbf.lo,-0.018880171547838005,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.rbf.hi,0.04241187556458581,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.rbf.w,26,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.rbf.n,40,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.rbf.worse,14,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.logit,0.20084756903266127,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.logit.d,0.010957444920390719,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.logit.lo,-0.02330218235588984,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.logit.hi,0.04341859403305438,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.logit.w,26,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.logit.n,40,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.logit.worse,14,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trees,0.19095726199793459,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trees.d,0.0208477519551174,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trees.lo,-0.018704263026567462,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trees.hi,0.06191653517895956,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trees.w,28,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trees.n,40,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trees.worse,12,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.level,0.1923023754588792,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.level.d,0.019502638494172775,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.level.lo,-0.028899018375989308,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.level.hi,0.0612397622037341,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.level.w,23,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.level.n,40,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.level.worse,17,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trend,0.23651030844046442,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trend.d,-0.024705294487412433,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trend.lo,-0.06586978139459684,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trend.hi,0.026537625397826104,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trend.w,8,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trend.n,40,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.trend.worse,32,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.shots,0.1518857064766974,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.shots.d,0.05991930747635457,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.shots.lo,0.03014849540983209,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.shots.hi,0.099054366558577,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.shots.w,40,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.shots.n,40,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.shots.worse,0,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.label,NO CLEAR DIFFERENCE,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.pos,50.0,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.100.few,0,"experiments/fresh-rivers/exp1.txt, 100 cases"
+e1.250.q,0.2338737588964773,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.noent,0.22949360665546434,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.noent.d,0.004380152241012958,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.noent.lo,-0.015306999604115204,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.noent.hi,0.02679245082254855,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.noent.w,30,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.noent.n,40,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.noent.worse,10,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.rbf,0.2265998282042812,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.rbf.d,0.00727393069219609,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.rbf.lo,-0.014469398070864876,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.rbf.hi,0.03242035113195747,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.rbf.w,31,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.rbf.n,40,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.rbf.worse,9,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.logit,0.21349067934977448,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.logit.d,0.02038307954670282,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.logit.lo,-0.009093404569086272,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.logit.hi,0.05557945094258608,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.logit.w,31,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.logit.n,40,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.logit.worse,9,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trees,0.233390294384226,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trees.d,0.00048346451225128595,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trees.lo,-0.035388507115995886,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trees.hi,0.03997897180854204,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trees.w,17,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trees.n,40,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trees.worse,23,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.level,0.1923023754588792,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.level.d,0.041571383437598086,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.level.lo,-0.0003176608219165877,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.level.hi,0.08110750657301187,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.level.w,26,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.level.n,40,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.level.worse,14,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trend,0.23651030844046442,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trend.d,-0.002636549543987121,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trend.lo,-0.03978956470184572,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trend.hi,0.04798911381618534,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trend.w,13,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trend.n,40,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.trend.worse,27,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.label,NO CLEAR DIFFERENCE,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.pos,125.0,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.250.few,0,"experiments/fresh-rivers/exp1.txt, 250 cases"
+e1.1000.q,0.25548089010121827,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.noent,0.25437964398929774,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.noent.d,0.0011012461119205286,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.noent.lo,-0.013377194461645718,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.noent.hi,0.015224661185082606,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.noent.w,23,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.noent.n,40,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.noent.worse,17,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.rbf,0.2531007079217579,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.rbf.d,0.0023801821794603994,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.rbf.lo,-0.01592160148217348,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.rbf.hi,0.020303736071629795,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.rbf.w,21,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.rbf.n,40,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.rbf.worse,19,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.logit,0.2250237570635149,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.logit.d,0.030457133037703366,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.logit.lo,0.004949969441264485,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.logit.hi,0.059226091783944036,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.logit.w,29,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.logit.n,40,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.logit.worse,11,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trees,0.2786039758873423,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trees.d,-0.023123085786124042,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trees.lo,-0.05050479861408183,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trees.hi,0.007117205792416422,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trees.w,9,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trees.n,40,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trees.worse,31,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.level,0.1923023754588792,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.level.d,0.06317851464233906,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.level.lo,0.022928269974839297,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.level.hi,0.09879173669509121,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.level.w,30,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.level.n,40,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.level.worse,10,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trend,0.23651030844046442,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trend.d,0.018970581660753855,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trend.lo,-0.015697634888358576,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trend.hi,0.06495780083591488,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trend.w,19,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trend.n,40,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.trend.worse,21,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.label,NO CLEAR DIFFERENCE,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.pos,430.725,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.1000.few,15,"experiments/fresh-rivers/exp1.txt, 1000 cases"
+e1.lead.min,0.008548761348509987,four trained controls at 100 cases
+e1.lead.max,0.0208477519551174,four trained controls at 100 cases
+e1.wins.min,26,four trained controls at 100 cases
+e1.wins.max,29,four trained controls at 100 cases
+e1.ent.min,0.0011012461119205286,four sizes
+e1.ent.max,0.008548761348509987,four sizes
+e1.rows,422223,fresh-rivers/exp1/*.npz ntest
+e1.events,1137,"fresh-rivers/features.npz, separate events in test years"
+e1.posshare,0.026376129843187834,"fresh-rivers/features.npz, share of positive test cases, mean over rivers"
+e1.posmin,0.0048383975227404685,fresh-rivers/features.npz
+e1.posmax,0.09293532338308458,fresh-rivers/features.npz
+e1.shotruns,100000,"size 100 x 1,000 measurements per kernel entry"
+e2.windows,6054,new-rivers/exp2.txt
+e2.q2,0.9722946416810541,new-rivers/exp2.txt
+e2.q2.mean20,0.9797536413929915,new-rivers/exp2.txt
+e2.q3,0.903108295396092,new-rivers/exp2.txt
+e2.q3.mean20,0.916607064817254,new-rivers/exp2.txt
+e2.q4,0.8802583970687952,new-rivers/exp2.txt
+e2.q4.mean20,0.8947978868345683,new-rivers/exp2.txt
+e2.c2,1.0079848522245196,new-rivers/exp2.txt
+e2.c2.mean20,1.0097046762602593,new-rivers/exp2.txt
+e2.c3,0.9233592786290619,new-rivers/exp2.txt
+e2.c3.mean20,0.9265555128867019,new-rivers/exp2.txt
+e2.c4,0.8968263253447134,new-rivers/exp2.txt
+e2.c4.mean20,0.9008518998059885,new-rivers/exp2.txt
+e2.c5,0.8833891740669202,new-rivers/exp2.txt
+e2.c5.mean20,0.8874684302722489,new-rivers/exp2.txt
+e2.chain,0.9076662294911106,new-rivers/exp2.txt
+e2.best,0.8809722854402058,new-rivers/exp2.txt
+e2.gapbest5,-0.0024168886267144085,new-rivers/exp2.txt
+e2.noise.q2.1,0.9738514609927105,new-rivers/exp2.txt
+e2.noise.q2.5,0.9845372363824492,new-rivers/exp2.txt
+e2.noise.q2.10,1.0005871013934742,new-rivers/exp2.txt
+e2.noise.q2.20,1.0358387540145335,new-rivers/exp2.txt
+e2.noise.q3.1,0.904573057523384,new-rivers/exp2.txt
+e2.noise.q3.5,0.9194191665374618,new-rivers/exp2.txt
+e2.noise.q3.10,0.9421455587531302,new-rivers/exp2.txt
+e2.noise.q3.20,0.9919773815613212,new-rivers/exp2.txt
+e2.noise.q4.1,0.8812370441600732,new-rivers/exp2.txt
+e2.noise.q4.5,0.8977151179652202,new-rivers/exp2.txt
+e2.noise.q4.10,0.9234833889813799,new-rivers/exp2.txt
+e2.noise.q4.20,0.9798942956199876,new-rivers/exp2.txt
+e2.noise.c2.1,1.0090363338336725,new-rivers/exp2.txt
+e2.noise.c2.5,1.0176526447368412,new-rivers/exp2.txt
+e2.noise.c2.10,1.0314421326571384,new-rivers/exp2.txt
+e2.noise.c2.20,1.062704275471963,new-rivers/exp2.txt
+e2.noise.c3.1,0.9248669917172769,new-rivers/exp2.txt
+e2.noise.c3.5,0.9369686008000322,new-rivers/exp2.txt
+e2.noise.c3.10,0.9562836233322141,new-rivers/exp2.txt
+e2.noise.c3.20,1.0005331510699516,new-rivers/exp2.txt
+e2.noise.c4.1,0.8987899787020254,new-rivers/exp2.txt
+e2.noise.c4.5,0.9129272692923041,new-rivers/exp2.txt
+e2.noise.c4.10,0.9348025265884011,new-rivers/exp2.txt
+e2.noise.c4.20,0.9837562622747106,new-rivers/exp2.txt
+e2.noise.c5.1,0.885371176825465,new-rivers/exp2.txt
+e2.noise.c5.5,0.9004289020114887,new-rivers/exp2.txt
+e2.noise.c5.10,0.9239514687096767,new-rivers/exp2.txt
+e2.noise.c5.20,0.9767097894984301,new-rivers/exp2.txt
+e2.c5chain,-0.024277055424190404,new-rivers/exp2.txt
+e2.size4,39,new-rivers/exp2.txt
+e2.A2.d,-0.03569021054346575,new-rivers/exp2.txt
+e2.A2.lo,-0.04728698266960356,new-rivers/exp2.txt
+e2.A2.hi,-0.024822281437681677,new-rivers/exp2.txt
+e2.A2.w,40,new-rivers/exp2.txt
+e2.A2.n,40,new-rivers/exp2.txt
+e2.A2.worse,0,new-rivers/exp2.txt
+e2.A2.label,HELPS,new-rivers/exp2.txt
+e2.A3.d,-0.020250983232969807,new-rivers/exp2.txt
+e2.A3.lo,-0.02513493300466688,new-rivers/exp2.txt
+e2.A3.hi,-0.015145344529958499,new-rivers/exp2.txt
+e2.A3.w,37,new-rivers/exp2.txt
+e2.A3.n,40,new-rivers/exp2.txt
+e2.A3.worse,3,new-rivers/exp2.txt
+e2.A3.label,HELPS,new-rivers/exp2.txt
+e2.A4.d,-0.016567928275918162,new-rivers/exp2.txt
+e2.A4.lo,-0.020643293029689327,new-rivers/exp2.txt
+e2.A4.hi,-0.012789931262444718,new-rivers/exp2.txt
+e2.A4.w,39,new-rivers/exp2.txt
+e2.A4.n,40,new-rivers/exp2.txt
+e2.A4.worse,1,new-rivers/exp2.txt
+e2.A4.label,HELPS,new-rivers/exp2.txt
+e2.B2.d,0.04893536305199207,new-rivers/exp2.txt
+e2.B2.lo,0.03766137476698293,new-rivers/exp2.txt
+e2.B2.hi,0.061282150771471165,new-rivers/exp2.txt
+e2.B2.w,2,new-rivers/exp2.txt
+e2.B2.n,40,new-rivers/exp2.txt
+e2.B2.worse,38,new-rivers/exp2.txt
+e2.B2.label,HURTS,new-rivers/exp2.txt
+e2.B3.d,0.0062819700513786925,new-rivers/exp2.txt
+e2.B3.lo,0.002420179714414525,new-rivers/exp2.txt
+e2.B3.hi,0.010243310857625542,new-rivers/exp2.txt
+e2.B3.w,10,new-rivers/exp2.txt
+e2.B3.n,40,new-rivers/exp2.txt
+e2.B3.worse,30,new-rivers/exp2.txt
+e2.B3.label,HURTS,new-rivers/exp2.txt
+e2.B4.d,-0.0031307769981250622,new-rivers/exp2.txt
+e2.B4.lo,-0.006890859747414843,new-rivers/exp2.txt
+e2.B4.hi,0.00015267476654486347,new-rivers/exp2.txt
+e2.B4.w,24,new-rivers/exp2.txt
+e2.B4.n,40,new-rivers/exp2.txt
+e2.B4.worse,16,new-rivers/exp2.txt
+e2.B4.label,NO CLEAR DIFFERENCE,new-rivers/exp2.txt
+e2.C.d,-0.026693944050904916,new-rivers/exp2.txt
+e2.C.lo,-0.03279157166398099,new-rivers/exp2.txt
+e2.C.hi,-0.021012075044174593,new-rivers/exp2.txt
+e2.C.w,40,new-rivers/exp2.txt
+e2.C.n,40,new-rivers/exp2.txt
+e2.C.worse,0,new-rivers/exp2.txt
+e2.C.label,HELPS,new-rivers/exp2.txt
+e3.riveryears,160,new-rivers/exp3.txt
+e3.hours,1352209,new-rivers/exp3/*.npz
+e3.none,0.9128204156695595,new-rivers/exp3.txt
+e3.none.top,0.892693443345266,new-rivers/exp3.txt
+e3.xq3,0.92257219046916,new-rivers/exp3.txt
+e3.xq3.top,0.9127332707975533,new-rivers/exp3.txt
+e3.xc3,0.9237774500946742,new-rivers/exp3.txt
+e3.xc3.top,0.9109908557892676,new-rivers/exp3.txt
+e3.xc4,0.9248010324408842,new-rivers/exp3.txt
+e3.xc4.top,0.9066634922064456,new-rivers/exp3.txt
+e3.xreal,0.9608825765427916,new-rivers/exp3.txt
+e3.xreal.top,0.8745074800223597,new-rivers/exp3.txt
+e3.fq3,0.9135834162225596,new-rivers/exp3.txt
+e3.fq3.top,0.9032738717772325,new-rivers/exp3.txt
+e3.fc3,0.9145414450992367,new-rivers/exp3.txt
+e3.fc3.top,0.9038541136611038,new-rivers/exp3.txt
+e3.fc4,0.9154408992903693,new-rivers/exp3.txt
+e3.fc4.top,0.9034244619893599,new-rivers/exp3.txt
+e3.flast,0.9133006663077966,new-rivers/exp3.txt
+e3.flast.top,0.9007397505404027,new-rivers/exp3.txt
+e3.none.change,0.0403,new-rivers/exp3.txt
+e3.none.spread,0.0819,new-rivers/exp3.txt
+e3.xq3.change,0.0392,new-rivers/exp3.txt
+e3.xq3.spread,0.0976,new-rivers/exp3.txt
+e3.xc3.change,0.0395,new-rivers/exp3.txt
+e3.xc3.spread,0.0988,new-rivers/exp3.txt
+e3.xc4.change,0.0413,new-rivers/exp3.txt
+e3.xc4.spread,0.1022,new-rivers/exp3.txt
+e3.xreal.change,0.0603,new-rivers/exp3.txt
+e3.xreal.spread,0.1774,new-rivers/exp3.txt
+e3.fq3.change,0.038,new-rivers/exp3.txt
+e3.fq3.spread,0.0897,new-rivers/exp3.txt
+e3.fc3.change,0.0396,new-rivers/exp3.txt
+e3.fc3.spread,0.0834,new-rivers/exp3.txt
+e3.fc4.change,0.0401,new-rivers/exp3.txt
+e3.fc4.spread,0.0871,new-rivers/exp3.txt
+e3.flast.change,0.0397,new-rivers/exp3.txt
+e3.flast.spread,0.0804,new-rivers/exp3.txt
+e3.a.label,HURTS,new-rivers/exp3.txt
+e3.a.none.d,0.009751774799600524,new-rivers/exp3.txt
+e3.a.none.lo,0.0049,new-rivers/exp3.txt
+e3.a.none.hi,0.0143,new-rivers/exp3.txt
+e3.a.none.w,7,new-rivers/exp3.txt
+e3.a.none.n,40,new-rivers/exp3.txt
+e3.a.none.worse,33,new-rivers/exp3.txt
+e3.a.none.top.d,0.020039827452287395,new-rivers/exp3.txt
+e3.a.none.top.lo,0.0141,new-rivers/exp3.txt
+e3.a.none.top.hi,0.0265,new-rivers/exp3.txt
+e3.a.xc3.d,-0.001205259625514335,new-rivers/exp3.txt
+e3.a.xc3.lo,-0.0026,new-rivers/exp3.txt
+e3.a.xc3.hi,-0.0001,new-rivers/exp3.txt
+e3.a.xc3.w,28,new-rivers/exp3.txt
+e3.a.xc3.n,40,new-rivers/exp3.txt
+e3.a.xc3.worse,12,new-rivers/exp3.txt
+e3.a.xc3.top.d,0.0017424150082855471,new-rivers/exp3.txt
+e3.a.xc3.top.lo,0.0005,new-rivers/exp3.txt
+e3.a.xc3.top.hi,0.0031,new-rivers/exp3.txt
+e3.a.xc4.d,-0.0022288419717243465,new-rivers/exp3.txt
+e3.a.xc4.lo,-0.0039,new-rivers/exp3.txt
+e3.a.xc4.hi,-0.0008,new-rivers/exp3.txt
+e3.a.xc4.w,28,new-rivers/exp3.txt
+e3.a.xc4.n,40,new-rivers/exp3.txt
+e3.a.xc4.worse,12,new-rivers/exp3.txt
+e3.a.xc4.top.d,0.006069778591107686,new-rivers/exp3.txt
+e3.a.xc4.top.lo,0.0042,new-rivers/exp3.txt
+e3.a.xc4.top.hi,0.0083,new-rivers/exp3.txt
+e3.a.xreal.d,-0.0383103860736316,new-rivers/exp3.txt
+e3.a.xreal.lo,-0.0515,new-rivers/exp3.txt
+e3.a.xreal.hi,-0.0284,new-rivers/exp3.txt
+e3.a.xreal.w,39,new-rivers/exp3.txt
+e3.a.xreal.n,40,new-rivers/exp3.txt
+e3.a.xreal.worse,1,new-rivers/exp3.txt
+e3.a.xreal.top.d,0.03822579077519366,new-rivers/exp3.txt
+e3.a.xreal.top.lo,0.0308,new-rivers/exp3.txt
+e3.a.xreal.top.hi,0.0465,new-rivers/exp3.txt
+e3.b.label,NO CLEAR DIFFERENCE,new-rivers/exp3.txt
+e3.b.none.d,0.0007630005530001483,new-rivers/exp3.txt
+e3.b.none.lo,-0.0037,new-rivers/exp3.txt
+e3.b.none.hi,0.006,new-rivers/exp3.txt
+e3.b.none.w,25,new-rivers/exp3.txt
+e3.b.none.n,40,new-rivers/exp3.txt
+e3.b.none.worse,15,new-rivers/exp3.txt
+e3.b.none.top.d,0.010580428431966448,new-rivers/exp3.txt
+e3.b.none.top.lo,0.0062,new-rivers/exp3.txt
+e3.b.none.top.hi,0.0163,new-rivers/exp3.txt
+e3.b.fc3.d,-0.0009580288766771694,new-rivers/exp3.txt
+e3.b.fc3.lo,-0.0027,new-rivers/exp3.txt
+e3.b.fc3.hi,0.0001,new-rivers/exp3.txt
+e3.b.fc3.w,22,new-rivers/exp3.txt
+e3.b.fc3.n,40,new-rivers/exp3.txt
+e3.b.fc3.worse,18,new-rivers/exp3.txt
+e3.b.fc3.top.d,-0.0005802418838714241,new-rivers/exp3.txt
+e3.b.fc3.top.lo,-0.0017,new-rivers/exp3.txt
+e3.b.fc3.top.hi,0.001,new-rivers/exp3.txt
+e3.b.fc4.d,-0.0018574830678096787,new-rivers/exp3.txt
+e3.b.fc4.lo,-0.0041,new-rivers/exp3.txt
+e3.b.fc4.hi,-0.0005,new-rivers/exp3.txt
+e3.b.fc4.w,26,new-rivers/exp3.txt
+e3.b.fc4.n,40,new-rivers/exp3.txt
+e3.b.fc4.worse,14,new-rivers/exp3.txt
+e3.b.fc4.top.d,-0.00015059021212757983,new-rivers/exp3.txt
+e3.b.fc4.top.lo,-0.0014,new-rivers/exp3.txt
+e3.b.fc4.top.hi,0.0017,new-rivers/exp3.txt
+e3.b.flast.d,0.0002827499147629864,new-rivers/exp3.txt
+e3.b.flast.lo,-0.0026,new-rivers/exp3.txt
+e3.b.flast.hi,0.0025,new-rivers/exp3.txt
+e3.b.flast.w,13,new-rivers/exp3.txt
+e3.b.flast.n,40,new-rivers/exp3.txt
+e3.b.flast.worse,27,new-rivers/exp3.txt
+e3.b.flast.top.d,0.0025341212368296616,new-rivers/exp3.txt
+e3.b.flast.top.lo,0.0007,new-rivers/exp3.txt
+e3.b.flast.top.hi,0.0047,new-rivers/exp3.txt
+e4.jobs,480,fresh-rivers/exp4/*.npz
+e4.set.quantum.0.imp,0.042217188,fresh-rivers/exp4.txt
+e4.set.quantum.0.pred,0.1918155,fresh-rivers/exp4.txt
+e4.set.quantum.0.r2,0.12216326,fresh-rivers/exp4.txt
+e4.set.quantum.0.train,0.82093585,fresh-rivers/exp4.txt
+e4.set.quantum.0.val,1.0604476,fresh-rivers/exp4.txt
+e4.set.quantum.0.n,19,fresh-rivers/exp4.txt
+e4.set.quantum.1.imp,0.045343444,fresh-rivers/exp4.txt
+e4.set.quantum.1.pred,0.17624469,fresh-rivers/exp4.txt
+e4.set.quantum.1.r2,0.11332611,fresh-rivers/exp4.txt
+e4.set.quantum.1.train,0.8591301,fresh-rivers/exp4.txt
+e4.set.quantum.1.val,1.079727,fresh-rivers/exp4.txt
+e4.set.quantum.1.n,2,fresh-rivers/exp4.txt
+e4.set.quantum.2.imp,0.03970226,fresh-rivers/exp4.txt
+e4.set.quantum.2.pred,0.19055736,fresh-rivers/exp4.txt
+e4.set.quantum.2.r2,0.12106897,fresh-rivers/exp4.txt
+e4.set.quantum.2.train,0.8241947,fresh-rivers/exp4.txt
+e4.set.quantum.2.val,1.060892,fresh-rivers/exp4.txt
+e4.set.quantum.2.n,6,fresh-rivers/exp4.txt
+e4.set.quantum.3.imp,0.038351707,fresh-rivers/exp4.txt
+e4.set.quantum.3.pred,0.16075303,fresh-rivers/exp4.txt
+e4.set.quantum.3.r2,0.12213673,fresh-rivers/exp4.txt
+e4.set.quantum.3.train,0.8423821,fresh-rivers/exp4.txt
+e4.set.quantum.3.val,1.065555,fresh-rivers/exp4.txt
+e4.set.quantum.3.n,13,fresh-rivers/exp4.txt
+e4.set.no-entangle.0.imp,0.036756046,fresh-rivers/exp4.txt
+e4.set.no-entangle.0.pred,0.057070088,fresh-rivers/exp4.txt
+e4.set.no-entangle.0.r2,0.15492918,fresh-rivers/exp4.txt
+e4.set.no-entangle.0.train,0.8317091,fresh-rivers/exp4.txt
+e4.set.no-entangle.0.val,1.039303,fresh-rivers/exp4.txt
+e4.set.no-entangle.0.n,27,fresh-rivers/exp4.txt
+e4.set.no-entangle.1.imp,0.06483131,fresh-rivers/exp4.txt
+e4.set.no-entangle.1.pred,0.08939458,fresh-rivers/exp4.txt
+e4.set.no-entangle.1.r2,0.14242443,fresh-rivers/exp4.txt
+e4.set.no-entangle.1.train,0.84608614,fresh-rivers/exp4.txt
+e4.set.no-entangle.1.val,1.0552275,fresh-rivers/exp4.txt
+e4.set.no-entangle.1.n,3,fresh-rivers/exp4.txt
+e4.set.no-entangle.2.imp,0.04454981,fresh-rivers/exp4.txt
+e4.set.no-entangle.2.pred,0.05091078,fresh-rivers/exp4.txt
+e4.set.no-entangle.2.r2,0.15069225,fresh-rivers/exp4.txt
+e4.set.no-entangle.2.train,0.8326403,fresh-rivers/exp4.txt
+e4.set.no-entangle.2.val,1.0431812,fresh-rivers/exp4.txt
+e4.set.no-entangle.2.n,10,fresh-rivers/exp4.txt
+e4.set.no-entangle.3.imp,0.113411084,fresh-rivers/exp4.txt
+e4.set.no-entangle.3.pred,0.10176109,fresh-rivers/exp4.txt
+e4.set.no-entangle.3.r2,0.12102695,fresh-rivers/exp4.txt
+e4.set.no-entangle.3.train,0.8660447,fresh-rivers/exp4.txt
+e4.set.no-entangle.3.val,1.0812916,fresh-rivers/exp4.txt
+e4.set.no-entangle.3.n,0,fresh-rivers/exp4.txt
+e4.set.network.0.imp,0.04352128,fresh-rivers/exp4.txt
+e4.set.network.0.pred,0.08038395,fresh-rivers/exp4.txt
+e4.set.network.0.r2,0.15619403,fresh-rivers/exp4.txt
+e4.set.network.0.train,0.8197855,fresh-rivers/exp4.txt
+e4.set.network.0.val,1.0290743,fresh-rivers/exp4.txt
+e4.set.network.0.n,19,fresh-rivers/exp4.txt
+e4.set.network.1.imp,0.030502375,fresh-rivers/exp4.txt
+e4.set.network.1.pred,0.048394457,fresh-rivers/exp4.txt
+e4.set.network.1.r2,0.15789288,fresh-rivers/exp4.txt
+e4.set.network.1.train,0.82809937,fresh-rivers/exp4.txt
+e4.set.network.1.val,1.0302714,fresh-rivers/exp4.txt
+e4.set.network.1.n,16,fresh-rivers/exp4.txt
+e4.set.network.2.imp,0.021101255,fresh-rivers/exp4.txt
+e4.set.network.2.pred,0.03295836,fresh-rivers/exp4.txt
+e4.set.network.2.r2,0.15257365,fresh-rivers/exp4.txt
+e4.set.network.2.train,0.8383769,fresh-rivers/exp4.txt
+e4.set.network.2.val,1.0384297,fresh-rivers/exp4.txt
+e4.set.network.2.n,5,fresh-rivers/exp4.txt
+e4.set.network.3.imp,0.013363063,fresh-rivers/exp4.txt
+e4.set.network.3.pred,0.02072653,fresh-rivers/exp4.txt
+e4.set.network.3.r2,0.13574502,fresh-rivers/exp4.txt
+e4.set.network.3.train,0.85946494,fresh-rivers/exp4.txt
+e4.set.network.3.val,1.0633601,fresh-rivers/exp4.txt
+e4.set.network.3.n,0,fresh-rivers/exp4.txt
+e4.imp.label,NO CLEAR DIFFERENCE,fresh-rivers/exp4.txt
+e4.imp.q,0.039889198,fresh-rivers/exp4.txt
+e4.imp.noent,0.041182615,fresh-rivers/exp4.txt
+e4.imp.noent.d,-0.0012934171,fresh-rivers/exp4.txt
+e4.imp.noent.lo,-0.0089,fresh-rivers/exp4.txt
+e4.imp.noent.hi,0.0062,fresh-rivers/exp4.txt
+e4.imp.noent.w,19,fresh-rivers/exp4.txt
+e4.imp.noent.n,40,fresh-rivers/exp4.txt
+e4.imp.noent.worse,21,fresh-rivers/exp4.txt
+e4.imp.net,0.035085537,fresh-rivers/exp4.txt
+e4.imp.net.d,0.0048036613,fresh-rivers/exp4.txt
+e4.imp.net.lo,-0.0007,fresh-rivers/exp4.txt
+e4.imp.net.hi,0.0101,fresh-rivers/exp4.txt
+e4.imp.net.w,17,fresh-rivers/exp4.txt
+e4.imp.net.n,40,fresh-rivers/exp4.txt
+e4.imp.net.worse,23,fresh-rivers/exp4.txt
+e4.imp.free,0.043521285,fresh-rivers/exp4.txt
+e4.imp.free.d,-0.0036320873,fresh-rivers/exp4.txt
+e4.imp.free.lo,-0.0079,fresh-rivers/exp4.txt
+e4.imp.free.hi,0.0013,fresh-rivers/exp4.txt
+e4.imp.free.w,25,fresh-rivers/exp4.txt
+e4.imp.free.n,40,fresh-rivers/exp4.txt
+e4.imp.free.worse,15,fresh-rivers/exp4.txt
+e4.pred.label,HURTS,fresh-rivers/exp4.txt
+e4.pred.q,0.17823443,fresh-rivers/exp4.txt
+e4.pred.noent,0.05676519,fresh-rivers/exp4.txt
+e4.pred.noent.d,0.12146924,fresh-rivers/exp4.txt
+e4.pred.noent.lo,0.1022,fresh-rivers/exp4.txt
+e4.pred.noent.hi,0.1347,fresh-rivers/exp4.txt
+e4.pred.noent.w,0,fresh-rivers/exp4.txt
+e4.pred.noent.n,40,fresh-rivers/exp4.txt
+e4.pred.noent.worse,40,fresh-rivers/exp4.txt
+e4.pred.net,0.061813664,fresh-rivers/exp4.txt
+e4.pred.net.d,0.11642076,fresh-rivers/exp4.txt
+e4.pred.net.lo,0.1011,fresh-rivers/exp4.txt
+e4.pred.net.hi,0.124,fresh-rivers/exp4.txt
+e4.pred.net.w,0,fresh-rivers/exp4.txt
+e4.pred.net.n,40,fresh-rivers/exp4.txt
+e4.pred.net.worse,40,fresh-rivers/exp4.txt
+e4.pred.free,0.08038394,fresh-rivers/exp4.txt
+e4.pred.free.d,0.09785049,fresh-rivers/exp4.txt
+e4.pred.free.lo,0.0833,fresh-rivers/exp4.txt
+e4.pred.free.hi,0.1065,fresh-rivers/exp4.txt
+e4.pred.free.w,0,fresh-rivers/exp4.txt
+e4.pred.free.n,40,fresh-rivers/exp4.txt
+e4.pred.free.worse,40,fresh-rivers/exp4.txt
+e4.r2.label,HURTS,fresh-rivers/exp4.txt
+e4.r2.q,0.12496026,fresh-rivers/exp4.txt
+e4.r2.noent,0.15366916,fresh-rivers/exp4.txt
+e4.r2.noent.d,-0.028708905,fresh-rivers/exp4.txt
+e4.r2.noent.lo,-0.037,fresh-rivers/exp4.txt
+e4.r2.noent.hi,-0.021,fresh-rivers/exp4.txt
+e4.r2.noent.w,5,fresh-rivers/exp4.txt
+e4.r2.noent.n,40,fresh-rivers/exp4.txt
+e4.r2.noent.worse,35,fresh-rivers/exp4.txt
+e4.r2.net,0.15737605,fresh-rivers/exp4.txt
+e4.r2.net.d,-0.032415792,fresh-rivers/exp4.txt
+e4.r2.net.lo,-0.0406,fresh-rivers/exp4.txt
+e4.r2.net.hi,-0.0249,fresh-rivers/exp4.txt
+e4.r2.net.w,4,fresh-rivers/exp4.txt
+e4.r2.net.n,40,fresh-rivers/exp4.txt
+e4.r2.net.worse,36,fresh-rivers/exp4.txt
+e4.r2.free,0.15619405,fresh-rivers/exp4.txt
+e4.r2.free.d,-0.031233788,fresh-rivers/exp4.txt
+e4.r2.free.lo,-0.0394,fresh-rivers/exp4.txt
+e4.r2.free.hi,-0.0239,fresh-rivers/exp4.txt
+e4.r2.free.w,3,fresh-rivers/exp4.txt
+e4.r2.free.n,40,fresh-rivers/exp4.txt
+e4.r2.free.worse,37,fresh-rivers/exp4.txt
+e5.c9,0.865264290301184,cost.txt
+e5.c16,0.8514695037587672,cost.txt
+e5.D2.d,0.07546831619945486,cost.txt
+e5.D2.lo,0.060235588565459505,cost.txt
+e5.D2.hi,0.09174799286144034,cost.txt
+e5.D2.w,0,cost.txt
+e5.D2.n,40,cost.txt
+e5.D2.worse,40,cost.txt
+e5.D2.label,HURTS,cost.txt
+e5.D2,0.9722946415441681,cost.txt
+e5.D3.d,0.03784400509490793,cost.txt
+e5.D3.lo,0.030644392842224755,cost.txt
+e5.D3.hi,0.04572526078488013,cost.txt
+e5.D3.w,1,cost.txt
+e5.D3.n,40,cost.txt
+e5.D3.worse,39,cost.txt
+e5.D3.label,HURTS,cost.txt
+e5.D3,0.9031082953960918,cost.txt
+e5.D4.d,0.028788893310028145,cost.txt
+e5.D4.lo,0.02193778089747344,cost.txt
+e5.D4.hi,0.037607092627580364,cost.txt
+e5.D4.w,0,cost.txt
+e5.D4.n,40,cost.txt
+e5.D4.worse,40,cost.txt
+e5.D4.label,HURTS,cost.txt
+e5.D4,0.8802583970687952,cost.txt
+e5.N2.none.d,-0.03569021068035147,cost.txt
+e5.N2.none.lo,-0.047530977660949686,cost.txt
+e5.N2.none.hi,-0.025119277391256543,cost.txt
+e5.N2.none.w,40,cost.txt
+e5.N2.none.n,40,cost.txt
+e5.N2.none.worse,0,cost.txt
+e5.N2.none.label,HELPS,cost.txt
+e5.N2.none,0.972294641544168,cost.txt
+e5.N2.e0003.d,-0.0354012825878222,cost.txt
+e5.N2.e0003.lo,-0.0472284793105743,cost.txt
+e5.N2.e0003.hi,-0.02477345156902222,cost.txt
+e5.N2.e0003.w,40,cost.txt
+e5.N2.e0003.n,40,cost.txt
+e5.N2.e0003.worse,0,cost.txt
+e5.N2.e0003.label,HELPS,cost.txt
+e5.N2.e0003,0.9725835696366975,cost.txt
+e5.N2.e001.d,-0.034056111528078525,cost.txt
+e5.N2.e001.lo,-0.045672259413847074,cost.txt
+e5.N2.e001.hi,-0.023384952841809595,cost.txt
+e5.N2.e001.w,40,cost.txt
+e5.N2.e001.n,40,cost.txt
+e5.N2.e001.worse,0,cost.txt
+e5.N2.e001.label,HELPS,cost.txt
+e5.N2.e001,0.973928740696441,cost.txt
+e5.N2.e003.d,-0.028490783842241206,cost.txt
+e5.N2.e003.lo,-0.03971093078364597,cost.txt
+e5.N2.e003.hi,-0.01767937998156376,cost.txt
+e5.N2.e003.w,37,cost.txt
+e5.N2.e003.n,40,cost.txt
+e5.N2.e003.worse,3,cost.txt
+e5.N2.e003.label,HELPS,cost.txt
+e5.N2.e003,0.9794940683822784,cost.txt
+e5.N2.e01.d,-0.0027388273624852173,cost.txt
+e5.N2.e01.lo,-0.014721303739092173,cost.txt
+e5.N2.e01.hi,0.009162262758368043,cost.txt
+e5.N2.e01.w,12,cost.txt
+e5.N2.e01.n,40,cost.txt
+e5.N2.e01.worse,28,cost.txt
+e5.N2.e01.label,NO CLEAR DIFFERENCE,cost.txt
+e5.N2.e01,1.0052460248620343,cost.txt
+e5.N2.e03.d,0.08337782346135328,cost.txt
+e5.N2.e03.lo,0.06637089498208028,cost.txt
+e5.N2.e03.hi,0.10009998678673293,cost.txt
+e5.N2.e03.w,5,cost.txt
+e5.N2.e03.n,40,cost.txt
+e5.N2.e03.worse,35,cost.txt
+e5.N2.e03.label,HURTS,cost.txt
+e5.N2.e03,1.0913626756858728,cost.txt
+e5.N2.ion.d,-0.034870642128352926,cost.txt
+e5.N2.ion.lo,-0.04660443949815011,cost.txt
+e5.N2.ion.hi,-0.02419518082308872,cost.txt
+e5.N2.ion.w,40,cost.txt
+e5.N2.ion.n,40,cost.txt
+e5.N2.ion.worse,0,cost.txt
+e5.N2.ion.label,HELPS,cost.txt
+e5.N2.ion,0.9731142100961666,cost.txt
+e5.N2.good.d,-0.028147882102736565,cost.txt
+e5.N2.good.lo,-0.03938322848302493,cost.txt
+e5.N2.good.hi,-0.017353702214660826,cost.txt
+e5.N2.good.w,36,cost.txt
+e5.N2.good.n,40,cost.txt
+e5.N2.good.worse,4,cost.txt
+e5.N2.good.label,HELPS,cost.txt
+e5.N2.good,0.979836970121783,cost.txt
+e5.N2.poor.d,0.027847412192488836,cost.txt
+e5.N2.poor.lo,0.014668126471622616,cost.txt
+e5.N2.poor.hi,0.04082675385808604,cost.txt
+e5.N2.poor.w,9,cost.txt
+e5.N2.poor.n,40,cost.txt
+e5.N2.poor.worse,31,cost.txt
+e5.N2.poor.label,HURTS,cost.txt
+e5.N2.poor,1.0358322644170084,cost.txt
+e5.R2.none.2.d,0.0987425013288423,cost.txt
+e5.R2.none.2.lo,0.08301843971564175,cost.txt
+e5.R2.none.2.hi,0.11387994244801194,cost.txt
+e5.R2.none.2.w,2,cost.txt
+e5.R2.none.2.n,40,cost.txt
+e5.R2.none.2.worse,38,cost.txt
+e5.R2.none.2.label,HURTS,cost.txt
+e5.R2.none.2,1.106727353553362,cost.txt
+e5.R2.none.2.steps,2.425,cost.txt
+e5.R2.none.2.kept,35.5,cost.txt
+e5.R2.none.2.nokeep,0.061371048305792285,cost.txt
+e5.R2.none.2.seconds,0.00145768,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.none.3.d,0.032627941308023906,cost.txt
+e5.R2.none.3.lo,0.016544265437316363,cost.txt
+e5.R2.none.3.hi,0.04850428962622446,cost.txt
+e5.R2.none.3.w,8,cost.txt
+e5.R2.none.3.n,40,cost.txt
+e5.R2.none.3.worse,32,cost.txt
+e5.R2.none.3.label,HURTS,cost.txt
+e5.R2.none.3,1.0406127935325435,cost.txt
+e5.R2.none.3.steps,2.55,cost.txt
+e5.R2.none.3.kept,365.0,cost.txt
+e5.R2.none.3.nokeep,0.022505666367540908,cost.txt
+e5.R2.none.3.seconds,0.0151088,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.none.4.d,-0.00537431923348268,cost.txt
+e5.R2.none.4.lo,-0.021017756914477985,cost.txt
+e5.R2.none.4.hi,0.00948070730634432,cost.txt
+e5.R2.none.4.w,14,cost.txt
+e5.R2.none.4.n,40,cost.txt
+e5.R2.none.4.worse,26,cost.txt
+e5.R2.none.4.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R2.none.4,1.0026105329910369,cost.txt
+e5.R2.none.4.steps,2.625,cost.txt
+e5.R2.none.4.kept,3190.5,cost.txt
+e5.R2.none.4.nokeep,0.00019493521310225094,cost.txt
+e5.R2.none.4.seconds,0.15428000000000003,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.none.5.d,-0.02040302716248146,cost.txt
+e5.R2.none.5.lo,-0.034510764307902723,cost.txt
+e5.R2.none.5.hi,-0.007419176463020081,cost.txt
+e5.R2.none.5.w,26,cost.txt
+e5.R2.none.5.n,40,cost.txt
+e5.R2.none.5.worse,14,cost.txt
+e5.R2.none.5.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R2.none.5,0.9875818250620381,cost.txt
+e5.R2.none.5.steps,3.375,cost.txt
+e5.R2.none.5.kept,16235.25,cost.txt
+e5.R2.none.5.nokeep,0.00023268920259152917,cost.txt
+e5.R2.none.5.seconds,1.862,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.none.6.d,-0.027111481522354947,cost.txt
+e5.R2.none.6.lo,-0.040346483821437414,cost.txt
+e5.R2.none.6.hi,-0.015066568495220868,cost.txt
+e5.R2.none.6.w,30,cost.txt
+e5.R2.none.6.n,40,cost.txt
+e5.R2.none.6.worse,10,cost.txt
+e5.R2.none.6.label,HELPS,cost.txt
+e5.R2.none.6,0.9808733707021646,cost.txt
+e5.R2.none.6.steps,4.2,cost.txt
+e5.R2.none.6.kept,64418.0,cost.txt
+e5.R2.none.6.nokeep,0.00012813717745401238,cost.txt
+e5.R2.none.6.seconds,22.1312,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.none.7.d,-0.03126122828516653,cost.txt
+e5.R2.none.7.lo,-0.04359213671783611,cost.txt
+e5.R2.none.7.hi,-0.020158050081289854,cost.txt
+e5.R2.none.7.w,36,cost.txt
+e5.R2.none.7.n,40,cost.txt
+e5.R2.none.7.worse,4,cost.txt
+e5.R2.none.7.label,HELPS,cost.txt
+e5.R2.none.7,0.976723623939353,cost.txt
+e5.R2.none.7.steps,5.325,cost.txt
+e5.R2.none.7.kept,313836.0,cost.txt
+e5.R2.none.7.nokeep,5.6003430426156325e-05,cost.txt
+e5.R2.none.7.seconds,269.192,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.none.first,1000000,cost.txt
+e5.R2.ion.2.d,0.10160788620739884,cost.txt
+e5.R2.ion.2.lo,0.08535085495585981,cost.txt
+e5.R2.ion.2.hi,0.11795000265682919,cost.txt
+e5.R2.ion.2.w,2,cost.txt
+e5.R2.ion.2.n,40,cost.txt
+e5.R2.ion.2.worse,38,cost.txt
+e5.R2.ion.2.label,HURTS,cost.txt
+e5.R2.ion.2,1.1095927384319182,cost.txt
+e5.R2.ion.2.steps,2.65,cost.txt
+e5.R2.ion.2.kept,36.0,cost.txt
+e5.R2.ion.2.nokeep,0.07507491807490904,cost.txt
+e5.R2.ion.2.seconds,0.0015534400000000001,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.ion.3.d,0.03544761639923826,cost.txt
+e5.R2.ion.3.lo,0.018841731255388006,cost.txt
+e5.R2.ion.3.hi,0.051741517928335264,cost.txt
+e5.R2.ion.3.w,8,cost.txt
+e5.R2.ion.3.n,40,cost.txt
+e5.R2.ion.3.worse,32,cost.txt
+e5.R2.ion.3.label,HURTS,cost.txt
+e5.R2.ion.3,1.0434324686237577,cost.txt
+e5.R2.ion.3.steps,2.1,cost.txt
+e5.R2.ion.3.kept,370.5,cost.txt
+e5.R2.ion.3.nokeep,0.014500816940752153,cost.txt
+e5.R2.ion.3.seconds,0.0131936,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.ion.4.d,-0.003070860536570107,cost.txt
+e5.R2.ion.4.lo,-0.01901206789723734,cost.txt
+e5.R2.ion.4.hi,0.01215222305511189,cost.txt
+e5.R2.ion.4.w,13,cost.txt
+e5.R2.ion.4.n,40,cost.txt
+e5.R2.ion.4.worse,27,cost.txt
+e5.R2.ion.4.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R2.ion.4,1.0049139916879493,cost.txt
+e5.R2.ion.4.steps,2.775,cost.txt
+e5.R2.ion.4.kept,3082.5,cost.txt
+e5.R2.ion.4.nokeep,0.0006716516175705589,cost.txt
+e5.R2.ion.4.seconds,0.160664,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.ion.5.d,-0.01981699280596127,cost.txt
+e5.R2.ion.5.lo,-0.034004142503384835,cost.txt
+e5.R2.ion.5.hi,-0.006957381574536242,cost.txt
+e5.R2.ion.5.w,24,cost.txt
+e5.R2.ion.5.n,40,cost.txt
+e5.R2.ion.5.worse,16,cost.txt
+e5.R2.ion.5.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R2.ion.5,0.9881678594185581,cost.txt
+e5.R2.ion.5.steps,3.425,cost.txt
+e5.R2.ion.5.kept,15651.25,cost.txt
+e5.R2.ion.5.nokeep,0.00014308959579731364,cost.txt
+e5.R2.ion.5.seconds,1.8832800000000003,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.ion.6.d,-0.026197578201757422,cost.txt
+e5.R2.ion.6.lo,-0.039519963594683245,cost.txt
+e5.R2.ion.6.hi,-0.014320719671127502,cost.txt
+e5.R2.ion.6.w,29,cost.txt
+e5.R2.ion.6.n,40,cost.txt
+e5.R2.ion.6.worse,11,cost.txt
+e5.R2.ion.6.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R2.ion.6,0.9817872740227621,cost.txt
+e5.R2.ion.6.steps,4.275,cost.txt
+e5.R2.ion.6.kept,55999.5,cost.txt
+e5.R2.ion.6.nokeep,8.044967343310696e-05,cost.txt
+e5.R2.ion.6.seconds,22.450400000000002,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.ion.7.d,-0.0303463811961679,cost.txt
+e5.R2.ion.7.lo,-0.04262703106699365,cost.txt
+e5.R2.ion.7.hi,-0.01930210524542556,cost.txt
+e5.R2.ion.7.w,35,cost.txt
+e5.R2.ion.7.n,40,cost.txt
+e5.R2.ion.7.worse,5,cost.txt
+e5.R2.ion.7.label,HELPS,cost.txt
+e5.R2.ion.7,0.9776384710283516,cost.txt
+e5.R2.ion.7.steps,5.25,cost.txt
+e5.R2.ion.7.kept,293548.0,cost.txt
+e5.R2.ion.7.nokeep,4.249585406301824e-05,cost.txt
+e5.R2.ion.7.seconds,266.0,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.ion.first,10000000,cost.txt
+e5.R2.good.2.d,0.10815072463487849,cost.txt
+e5.R2.good.2.lo,0.09230805884834092,cost.txt
+e5.R2.good.2.hi,0.12350814190423746,cost.txt
+e5.R2.good.2.w,2,cost.txt
+e5.R2.good.2.n,40,cost.txt
+e5.R2.good.2.worse,38,cost.txt
+e5.R2.good.2.label,HURTS,cost.txt
+e5.R2.good.2,1.1161355768593981,cost.txt
+e5.R2.good.2.steps,2.725,cost.txt
+e5.R2.good.2.kept,35.0,cost.txt
+e5.R2.good.2.nokeep,0.07122843719077562,cost.txt
+e5.R2.good.2.seconds,0.0015853600000000003,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.good.3.d,0.04131362801757706,cost.txt
+e5.R2.good.3.lo,0.024884549839417743,cost.txt
+e5.R2.good.3.hi,0.05738742793298083,cost.txt
+e5.R2.good.3.w,8,cost.txt
+e5.R2.good.3.n,40,cost.txt
+e5.R2.good.3.worse,32,cost.txt
+e5.R2.good.3.label,HURTS,cost.txt
+e5.R2.good.3,1.0492984802420966,cost.txt
+e5.R2.good.3.steps,1.975,cost.txt
+e5.R2.good.3.kept,365.5,cost.txt
+e5.R2.good.3.nokeep,0.0013028040585587029,cost.txt
+e5.R2.good.3.seconds,0.0126616,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.good.4.d,0.0018204319065237798,cost.txt
+e5.R2.good.4.lo,-0.013506391731288241,cost.txt
+e5.R2.good.4.hi,0.016271731236838696,cost.txt
+e5.R2.good.4.w,13,cost.txt
+e5.R2.good.4.n,40,cost.txt
+e5.R2.good.4.worse,27,cost.txt
+e5.R2.good.4.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R2.good.4,1.0098052841310434,cost.txt
+e5.R2.good.4.steps,2.625,cost.txt
+e5.R2.good.4.kept,2963.0,cost.txt
+e5.R2.good.4.nokeep,0.00011042247844644667,cost.txt
+e5.R2.good.4.seconds,0.15428000000000003,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.good.5.d,-0.013750090917199925,cost.txt
+e5.R2.good.5.lo,-0.026889594134339917,cost.txt
+e5.R2.good.5.hi,-0.0011744155445602676,cost.txt
+e5.R2.good.5.w,20,cost.txt
+e5.R2.good.5.n,40,cost.txt
+e5.R2.good.5.worse,20,cost.txt
+e5.R2.good.5.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R2.good.5,0.9942347613073197,cost.txt
+e5.R2.good.5.steps,3.425,cost.txt
+e5.R2.good.5.kept,15661.75,cost.txt
+e5.R2.good.5.nokeep,0.00014031485880573773,cost.txt
+e5.R2.good.5.seconds,1.8832800000000003,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.good.6.d,-0.020176436910071777,cost.txt
+e5.R2.good.6.lo,-0.0329354627586192,cost.txt
+e5.R2.good.6.hi,-0.008428912918370805,cost.txt
+e5.R2.good.6.w,25,cost.txt
+e5.R2.good.6.n,40,cost.txt
+e5.R2.good.6.worse,15,cost.txt
+e5.R2.good.6.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R2.good.6,0.9878084153144477,cost.txt
+e5.R2.good.6.steps,4.4,cost.txt
+e5.R2.good.6.kept,53936.25,cost.txt
+e5.R2.good.6.nokeep,0.00010378335424977215,cost.txt
+e5.R2.good.6.seconds,22.982400000000002,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.good.7.d,-0.02384817373070774,cost.txt
+e5.R2.good.7.lo,-0.035647210575235955,cost.txt
+e5.R2.good.7.hi,-0.01273076350934877,cost.txt
+e5.R2.good.7.w,30,cost.txt
+e5.R2.good.7.n,40,cost.txt
+e5.R2.good.7.worse,10,cost.txt
+e5.R2.good.7.label,HELPS,cost.txt
+e5.R2.good.7,0.9841366784938117,cost.txt
+e5.R2.good.7.steps,5.25,cost.txt
+e5.R2.good.7.kept,306804.75,cost.txt
+e5.R2.good.7.nokeep,3.47535035035035e-05,cost.txt
+e5.R2.good.7.seconds,266.0,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R2.good.first,10000000,cost.txt
+e5.N3.none.d,-0.02025098323297015,cost.txt
+e5.N3.none.lo,-0.025436039814527026,cost.txt
+e5.N3.none.hi,-0.015357958230095621,cost.txt
+e5.N3.none.w,37,cost.txt
+e5.N3.none.n,40,cost.txt
+e5.N3.none.worse,3,cost.txt
+e5.N3.none.label,HELPS,cost.txt
+e5.N3.none,0.9031082953960917,cost.txt
+e5.N3.e0003.d,-0.021619576735505217,cost.txt
+e5.N3.e0003.lo,-0.026800209188811343,cost.txt
+e5.N3.e0003.hi,-0.01676708330326899,cost.txt
+e5.N3.e0003.w,39,cost.txt
+e5.N3.e0003.n,40,cost.txt
+e5.N3.e0003.worse,1,cost.txt
+e5.N3.e0003.label,HELPS,cost.txt
+e5.N3.e0003,0.9017397018935567,cost.txt
+e5.N3.e001.d,-0.015729275513332468,cost.txt
+e5.N3.e001.lo,-0.02107434524799979,cost.txt
+e5.N3.e001.hi,-0.010591936436471341,cost.txt
+e5.N3.e001.w,31,cost.txt
+e5.N3.e001.n,40,cost.txt
+e5.N3.e001.worse,9,cost.txt
+e5.N3.e001.label,HELPS,cost.txt
+e5.N3.e001,0.9076300031157295,cost.txt
+e5.N3.e003.d,0.005711292887142183,cost.txt
+e5.N3.e003.lo,-0.0007335591942659452,cost.txt
+e5.N3.e003.hi,0.012237610659174168,cost.txt
+e5.N3.e003.w,16,cost.txt
+e5.N3.e003.n,40,cost.txt
+e5.N3.e003.worse,24,cost.txt
+e5.N3.e003.label,NO CLEAR DIFFERENCE,cost.txt
+e5.N3.e003,0.9290705715162041,cost.txt
+e5.N3.e01.d,0.08505860285397088,cost.txt
+e5.N3.e01.lo,0.07385426600582054,cost.txt
+e5.N3.e01.hi,0.09674777576369262,cost.txt
+e5.N3.e01.w,0,cost.txt
+e5.N3.e01.n,40,cost.txt
+e5.N3.e01.worse,40,cost.txt
+e5.N3.e01.label,HURTS,cost.txt
+e5.N3.e01,1.0084178814830327,cost.txt
+e5.N3.e03.d,0.2889636691268936,cost.txt
+e5.N3.e03.lo,0.2612463658129178,cost.txt
+e5.N3.e03.hi,0.3165031165606575,cost.txt
+e5.N3.e03.w,0,cost.txt
+e5.N3.e03.n,40,cost.txt
+e5.N3.e03.worse,40,cost.txt
+e5.N3.e03.label,HURTS,cost.txt
+e5.N3.e03,1.2123229477559554,cost.txt
+e5.N3.ion.d,-0.01876277986375694,cost.txt
+e5.N3.ion.lo,-0.023993829199921924,cost.txt
+e5.N3.ion.hi,-0.013760773016420497,cost.txt
+e5.N3.ion.w,36,cost.txt
+e5.N3.ion.n,40,cost.txt
+e5.N3.ion.worse,4,cost.txt
+e5.N3.ion.label,HELPS,cost.txt
+e5.N3.ion,0.904596498765305,cost.txt
+e5.N3.good.d,0.003696551711645045,cost.txt
+e5.N3.good.lo,-0.002706969894481756,cost.txt
+e5.N3.good.hi,0.010158007075602112,cost.txt
+e5.N3.good.w,16,cost.txt
+e5.N3.good.n,40,cost.txt
+e5.N3.good.worse,24,cost.txt
+e5.N3.good.label,NO CLEAR DIFFERENCE,cost.txt
+e5.N3.good,0.9270558303407068,cost.txt
+e5.N3.poor.d,0.14238870230389794,cost.txt
+e5.N3.poor.lo,0.12704106804875767,cost.txt
+e5.N3.poor.hi,0.1580468568369478,cost.txt
+e5.N3.poor.w,0,cost.txt
+e5.N3.poor.n,40,cost.txt
+e5.N3.poor.worse,40,cost.txt
+e5.N3.poor.label,HURTS,cost.txt
+e5.N3.poor,1.0657479809329597,cost.txt
+e5.R3.none.2.d,0.13559407249010408,cost.txt
+e5.R3.none.2.lo,0.12490532662181672,cost.txt
+e5.R3.none.2.hi,0.14705561120302924,cost.txt
+e5.R3.none.2.w,0,cost.txt
+e5.R3.none.2.n,40,cost.txt
+e5.R3.none.2.worse,40,cost.txt
+e5.R3.none.2.label,HURTS,cost.txt
+e5.R3.none.2,1.058953351119166,cost.txt
+e5.R3.none.2.steps,2.95,cost.txt
+e5.R3.none.2.kept,29.0,cost.txt
+e5.R3.none.2.nokeep,0.08469463252133504,cost.txt
+e5.R3.none.2.seconds,0.0018960000000000001,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.none.3.d,0.061003014946537946,cost.txt
+e5.R3.none.3.lo,0.05266380176517207,cost.txt
+e5.R3.none.3.hi,0.06951833054465992,cost.txt
+e5.R3.none.3.w,0,cost.txt
+e5.R3.none.3.n,40,cost.txt
+e5.R3.none.3.worse,40,cost.txt
+e5.R3.none.3.label,HURTS,cost.txt
+e5.R3.none.3,0.9843622935755997,cost.txt
+e5.R3.none.3.steps,2.35,cost.txt
+e5.R3.none.3.kept,285.0,cost.txt
+e5.R3.none.3.nokeep,0.006656361968763012,cost.txt
+e5.R3.none.3.seconds,0.01608,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.none.4.d,0.02154282161497738,cost.txt
+e5.R3.none.4.lo,0.014089938306398713,cost.txt
+e5.R3.none.4.hi,0.0292827150468676,cost.txt
+e5.R3.none.4.w,7,cost.txt
+e5.R3.none.4.n,40,cost.txt
+e5.R3.none.4.worse,33,cost.txt
+e5.R3.none.4.label,HURTS,cost.txt
+e5.R3.none.4,0.9449021002440393,cost.txt
+e5.R3.none.4.steps,3.375,cost.txt
+e5.R3.none.4.kept,1755.0,cost.txt
+e5.R3.none.4.nokeep,0.001226134025995388,cost.txt
+e5.R3.none.4.seconds,0.21000000000000002,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.none.5.d,0.003250807529747983,cost.txt
+e5.R3.none.5.lo,-0.0032135345902139954,cost.txt
+e5.R3.none.5.hi,0.010134526225513267,cost.txt
+e5.R3.none.5.w,18,cost.txt
+e5.R3.none.5.n,40,cost.txt
+e5.R3.none.5.worse,22,cost.txt
+e5.R3.none.5.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R3.none.5,0.92661008615881,cost.txt
+e5.R3.none.5.steps,4.25,cost.txt
+e5.R3.none.5.kept,13907.5,cost.txt
+e5.R3.none.5.nokeep,0.00023066895520794153,cost.txt
+e5.R3.none.5.seconds,2.5200000000000005,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.none.6.d,-0.006721466580793202,cost.txt
+e5.R3.none.6.lo,-0.012374205784656613,cost.txt
+e5.R3.none.6.hi,-0.000720370814175162,cost.txt
+e5.R3.none.6.w,27,cost.txt
+e5.R3.none.6.n,40,cost.txt
+e5.R3.none.6.worse,13,cost.txt
+e5.R3.none.6.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R3.none.6,0.9166378120482687,cost.txt
+e5.R3.none.6.steps,5.55,cost.txt
+e5.R3.none.6.kept,21965.5,cost.txt
+e5.R3.none.6.nokeep,0.0004675122996607507,cost.txt
+e5.R3.none.6.seconds,31.439999999999998,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.none.7.d,-0.013629457087043073,cost.txt
+e5.R3.none.7.lo,-0.019144103710788906,cost.txt
+e5.R3.none.7.hi,-0.00810519992538805,cost.txt
+e5.R3.none.7.w,34,cost.txt
+e5.R3.none.7.n,40,cost.txt
+e5.R3.none.7.worse,6,cost.txt
+e5.R3.none.7.label,HELPS,cost.txt
+e5.R3.none.7,0.9097298215420189,cost.txt
+e5.R3.none.7.steps,6.95,cost.txt
+e5.R3.none.7.kept,95556.25,cost.txt
+e5.R3.none.7.nokeep,0.00021507923897882384,cost.txt
+e5.R3.none.7.seconds,381.6,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.none.first,10000000,cost.txt
+e5.R3.ion.2.d,0.1410993388567515,cost.txt
+e5.R3.ion.2.lo,0.129621594725688,cost.txt
+e5.R3.ion.2.hi,0.1528116964519454,cost.txt
+e5.R3.ion.2.w,0,cost.txt
+e5.R3.ion.2.n,40,cost.txt
+e5.R3.ion.2.worse,40,cost.txt
+e5.R3.ion.2.label,HURTS,cost.txt
+e5.R3.ion.2,1.0644586174858133,cost.txt
+e5.R3.ion.2.steps,2.825,cost.txt
+e5.R3.ion.2.kept,28.5,cost.txt
+e5.R3.ion.2.nokeep,0.07162819121633049,cost.txt
+e5.R3.ion.2.seconds,0.0018360000000000002,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.ion.3.d,0.0657259431520394,cost.txt
+e5.R3.ion.3.lo,0.05709090428956365,cost.txt
+e5.R3.ion.3.hi,0.07489537646575835,cost.txt
+e5.R3.ion.3.w,0,cost.txt
+e5.R3.ion.3.n,40,cost.txt
+e5.R3.ion.3.worse,40,cost.txt
+e5.R3.ion.3.label,HURTS,cost.txt
+e5.R3.ion.3,0.9890852217811013,cost.txt
+e5.R3.ion.3.steps,2.525,cost.txt
+e5.R3.ion.3.kept,275.0,cost.txt
+e5.R3.ion.3.nokeep,0.014463149623401155,cost.txt
+e5.R3.ion.3.seconds,0.01692,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.ion.4.d,0.024496496907579293,cost.txt
+e5.R3.ion.4.lo,0.017187261272164824,cost.txt
+e5.R3.ion.4.hi,0.03232822495896522,cost.txt
+e5.R3.ion.4.w,3,cost.txt
+e5.R3.ion.4.n,40,cost.txt
+e5.R3.ion.4.worse,37,cost.txt
+e5.R3.ion.4.label,HURTS,cost.txt
+e5.R3.ion.4,0.9478557755366411,cost.txt
+e5.R3.ion.4.steps,3.175,cost.txt
+e5.R3.ion.4.kept,1975.0,cost.txt
+e5.R3.ion.4.nokeep,0.0005542519007437035,cost.txt
+e5.R3.ion.4.seconds,0.2004,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.ion.5.d,0.005547979041534287,cost.txt
+e5.R3.ion.5.lo,-0.0011683069793991224,cost.txt
+e5.R3.ion.5.hi,0.012434092731609264,cost.txt
+e5.R3.ion.5.w,16,cost.txt
+e5.R3.ion.5.n,40,cost.txt
+e5.R3.ion.5.worse,24,cost.txt
+e5.R3.ion.5.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R3.ion.5,0.928907257670596,cost.txt
+e5.R3.ion.5.steps,4.575,cost.txt
+e5.R3.ion.5.kept,8850.0,cost.txt
+e5.R3.ion.5.nokeep,0.00026729169560507854,cost.txt
+e5.R3.ion.5.seconds,2.6760000000000006,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.ion.6.d,-0.003788517020841614,cost.txt
+e5.R3.ion.6.lo,-0.009962438643914615,cost.txt
+e5.R3.ion.6.hi,0.0026808600844553444,cost.txt
+e5.R3.ion.6.w,23,cost.txt
+e5.R3.ion.6.n,40,cost.txt
+e5.R3.ion.6.worse,17,cost.txt
+e5.R3.ion.6.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R3.ion.6,0.91957076160822,cost.txt
+e5.R3.ion.6.steps,5.575,cost.txt
+e5.R3.ion.6.kept,19910.5,cost.txt
+e5.R3.ion.6.nokeep,0.00044669430929767263,cost.txt
+e5.R3.ion.6.seconds,31.560000000000002,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.ion.7.d,-0.010264411019734037,cost.txt
+e5.R3.ion.7.lo,-0.01580526427294655,cost.txt
+e5.R3.ion.7.hi,-0.004549038865148359,cost.txt
+e5.R3.ion.7.w,31,cost.txt
+e5.R3.ion.7.n,40,cost.txt
+e5.R3.ion.7.worse,9,cost.txt
+e5.R3.ion.7.label,HELPS,cost.txt
+e5.R3.ion.7,0.9130948676093279,cost.txt
+e5.R3.ion.7.steps,6.825,cost.txt
+e5.R3.ion.7.kept,102612.75,cost.txt
+e5.R3.ion.7.nokeep,9.981552201846667e-05,cost.txt
+e5.R3.ion.7.seconds,375.6,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.ion.first,10000000,cost.txt
+e5.R3.good.2.d,0.15734092602111446,cost.txt
+e5.R3.good.2.lo,0.1443298528561638,cost.txt
+e5.R3.good.2.hi,0.17022478737466828,cost.txt
+e5.R3.good.2.w,0,cost.txt
+e5.R3.good.2.n,40,cost.txt
+e5.R3.good.2.worse,40,cost.txt
+e5.R3.good.2.label,HURTS,cost.txt
+e5.R3.good.2,1.0807002046501764,cost.txt
+e5.R3.good.2.steps,3.3,cost.txt
+e5.R3.good.2.kept,28.0,cost.txt
+e5.R3.good.2.nokeep,0.09791931237568344,cost.txt
+e5.R3.good.2.seconds,0.002064,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.good.3.d,0.07544114978060448,cost.txt
+e5.R3.good.3.lo,0.06641898926214836,cost.txt
+e5.R3.good.3.hi,0.08425699790558676,cost.txt
+e5.R3.good.3.w,0,cost.txt
+e5.R3.good.3.n,40,cost.txt
+e5.R3.good.3.worse,40,cost.txt
+e5.R3.good.3.label,HURTS,cost.txt
+e5.R3.good.3,0.9988004284096664,cost.txt
+e5.R3.good.3.steps,2.7,cost.txt
+e5.R3.good.3.kept,264.5,cost.txt
+e5.R3.good.3.nokeep,0.026013293582073254,cost.txt
+e5.R3.good.3.seconds,0.017760000000000005,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.good.4.d,0.03807210108218016,cost.txt
+e5.R3.good.4.lo,0.030041713623102564,cost.txt
+e5.R3.good.4.hi,0.0465114781564714,cost.txt
+e5.R3.good.4.w,2,cost.txt
+e5.R3.good.4.n,40,cost.txt
+e5.R3.good.4.worse,38,cost.txt
+e5.R3.good.4.label,HURTS,cost.txt
+e5.R3.good.4,0.9614313797112419,cost.txt
+e5.R3.good.4.steps,3.625,cost.txt
+e5.R3.good.4.kept,1747.0,cost.txt
+e5.R3.good.4.nokeep,0.021685117424104308,cost.txt
+e5.R3.good.4.seconds,0.22199999999999998,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.good.5.d,0.02079825890023308,cost.txt
+e5.R3.good.5.lo,0.013859993776886867,cost.txt
+e5.R3.good.5.hi,0.027877185125779937,cost.txt
+e5.R3.good.5.w,6,cost.txt
+e5.R3.good.5.n,40,cost.txt
+e5.R3.good.5.worse,34,cost.txt
+e5.R3.good.5.label,HURTS,cost.txt
+e5.R3.good.5,0.9441575375292949,cost.txt
+e5.R3.good.5.steps,4.45,cost.txt
+e5.R3.good.5.kept,5431.0,cost.txt
+e5.R3.good.5.nokeep,0.00011435552929178877,cost.txt
+e5.R3.good.5.seconds,2.6160000000000005,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.good.6.d,0.012620479264121992,cost.txt
+e5.R3.good.6.lo,0.006019118936379816,cost.txt
+e5.R3.good.6.hi,0.019431021844203682,cost.txt
+e5.R3.good.6.w,11,cost.txt
+e5.R3.good.6.n,40,cost.txt
+e5.R3.good.6.worse,29,cost.txt
+e5.R3.good.6.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R3.good.6,0.9359797578931838,cost.txt
+e5.R3.good.6.steps,5.375,cost.txt
+e5.R3.good.6.kept,18428.75,cost.txt
+e5.R3.good.6.nokeep,4.133020162020861e-05,cost.txt
+e5.R3.good.6.seconds,30.6,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.good.7.d,0.007450731331215972,cost.txt
+e5.R3.good.7.lo,0.0008744261128473569,cost.txt
+e5.R3.good.7.hi,0.01417714655771611,cost.txt
+e5.R3.good.7.w,14,cost.txt
+e5.R3.good.7.n,40,cost.txt
+e5.R3.good.7.worse,26,cost.txt
+e5.R3.good.7.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R3.good.7,0.9308100099602779,cost.txt
+e5.R3.good.7.steps,7.05,cost.txt
+e5.R3.good.7.kept,85586.25,cost.txt
+e5.R3.good.7.nokeep,6.876202036928802e-05,cost.txt
+e5.R3.good.7.seconds,386.4,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R3.good.first,None,cost.txt
+e5.N4.none.d,-0.0165679282759185,cost.txt
+e5.N4.none.lo,-0.020556153504066952,cost.txt
+e5.N4.none.hi,-0.012812073015156836,cost.txt
+e5.N4.none.w,39,cost.txt
+e5.N4.none.n,40,cost.txt
+e5.N4.none.worse,1,cost.txt
+e5.N4.none.label,HELPS,cost.txt
+e5.N4.none,0.8802583970687948,cost.txt
+e5.N4.e0003.d,-0.016420639728989772,cost.txt
+e5.N4.e0003.lo,-0.020301561956860663,cost.txt
+e5.N4.e0003.hi,-0.012597823543200139,cost.txt
+e5.N4.e0003.w,39,cost.txt
+e5.N4.e0003.n,40,cost.txt
+e5.N4.e0003.worse,1,cost.txt
+e5.N4.e0003.label,HELPS,cost.txt
+e5.N4.e0003,0.8804056856157235,cost.txt
+e5.N4.e001.d,-0.011308363358747691,cost.txt
+e5.N4.e001.lo,-0.015489070642350056,cost.txt
+e5.N4.e001.hi,-0.0072364702615959845,cost.txt
+e5.N4.e001.w,34,cost.txt
+e5.N4.e001.n,40,cost.txt
+e5.N4.e001.worse,6,cost.txt
+e5.N4.e001.label,HELPS,cost.txt
+e5.N4.e001,0.8855179619859654,cost.txt
+e5.N4.e003.d,0.009625664329396719,cost.txt
+e5.N4.e003.lo,0.004039412110834734,cost.txt
+e5.N4.e003.hi,0.01503951384536181,cost.txt
+e5.N4.e003.w,13,cost.txt
+e5.N4.e003.n,40,cost.txt
+e5.N4.e003.worse,27,cost.txt
+e5.N4.e003.label,NO CLEAR DIFFERENCE,cost.txt
+e5.N4.e003,0.90645198967411,cost.txt
+e5.N4.e01.d,0.0942150831202909,cost.txt
+e5.N4.e01.lo,0.0821004471978441,cost.txt
+e5.N4.e01.hi,0.10598885505343372,cost.txt
+e5.N4.e01.w,0,cost.txt
+e5.N4.e01.n,40,cost.txt
+e5.N4.e01.worse,40,cost.txt
+e5.N4.e01.label,HURTS,cost.txt
+e5.N4.e01,0.9910414084650041,cost.txt
+e5.N4.e03.d,0.3264460153248806,cost.txt
+e5.N4.e03.lo,0.29244460167561387,cost.txt
+e5.N4.e03.hi,0.35867533802870954,cost.txt
+e5.N4.e03.w,0,cost.txt
+e5.N4.e03.n,40,cost.txt
+e5.N4.e03.worse,40,cost.txt
+e5.N4.e03.label,HURTS,cost.txt
+e5.N4.e03,1.223272340669594,cost.txt
+e5.N4.ion.d,-0.014032393975855368,cost.txt
+e5.N4.ion.lo,-0.0180033236628805,cost.txt
+e5.N4.ion.hi,-0.01019258557884646,cost.txt
+e5.N4.ion.w,36,cost.txt
+e5.N4.ion.n,40,cost.txt
+e5.N4.ion.worse,4,cost.txt
+e5.N4.ion.label,HELPS,cost.txt
+e5.N4.ion,0.8827939313688578,cost.txt
+e5.N4.good.d,0.007558590695033325,cost.txt
+e5.N4.good.lo,0.0021304191227386167,cost.txt
+e5.N4.good.hi,0.012906576172312195,cost.txt
+e5.N4.good.w,13,cost.txt
+e5.N4.good.n,40,cost.txt
+e5.N4.good.worse,27,cost.txt
+e5.N4.good.label,NO CLEAR DIFFERENCE,cost.txt
+e5.N4.good,0.9043849160397466,cost.txt
+e5.N4.poor.d,0.15452528723439163,cost.txt
+e5.N4.poor.lo,0.1374343726774524,cost.txt
+e5.N4.poor.hi,0.1711837949024657,cost.txt
+e5.N4.poor.w,0,cost.txt
+e5.N4.poor.n,40,cost.txt
+e5.N4.poor.worse,40,cost.txt
+e5.N4.poor.label,HURTS,cost.txt
+e5.N4.poor,1.051351612579105,cost.txt
+e5.R4.none.2.d,0.16321946028141707,cost.txt
+e5.R4.none.2.lo,0.15022161582675855,cost.txt
+e5.R4.none.2.hi,0.17601589151598568,cost.txt
+e5.R4.none.2.w,0,cost.txt
+e5.R4.none.2.n,40,cost.txt
+e5.R4.none.2.worse,40,cost.txt
+e5.R4.none.2.label,HURTS,cost.txt
+e5.R4.none.2,1.0600457856261303,cost.txt
+e5.R4.none.2.steps,2.925,cost.txt
+e5.R4.none.2.kept,25.0,cost.txt
+e5.R4.none.2.nokeep,0.060994678076362406,cost.txt
+e5.R4.none.2.seconds,0.0018840000000000003,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.none.3.d,0.0831769780525919,cost.txt
+e5.R4.none.3.lo,0.07491023986655988,cost.txt
+e5.R4.none.3.hi,0.09174458152952233,cost.txt
+e5.R4.none.3.w,0,cost.txt
+e5.R4.none.3.n,40,cost.txt
+e5.R4.none.3.worse,40,cost.txt
+e5.R4.none.3.label,HURTS,cost.txt
+e5.R4.none.3,0.9800033033973051,cost.txt
+e5.R4.none.3.steps,3.1,cost.txt
+e5.R4.none.3.kept,227.0,cost.txt
+e5.R4.none.3.nokeep,0.015033445615755939,cost.txt
+e5.R4.none.3.seconds,0.01968,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.none.4.d,0.03887399009459637,cost.txt
+e5.R4.none.4.lo,0.03244629313525452,cost.txt
+e5.R4.none.4.hi,0.04607003371124846,cost.txt
+e5.R4.none.4.w,1,cost.txt
+e5.R4.none.4.n,40,cost.txt
+e5.R4.none.4.worse,39,cost.txt
+e5.R4.none.4.label,HURTS,cost.txt
+e5.R4.none.4,0.9357003154393096,cost.txt
+e5.R4.none.4.steps,3.45,cost.txt
+e5.R4.none.4.kept,1833.0,cost.txt
+e5.R4.none.4.nokeep,0.0008497637784915406,cost.txt
+e5.R4.none.4.seconds,0.2136,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.none.5.d,0.01666964448428731,cost.txt
+e5.R4.none.5.lo,0.01102584709078592,cost.txt
+e5.R4.none.5.hi,0.022363830897484862,cost.txt
+e5.R4.none.5.w,7,cost.txt
+e5.R4.none.5.n,40,cost.txt
+e5.R4.none.5.worse,33,cost.txt
+e5.R4.none.5.label,HURTS,cost.txt
+e5.R4.none.5,0.9134959698290006,cost.txt
+e5.R4.none.5.steps,4.75,cost.txt
+e5.R4.none.5.kept,6549.75,cost.txt
+e5.R4.none.5.nokeep,0.00035411335724981825,cost.txt
+e5.R4.none.5.seconds,2.7600000000000007,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.none.6.d,0.004619848189305097,cost.txt
+e5.R4.none.6.lo,-0.00043971340814827895,cost.txt
+e5.R4.none.6.hi,0.009936044070178186,cost.txt
+e5.R4.none.6.w,14,cost.txt
+e5.R4.none.6.n,40,cost.txt
+e5.R4.none.6.worse,26,cost.txt
+e5.R4.none.6.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R4.none.6,0.9014461735340185,cost.txt
+e5.R4.none.6.steps,5.9,cost.txt
+e5.R4.none.6.kept,16299.25,cost.txt
+e5.R4.none.6.nokeep,0.0004649410871986613,cost.txt
+e5.R4.none.6.seconds,33.120000000000005,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.none.7.d,-0.0056069543421106705,cost.txt
+e5.R4.none.7.lo,-0.010351655435553431,cost.txt
+e5.R4.none.7.hi,-0.0009869441159907324,cost.txt
+e5.R4.none.7.w,26,cost.txt
+e5.R4.none.7.n,40,cost.txt
+e5.R4.none.7.worse,14,cost.txt
+e5.R4.none.7.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R4.none.7,0.8912193710026026,cost.txt
+e5.R4.none.7.steps,7.45,cost.txt
+e5.R4.none.7.kept,76764.75,cost.txt
+e5.R4.none.7.nokeep,0.00046496414315849564,cost.txt
+e5.R4.none.7.seconds,405.6,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.none.first,None,cost.txt
+e5.R4.ion.2.d,0.1672271926801034,cost.txt
+e5.R4.ion.2.lo,0.1539632277167844,cost.txt
+e5.R4.ion.2.hi,0.18068523387883084,cost.txt
+e5.R4.ion.2.w,0,cost.txt
+e5.R4.ion.2.n,40,cost.txt
+e5.R4.ion.2.worse,40,cost.txt
+e5.R4.ion.2.label,HURTS,cost.txt
+e5.R4.ion.2,1.0640535180248167,cost.txt
+e5.R4.ion.2.steps,3.3,cost.txt
+e5.R4.ion.2.kept,25.0,cost.txt
+e5.R4.ion.2.nokeep,0.08109790076996848,cost.txt
+e5.R4.ion.2.seconds,0.002064,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.ion.3.d,0.08820508674771564,cost.txt
+e5.R4.ion.3.lo,0.0794302495553981,cost.txt
+e5.R4.ion.3.hi,0.09734345023649817,cost.txt
+e5.R4.ion.3.w,0,cost.txt
+e5.R4.ion.3.n,40,cost.txt
+e5.R4.ion.3.worse,40,cost.txt
+e5.R4.ion.3.label,HURTS,cost.txt
+e5.R4.ion.3,0.9850314120924288,cost.txt
+e5.R4.ion.3.steps,3.025,cost.txt
+e5.R4.ion.3.kept,245.5,cost.txt
+e5.R4.ion.3.nokeep,0.015088949594619172,cost.txt
+e5.R4.ion.3.seconds,0.01932,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.ion.4.d,0.04213481750929672,cost.txt
+e5.R4.ion.4.lo,0.03550285961339486,cost.txt
+e5.R4.ion.4.hi,0.04917204049615719,cost.txt
+e5.R4.ion.4.w,1,cost.txt
+e5.R4.ion.4.n,40,cost.txt
+e5.R4.ion.4.worse,39,cost.txt
+e5.R4.ion.4.label,HURTS,cost.txt
+e5.R4.ion.4,0.93896114285401,cost.txt
+e5.R4.ion.4.steps,3.425,cost.txt
+e5.R4.ion.4.kept,1831.0,cost.txt
+e5.R4.ion.4.nokeep,0.0004933442939048927,cost.txt
+e5.R4.ion.4.seconds,0.2124,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.ion.5.d,0.019614519590371148,cost.txt
+e5.R4.ion.5.lo,0.014263543363620021,cost.txt
+e5.R4.ion.5.hi,0.025410904459232414,cost.txt
+e5.R4.ion.5.w,5,cost.txt
+e5.R4.ion.5.n,40,cost.txt
+e5.R4.ion.5.worse,35,cost.txt
+e5.R4.ion.5.label,HURTS,cost.txt
+e5.R4.ion.5,0.9164408449350845,cost.txt
+e5.R4.ion.5.steps,4.7,cost.txt
+e5.R4.ion.5.kept,7853.0,cost.txt
+e5.R4.ion.5.nokeep,0.00020245319200472666,cost.txt
+e5.R4.ion.5.seconds,2.7360000000000007,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.ion.6.d,0.008074052186195052,cost.txt
+e5.R4.ion.6.lo,0.0032348228032694523,cost.txt
+e5.R4.ion.6.hi,0.013274332908240151,cost.txt
+e5.R4.ion.6.w,11,cost.txt
+e5.R4.ion.6.n,40,cost.txt
+e5.R4.ion.6.worse,29,cost.txt
+e5.R4.ion.6.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R4.ion.6,0.9049003775309081,cost.txt
+e5.R4.ion.6.steps,6.075,cost.txt
+e5.R4.ion.6.kept,15334.25,cost.txt
+e5.R4.ion.6.nokeep,0.0004558154114287201,cost.txt
+e5.R4.ion.6.seconds,33.96,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.ion.7.d,-0.0021048879273252606,cost.txt
+e5.R4.ion.7.lo,-0.006705377886932901,cost.txt
+e5.R4.ion.7.hi,0.0024774731764536048,cost.txt
+e5.R4.ion.7.w,25,cost.txt
+e5.R4.ion.7.n,40,cost.txt
+e5.R4.ion.7.worse,15,cost.txt
+e5.R4.ion.7.label,NO CLEAR DIFFERENCE,cost.txt
+e5.R4.ion.7,0.8947214374173879,cost.txt
+e5.R4.ion.7.steps,7.6,cost.txt
+e5.R4.ion.7.kept,54708.0,cost.txt
+e5.R4.ion.7.nokeep,0.0004808849007822123,cost.txt
+e5.R4.ion.7.seconds,412.8,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.ion.first,None,cost.txt
+e5.R4.good.2.d,0.18487493831318907,cost.txt
+e5.R4.good.2.lo,0.17006844659218537,cost.txt
+e5.R4.good.2.hi,0.19883748996937176,cost.txt
+e5.R4.good.2.w,0,cost.txt
+e5.R4.good.2.n,40,cost.txt
+e5.R4.good.2.worse,40,cost.txt
+e5.R4.good.2.label,HURTS,cost.txt
+e5.R4.good.2,1.0817012636579024,cost.txt
+e5.R4.good.2.steps,3.8,cost.txt
+e5.R4.good.2.kept,24.0,cost.txt
+e5.R4.good.2.nokeep,0.10427407779773071,cost.txt
+e5.R4.good.2.seconds,0.002304,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.good.3.d,0.10245286414958996,cost.txt
+e5.R4.good.3.lo,0.09287257212103724,cost.txt
+e5.R4.good.3.hi,0.11209158849036167,cost.txt
+e5.R4.good.3.w,0,cost.txt
+e5.R4.good.3.n,40,cost.txt
+e5.R4.good.3.worse,40,cost.txt
+e5.R4.good.3.label,HURTS,cost.txt
+e5.R4.good.3,0.9992791894943032,cost.txt
+e5.R4.good.3.steps,3.15,cost.txt
+e5.R4.good.3.kept,208.0,cost.txt
+e5.R4.good.3.nokeep,0.014661245047638036,cost.txt
+e5.R4.good.3.seconds,0.01992,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.good.4.d,0.05849472836695975,cost.txt
+e5.R4.good.4.lo,0.0513231440138215,cost.txt
+e5.R4.good.4.hi,0.06599744688115437,cost.txt
+e5.R4.good.4.w,0,cost.txt
+e5.R4.good.4.n,40,cost.txt
+e5.R4.good.4.worse,40,cost.txt
+e5.R4.good.4.label,HURTS,cost.txt
+e5.R4.good.4,0.955321053711673,cost.txt
+e5.R4.good.4.steps,3.6,cost.txt
+e5.R4.good.4.kept,1590.5,cost.txt
+e5.R4.good.4.nokeep,0.0005190157799451143,cost.txt
+e5.R4.good.4.seconds,0.22080000000000002,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.good.5.d,0.03612631039737243,cost.txt
+e5.R4.good.5.lo,0.030014707499510192,cost.txt
+e5.R4.good.5.hi,0.042534098205291006,cost.txt
+e5.R4.good.5.w,2,cost.txt
+e5.R4.good.5.n,40,cost.txt
+e5.R4.good.5.worse,38,cost.txt
+e5.R4.good.5.label,HURTS,cost.txt
+e5.R4.good.5,0.9329526357420856,cost.txt
+e5.R4.good.5.steps,4.725,cost.txt
+e5.R4.good.5.kept,6973.0,cost.txt
+e5.R4.good.5.nokeep,0.00011095868004658636,cost.txt
+e5.R4.good.5.seconds,2.7480000000000007,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.good.6.d,0.026047901224956427,cost.txt
+e5.R4.good.6.lo,0.020020358753683163,cost.txt
+e5.R4.good.6.hi,0.03202208816929249,cost.txt
+e5.R4.good.6.w,4,cost.txt
+e5.R4.good.6.n,40,cost.txt
+e5.R4.good.6.worse,36,cost.txt
+e5.R4.good.6.label,HURTS,cost.txt
+e5.R4.good.6,0.9228742265696697,cost.txt
+e5.R4.good.6.steps,6.0,cost.txt
+e5.R4.good.6.kept,12583.5,cost.txt
+e5.R4.good.6.nokeep,0.00013973944500582914,cost.txt
+e5.R4.good.6.seconds,33.6,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.good.7.d,0.017835380470191776,cost.txt
+e5.R4.good.7.lo,0.012184640789362572,cost.txt
+e5.R4.good.7.hi,0.023636090335714857,cost.txt
+e5.R4.good.7.w,5,cost.txt
+e5.R4.good.7.n,40,cost.txt
+e5.R4.good.7.worse,35,cost.txt
+e5.R4.good.7.label,HURTS,cost.txt
+e5.R4.good.7,0.9146617058149051,cost.txt
+e5.R4.good.7.steps,7.475,cost.txt
+e5.R4.good.7.kept,63209.25,cost.txt
+e5.R4.good.7.nokeep,0.00016677441704960607,cost.txt
+e5.R4.good.7.seconds,406.8,"runs x (steps replayed + 1) x shortest published times in arXiv:2604.25863, Table I and Sect. III-A"
+e5.R4.good.first,None,cost.txt
+e5.stepns,4256,"sum of shortest published times, 2-state circuit"
+e5.time.q2,89.6,cost-time.txt
+e5.store.q2,3,cost-time.txt
+e5.mult.q2,20,cost-time.txt
+e5.time.q3,153.7,cost-time.txt
+e5.store.q3,8,cost-time.txt
+e5.mult.q3,90,cost-time.txt
+e5.time.q4,326.4,cost-time.txt
+e5.store.q4,15,cost-time.txt
+e5.mult.q4,272,cost-time.txt
+e5.time.c2,82.5,cost-time.txt
+e5.store.c2,1,cost-time.txt
+e5.mult.c2,6,cost-time.txt
+e5.time.c3,87.5,cost-time.txt
+e5.store.c3,2,cost-time.txt
+e5.mult.c3,12,cost-time.txt
+e5.time.c4,93.7,cost-time.txt
+e5.store.c4,3,cost-time.txt
+e5.mult.c4,20,cost-time.txt
+e5.time.c5,95.0,cost-time.txt
+e5.store.c5,4,cost-time.txt
+e5.mult.c5,30,cost-time.txt
+e5.time.c9,148.8,cost-time.txt
+e5.store.c9,8,cost-time.txt
+e5.mult.c9,90,cost-time.txt
+e5.time.c16,311.6,cost-time.txt
+e5.store.c16,15,cost-time.txt
+e5.mult.c16,272,cost-time.txt
+e5.train.q2,14,cost-time.txt
+e5.train.c2,11,cost-time.txt
+e5.train.q3,27,cost-time.txt
+e5.train.c3,14,cost-time.txt
+e5.train.q4,43,cost-time.txt
+e5.train.c4,16,cost-time.txt
+e5.circ2.dq,3,cost-circuits.txt
+e5.circ2.dg,10,cost-circuits.txt
+e5.circ2.mq,2,cost-circuits.txt
+e5.circ2.mg,2,cost-circuits.txt
+e5.circ2.read,2,cost-circuits.txt
+e5.circ3.dq,4,cost-circuits.txt
+e5.circ3.dg,57,cost-circuits.txt
+e5.circ3.mq,3,cost-circuits.txt
+e5.circ3.mg,10,cost-circuits.txt
+e5.circ3.read,2,cost-circuits.txt
+e5.circ4.dq,4,cost-circuits.txt
+e5.circ4.dg,57,cost-circuits.txt
+e5.circ4.mq,3,cost-circuits.txt
+e5.circ4.mg,10,cost-circuits.txt
+e5.circ4.read,2,cost-circuits.txt
+e5.labels,84,count of labels in cost.txt
+e6.windows,6046,repeat.txt
+e6.q2,0.9993281924840554,repeat.txt
+e6.q3,0.9343434121437335,repeat.txt
+e6.q4,0.9133756105361913,repeat.txt
+e6.c2,1.0336657805851115,repeat.txt
+e6.c3,0.956044089029875,repeat.txt
+e6.c4,0.9281229574050986,repeat.txt
+e6.c5,0.9149933490285772,repeat.txt
+e6.c9,0.8942555569486437,repeat.txt
+e6.c16,0.8871983940570016,repeat.txt
+e6.A2.d,-0.0343375881010561,repeat.txt
+e6.A2.lo,-0.04878349524419002,repeat.txt
+e6.A2.hi,-0.02105194484487621,repeat.txt
+e6.A2.w,38,repeat.txt
+e6.A2.n,40,repeat.txt
+e6.A2.worse,2,repeat.txt
+e6.A2.label,HELPS,repeat.txt
+e6.A3.d,-0.02170067688614165,repeat.txt
+e6.A3.lo,-0.02843088325617365,repeat.txt
+e6.A3.hi,-0.015513906849958778,repeat.txt
+e6.A3.w,35,repeat.txt
+e6.A3.n,40,repeat.txt
+e6.A3.worse,5,repeat.txt
+e6.A3.label,HELPS,repeat.txt
+e6.A4.d,-0.014747346868907251,repeat.txt
+e6.A4.lo,-0.019550623595415838,repeat.txt
+e6.A4.hi,-0.009820355012995503,repeat.txt
+e6.A4.w,34,repeat.txt
+e6.A4.n,40,repeat.txt
+e6.A4.worse,6,repeat.txt
+e6.A4.label,HELPS,repeat.txt
+e6.B2.d,0.04328410345418025,repeat.txt
+e6.B2.lo,0.028628689245032653,repeat.txt
+e6.B2.hi,0.05850478471418834,repeat.txt
+e6.B2.w,4,repeat.txt
+e6.B2.n,40,repeat.txt
+e6.B2.worse,36,repeat.txt
+e6.B2.label,HURTS,repeat.txt
+e6.B3.d,0.006220454738634808,repeat.txt
+e6.B3.lo,0.0012298450541626288,repeat.txt
+e6.B3.hi,0.011229225925071465,repeat.txt
+e6.B3.w,10,repeat.txt
+e6.B3.n,40,repeat.txt
+e6.B3.worse,30,repeat.txt
+e6.B3.label,HURTS,repeat.txt
+e6.B4.d,-0.001617738492385805,repeat.txt
+e6.B4.lo,-0.0057128032165584125,repeat.txt
+e6.B4.hi,0.002390895354678168,repeat.txt
+e6.B4.w,22,repeat.txt
+e6.B4.n,40,repeat.txt
+e6.B4.worse,18,repeat.txt
+e6.B4.label,NO CLEAR DIFFERENCE,repeat.txt
+e6.D2.d,0.07120523507895671,repeat.txt
+e6.D2.lo,0.05303286726518273,repeat.txt
+e6.D2.hi,0.09042377871923,repeat.txt
+e6.D2.w,1,repeat.txt
+e6.D2.n,40,repeat.txt
+e6.D2.worse,39,repeat.txt
+e6.D2.label,HURTS,repeat.txt
+e6.D3.d,0.040087855195089575,repeat.txt
+e6.D3.lo,0.03231008333711701,repeat.txt
+e6.D3.hi,0.04787903420213243,repeat.txt
+e6.D3.w,1,repeat.txt
+e6.D3.n,40,repeat.txt
+e6.D3.worse,39,repeat.txt
+e6.D3.label,HURTS,repeat.txt
+e6.D4.d,0.026177216479189802,repeat.txt
+e6.D4.lo,0.020049965715054057,repeat.txt
+e6.D4.hi,0.03261576231326595,repeat.txt
+e6.D4.w,1,repeat.txt
+e6.D4.n,40,repeat.txt
+e6.D4.worse,39,repeat.txt
+e6.D4.label,HURTS,repeat.txt
+e6w.q2,0.493863320421214,repeat.txt
+e6w.q3,0.4576402908328099,repeat.txt
+e6w.q4,0.44816827442689783,repeat.txt
+e6w.c2,0.5098037806484295,repeat.txt
+e6w.c3,0.4650297255927531,repeat.txt
+e6w.c4,0.4531677299022844,repeat.txt
+e6w.A2.d,-0.015940460227215396,repeat.txt
+e6w.A2.lo,-0.023405500884934382,repeat.txt
+e6w.A2.hi,-0.009795795224960685,repeat.txt
+e6w.A2.w,36,repeat.txt
+e6w.A2.n,40,repeat.txt
+e6w.A2.worse,4,repeat.txt
+e6w.A2.label,HELPS,repeat.txt
+e6w.A3.d,-0.007389434759943232,repeat.txt
+e6w.A3.lo,-0.010695968490981065,repeat.txt
+e6w.A3.hi,-0.004431052419734207,repeat.txt
+e6w.A3.w,33,repeat.txt
+e6w.A3.n,40,repeat.txt
+e6w.A3.worse,7,repeat.txt
+e6w.A3.label,HELPS,repeat.txt
+e6w.A4.d,-0.004999455475386602,repeat.txt
+e6w.A4.lo,-0.007324976685350143,repeat.txt
+e6w.A4.hi,-0.0028306677716099502,repeat.txt
+e6w.A4.w,34,repeat.txt
+e6w.A4.n,40,repeat.txt
+e6w.A4.worse,6,repeat.txt
+e6w.A4.label,HELPS,repeat.txt
+e6n.q2,1.4509578145684798,repeat.txt
+e6n.q3,1.3856968396009723,repeat.txt
+e6n.q4,1.3674881795630618,repeat.txt
+e6n.c2,1.4875407505446216,repeat.txt
+e6n.c3,1.4049770412893268,repeat.txt
+e6n.c4,1.3819238363188702,repeat.txt
+e6n.A2.d,-0.03658293597614157,repeat.txt
+e6n.A2.lo,-0.04781170635579607,repeat.txt
+e6n.A2.hi,-0.025796040756212703,repeat.txt
+e6n.A2.w,38,repeat.txt
+e6n.A2.n,40,repeat.txt
+e6n.A2.worse,2,repeat.txt
+e6n.A2.label,HELPS,repeat.txt
+e6n.A3.d,-0.019280201688354523,repeat.txt
+e6n.A3.lo,-0.02384707993759656,repeat.txt
+e6n.A3.hi,-0.01465996735528084,repeat.txt
+e6n.A3.w,38,repeat.txt
+e6n.A3.n,40,repeat.txt
+e6n.A3.worse,2,repeat.txt
+e6n.A3.label,HELPS,repeat.txt
+e6n.A4.d,-0.014435656755808287,repeat.txt
+e6n.A4.lo,-0.02193430910452019,repeat.txt
+e6n.A4.hi,-0.008289535076514318,repeat.txt
+e6n.A4.w,30,repeat.txt
+e6n.A4.n,40,repeat.txt
+e6n.A4.worse,10,repeat.txt
+e6n.A4.label,HELPS,repeat.txt
+e6m.q2,1.0064833574785084,repeat.txt
+e6m.q3,0.9477073894628966,repeat.txt
+e6m.q4,0.9290868596843851,repeat.txt
+e6m.c2,1.0352757078701422,repeat.txt
+e6m.c3,0.9598729368444306,repeat.txt
+e6m.c4,0.9341023156094522,repeat.txt
+e6m.c5,0.9188289544590484,repeat.txt
+e6m.A2.d,-0.02879235039163396,repeat.txt
+e6m.A2.lo,-0.04393985361597269,repeat.txt
+e6m.A2.hi,-0.014882074335659974,repeat.txt
+e6m.A2.w,33,repeat.txt
+e6m.A2.n,40,repeat.txt
+e6m.A2.worse,7,repeat.txt
+e6m.A2.label,HELPS,repeat.txt
+e6m.A3.d,-0.012165547381534005,repeat.txt
+e6m.A3.lo,-0.01820372866967367,repeat.txt
+e6m.A3.hi,-0.0072816043121201966,repeat.txt
+e6m.A3.w,33,repeat.txt
+e6m.A3.n,40,repeat.txt
+e6m.A3.worse,7,repeat.txt
+e6m.A3.label,HELPS,repeat.txt
+e6m.A4.d,-0.005015455925067251,repeat.txt
+e6m.A4.lo,-0.00923422118458847,repeat.txt
+e6m.A4.hi,-0.0010793284224274375,repeat.txt
+e6m.A4.w,26,repeat.txt
+e6m.A4.n,40,repeat.txt
+e6m.A4.worse,14,repeat.txt
+e6m.A4.label,NO CLEAR DIFFERENCE,repeat.txt
+e6m.B2.d,0.04661042063407783,repeat.txt
+e6m.B2.lo,0.0325766527900723,repeat.txt
+e6m.B2.hi,0.06125630138470258,repeat.txt
+e6m.B2.w,3,repeat.txt
+e6m.B2.n,40,repeat.txt
+e6m.B2.worse,37,repeat.txt
+e6m.B2.label,HURTS,repeat.txt
+e6m.B3.d,0.013605073853444335,repeat.txt
+e6m.B3.lo,0.009270117558315156,repeat.txt
+e6m.B3.hi,0.017853490049515246,repeat.txt
+e6m.B3.w,5,repeat.txt
+e6m.B3.n,40,repeat.txt
+e6m.B3.worse,35,repeat.txt
+e6m.B3.label,HURTS,repeat.txt
+e6m.B4.d,0.010257905225336653,repeat.txt
+e6m.B4.lo,0.006950965270980769,repeat.txt
+e6m.B4.hi,0.013596196935985051,repeat.txt
+e6m.B4.w,7,repeat.txt
+e6m.B4.n,40,repeat.txt
+e6m.B4.worse,33,repeat.txt
+e6m.B4.label,HURTS,repeat.txt
+e6w.share.fall,0.085,repeat.txt
+e6w.share.steady,0.848,repeat.txt
+e6w.share.rise,0.061,repeat.txt
+e6w.share.big,0.006,repeat.txt
+e6n.share.fall,0.367,repeat.txt
+e6n.share.steady,0.422,repeat.txt
+e6n.share.rise,0.116,repeat.txt
+e6n.share.big,0.095,repeat.txt
+e6.best,0.9136,repeat.txt
+e6.chain,0.9394,repeat.txt
+e6.C.d,-0.0258,repeat.txt
+e6.C.lo,-0.0327,repeat.txt
+e6.C.hi,-0.0195,repeat.txt
+e6.C.w,37,repeat.txt
+e6.C.n,40,repeat.txt
+e6.C.worse,3,repeat.txt
+e6.C.label,HELPS,repeat.txt
+e26.A2.q,0.9858,repeat.txt
+e26.A2.c,1.0208,repeat.txt
+e26.A2.d,-0.035,repeat.txt
+e26.A2.lo,-0.0447,repeat.txt
+e26.A2.hi,-0.0266,repeat.txt
+e26.A2.w,78,repeat.txt
+e26.A2.n,80,repeat.txt
+e26.A2.worse,2,repeat.txt
+e26.A2.label,HELPS,repeat.txt
+e26.A3.q,0.9187,repeat.txt
+e26.A3.c,0.9397,repeat.txt
+e26.A3.d,-0.021,repeat.txt
+e26.A3.lo,-0.0254,repeat.txt
+e26.A3.hi,-0.0169,repeat.txt
+e26.A3.w,72,repeat.txt
+e26.A3.n,80,repeat.txt
+e26.A3.worse,8,repeat.txt
+e26.A3.label,HELPS,repeat.txt
+e26.A4.q,0.8968,repeat.txt
+e26.A4.c,0.9125,repeat.txt
+e26.A4.d,-0.0157,repeat.txt
+e26.A4.lo,-0.0188,repeat.txt
+e26.A4.hi,-0.0126,repeat.txt
+e26.A4.w,73,repeat.txt
+e26.A4.n,80,repeat.txt
+e26.A4.worse,7,repeat.txt
+e26.A4.label,HELPS,repeat.txt
+e26.B2.q,0.9858,repeat.txt
+e26.B2.c,0.9397,repeat.txt
+e26.B2.d,0.0461,repeat.txt
+e26.B2.lo,0.0369,repeat.txt
+e26.B2.hi,0.056,repeat.txt
+e26.B2.w,6,repeat.txt
+e26.B2.n,80,repeat.txt
+e26.B2.worse,74,repeat.txt
+e26.B2.label,HURTS,repeat.txt
+e26.B3.q,0.9187,repeat.txt
+e26.B3.c,0.9125,repeat.txt
+e26.B3.d,0.0063,repeat.txt
+e26.B3.lo,0.0031,repeat.txt
+e26.B3.hi,0.0093,repeat.txt
+e26.B3.w,20,repeat.txt
+e26.B3.n,80,repeat.txt
+e26.B3.worse,60,repeat.txt
+e26.B3.label,HURTS,repeat.txt
+e26.B4.q,0.8968,repeat.txt
+e26.B4.c,0.8992,repeat.txt
+e26.B4.d,-0.0024,repeat.txt
+e26.B4.lo,-0.005,repeat.txt
+e26.B4.hi,0.0002,repeat.txt
+e26.B4.w,46,repeat.txt
+e26.B4.n,80,repeat.txt
+e26.B4.worse,34,repeat.txt
+e26.B4.label,NO CLEAR DIFFERENCE,repeat.txt
+e26.D2.q,0.9858,repeat.txt
+e26.D2.c,0.9125,repeat.txt
+e26.D2.d,0.0733,repeat.txt
+e26.D2.lo,0.0615,repeat.txt
+e26.D2.hi,0.086,repeat.txt
+e26.D2.w,1,repeat.txt
+e26.D2.n,80,repeat.txt
+e26.D2.worse,79,repeat.txt
+e26.D2.label,HURTS,repeat.txt
+e26.D3.q,0.9187,repeat.txt
+e26.D3.c,0.8798,repeat.txt
+e26.D3.d,0.039,repeat.txt
+e26.D3.lo,0.0335,repeat.txt
+e26.D3.hi,0.0443,repeat.txt
+e26.D3.w,2,repeat.txt
+e26.D3.n,80,repeat.txt
+e26.D3.worse,78,repeat.txt
+e26.D3.label,HURTS,repeat.txt
+e26.D4.q,0.8968,repeat.txt
+e26.D4.c,0.8693,repeat.txt
+e26.D4.d,0.0275,repeat.txt
+e26.D4.lo,0.0227,repeat.txt
+e26.D4.hi,0.0326,repeat.txt
+e26.D4.w,1,repeat.txt
+e26.D4.n,80,repeat.txt
+e26.D4.worse,79,repeat.txt
+e26.D4.label,HURTS,repeat.txt
+c.archive,5767,"new-rivers/choose.txt: ""5767 gauge files read"""
+c.unused,5727,"new-rivers/choose.txt: ""not used before: 5727 left"""
+c.complete,3370,"new-rivers/choose.txt: ""85% of hours present in both periods: 3370 left"""
+c.moves,3321,"new-rivers/choose.txt: ""level moves: 3321 left"""
+c.eligible,3184,"new-rivers/choose.txt: ""not tidal or on a daily cycle: 3184 left"""
+c.rivers,40,"RULES-2-3.md: ""The first 40 are taken, with at most 4 per two-digit number prefix"""
+c.prefixmax,4,"RULES-2-3.md: ""at most 4 per two-digit number prefix"""
+c.present,0.85,"RULES-2-3.md: ""At least 85% of hours present in 2012-2020, and at least 85% in 2021-2024"""
+c.moveshare,0.05,"RULES-2-3.md: ""at least 5% of 3-hour steps change by more than 0.02 ft"""
+c.steady,0.02,"RULES-2-3.md: ""steady (within 0.02 ft)"""
+c.tidecorr,0.5,"RULES-2-3.md: ""one 12 or 24 hours earlier is below 0.5"""
+c.jump,10,"RULES-2-3.md: ""A one-hour jump above 10 ft that reverses within 3 hours is treated as missing"""
+c.gap,3,"DEVLOG.md: ""Up to 3 missing hours are filled in a straight line"""
+c.devrivers,8,"RULES-2-3.md: ""All code is finished on the eight development rivers first"""
+c.minevents,5,"RULES-1-4-FINAL.md: ""at least 5 separate high-water events in 2012-2020 and at least 5 in 2021-2024"""
+c.usable,0.6,"RULES-1-4-FINAL.md: ""at least 60% of 3-hour rows usable in each period"""
+c.high,95,"RULES-1-4-FINAL.md: ""High water = 95th percentile of the level in 2012-2018"""
+c.reps,2000,"RULES-2-3.md: ""95% ranges: 2,000 resamples of rivers and time blocks together (9 days in experiment 2, 14 days in experiment 3)"""
+c.blockmem,9,"RULES-2-3.md: ""9 days in experiment 2, 14 days in experiment 3"""
+c.blocklong,14,"RULES-1-4-FINAL.md: ""14-day calendar blocks shared by all rivers"""
+c.need,0.75,"RULES-2-3.md: ""better on at least 75% of rivers"""
+c.starts,20,"RULES-2-3.md: ""20 random starts per model"""
+c.lead,24,"RULES.md: ""will it reach that level within 24 hours?"""
+c.hist,72,"RULES.md: ""past 72-hour maximum minus level now; past 72-hour mean"""
+c.inputs,6,"RULES.md: ""Six inputs, all from the river's own past"""
+c.qubits1,6,"RULES.md: ""6-qubit kernel with pairwise entanglement, two repetitions"""
+c.draws,20,"RULES.md: ""20 random draws each"""
+c.folds,3,"RULES.md: ""3 folds, grouped by 7-day block, scored by average precision"""
+c.foldblock,7,"RULES.md: ""3 folds, grouped by 7-day block"""
+c.main1,100,"RULES-1-4-FINAL.md: ""main size 100"""
+c.trendweight,8,"RULES.md: ""level now plus 8 times the last 3-hour rise"""
+c.shots1,1000,"RULES-1-4-FINAL.md: ""size 100 with 1,000 simulated measurements per kernel entry"""
+c.nbw,8,"RULES-1-4-FINAL.md: ""bandwidth 0.03, 0.06, 0.1, 0.15, 0.2, 0.3, 0.6, 1.2"""
+c.layers4,4,"RULES.md: ""6 qubits, 4 layers, ring entanglement, 79 parameters"""
+c.parq4,79,"RULES.md: ""ring entanglement, 79 parameters"""
+c.parn4,81,"RULES.md: ""tanh network (81)"""
+c.rows4,6000,"RULES.md: ""6,000 training rows, 20 random starts"""
+c.steps4,1500,"RULES-1-4-FINAL.md: ""1,500 training steps for every model instead of 500"""
+c.settings4,4,"RULES.md: ""Every model gets four settings"""
+c.window,96,"RULES-2-3.md: ""96-step windows with the first 24 steps as warm-up"""
+c.warm,24,"RULES-2-3.md: ""96-step windows with the first 24 steps as warm-up"""
+c.bigpct,75,"RULES-2-3.md: ""above the 75th percentile of training rises"""
+c.steps2,1500,"DEVLOG.md: ""Training length, experiment 2: 1,500 steps for every model"""
+c.parq2,25,"RULES-2-3.md: ""quantum 2, 3, 4 states (25, 55, 97)"""
+c.parq3,55,"RULES-2-3.md: ""quantum 2, 3, 4 states (25, 55, 97)"""
+c.parq4s,97,"RULES-2-3.md: ""quantum 2, 3, 4 states (25, 55, 97)"""
+c.parc3,33,"RULES-2-3.md: ""classical 3, 4, 5 states (33, 60, 95)"""
+c.parc4,60,"RULES-2-3.md: ""classical 3, 4, 5 states (33, 60, 95)"""
+c.parc5,95,"RULES-2-3.md: ""classical 3, 4, 5 states (33, 60, 95)"""
+c.chainmax,5,"RULES-2-3.md: ""a chain that remembers the last 1 to 5 steps"""
+c.retrain,3,"RULES-2-3.md: ""retrained on the three years before it"""
+c.extra,0.5,"RULES-2-3.md: ""added as 50% extra rows"""
+c.toprises,0.05,"RULES-2-3.md: ""the largest 5% of rises"""
+c.rounds,100,"DEVLOG.md: ""Boosted trees, absolute-error loss, 100 rounds"""
+c.lastchanges,8,"RULES-2-3.md: ""correction from the last eight 3-hour changes"""
+c.ionp1,3e-05,"RULES-5.md: ""Ion trap: 0.00003, 0.0008, 0.0005, 0.0006"""
+c.ionp2,0.0008,"RULES-5.md: ""Ion trap: 0.00003, 0.0008, 0.0005, 0.0006"""
+c.ionpm,0.0005,"RULES-5.md: ""Ion trap: 0.00003, 0.0008, 0.0005, 0.0006"""
+c.ionpw,0.0006,"RULES-5.md: ""Ion trap: 0.00003, 0.0008, 0.0005, 0.0006"""
+c.goodp1,0.0002,"RULES-5.md: ""Superconducting, good end: 0.0002, 0.0027, 0.004, 0.003"""
+c.goodp2,0.0027,"RULES-5.md: ""Superconducting, good end: 0.0002, 0.0027, 0.004, 0.003"""
+c.goodpm,0.004,"RULES-5.md: ""Superconducting, good end: 0.0002, 0.0027, 0.004, 0.003"""
+c.goodpw,0.003,"RULES-5.md: ""Superconducting, good end: 0.0002, 0.0027, 0.004, 0.003"""
+c.poorp1,0.0002,"RULES-5.md: ""Superconducting, poor end: 0.0002, 0.016, 0.03, 0.01"""
+c.poorp2,0.016,"RULES-5.md: ""Superconducting, poor end: 0.0002, 0.016, 0.03, 0.01"""
+c.poorpm,0.03,"RULES-5.md: ""Superconducting, poor end: 0.0002, 0.016, 0.03, 0.01"""
+c.poorpw,0.01,"RULES-5.md: ""Superconducting, poor end: 0.0002, 0.016, 0.03, 0.01"""
+c.sweeplo,0.0003,"RULES-5.md: ""error e = 0.0003, 0.001, 0.003, 0.01, 0.03"""
+c.sweep2,0.001,"RULES-5.md: ""error e = 0.0003, 0.001, 0.003, 0.01, 0.03"""
+c.sweep3,0.003,"RULES-5.md: ""error e = 0.0003, 0.001, 0.003, 0.01, 0.03"""
+c.sweep4,0.01,"RULES-5.md: ""error e = 0.0003, 0.001, 0.003, 0.01, 0.03"""
+c.sweephi,0.03,"RULES-5.md: ""error e = 0.0003, 0.001, 0.003, 0.01, 0.03"""
+c.matchtol,1e-06,"RULES-5.md: ""saved experiment 2 score to within 0.000001 bits"""
+c.runsmin,100,"RULES-5.md: ""Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"""
+c.runsmax,10000000,"RULES-5.md: ""Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"""
+c.widesteady,0.05,"RULES-6.md: ""Wide: steady means within 0.05 ft; a big rise is above the 90th percentile"""
+c.widepct,90,"RULES-6.md: ""Wide: steady means within 0.05 ft; a big rise is above the 90th percentile"""
+c.narrowsteady,0.01,"RULES-6.md: ""Narrow: steady means within 0.01 ft; a big rise is above the 50th percentile"""
+c.narrowpct,50,"RULES-6.md: ""Narrow: steady means within 0.01 ft; a big rise is above the 50th percentile"""
+c.ft2m,0.3048,"choose.py: ""'m': 1 / .3048"""
+c.sizeb,250,"RULES-1-4-FINAL.md: ""sizes 50, 100, 250, 1,000"""
+c.sizea,50,"RULES-1-4-FINAL.md: ""sizes 50, 100, 250, 1,000"""
+c.sizec,1000,"RULES-1-4-FINAL.md: ""sizes 50, 100, 250, 1,000"""
+c.bwlo,0.03,"RULES-1-4-FINAL.md: ""bandwidth 0.03, 0.06, 0.1, 0.15, 0.2, 0.3, 0.6, 1.2"""
+c.bwhi,1.2,"RULES-1-4-FINAL.md: ""bandwidth 0.03, 0.06, 0.1, 0.15, 0.2, 0.3, 0.6, 1.2"""
+c.oldsteps4,500,"RULES-1-4-FINAL.md: ""1,500 training steps for every model instead of 500"""
+c.eventgap,72,"choose_final.py: ""(np.diff(p)>72)"""
+c.em,80,"memory_models.py: ""em_steps=80"""
+c.batch2,64,"memory_models.py: ""batch=64"""
+c.lrc,0.1,"memory_models.py: ""lr = .1 if kind == 'classical' else .03"""
+c.lrq,0.03,"memory_models.py: ""lr = .1 if kind == 'classical' else .03"""
+c.smooth,4,"exp2.py: ""orders=5, a=4."""
+c.repeats3,20,"RULES-2-3.md: ""20 repeats with different random starts."""
+c.steps3,600,"DEVLOG.md: ""memories** use 600 steps"""
+c.corrounds,50,"exp3.py: ""max_iter=50, max_leaf_nodes=8"""
+c.corleaves,8,"exp3.py: ""max_iter=50, max_leaf_nodes=8"""
+c.val4,1500,"exp4_final.py: ""pick(0,6000),pick(1,1500),pick(2,2500)"""
+c.test4,2500,"exp4_final.py: ""pick(0,6000),pick(1,1500),pick(2,2500)"""
+c.hidden4,10,"exp4_final.py: ""if kind=='network': h=10;"""
+c.lr4,0.02,"exp4_final.py: ""torch.optim.Adam(P,lr=.02)"""
+c.batch4,128,"exp4_final.py: ""torch.randint(len(Xa),(S,128)"""
+c.pen4,0.003,"RULES.md: ""penalty 0 or 0.003"""
+c.pen4n,0.01,"RULES.md: ""Network: penalty 0, 0.001, 0.003, 0.01."""
+c.pen4a,0.001,"RULES.md: ""Network: penalty 0, 0.001, 0.003, 0.01."""
+c.tol4,0.01,"RULES-1-4-FINAL.md: ""R2 no more than 0.01 below every control"""
+c.hmax,24,"RULES-5.md: ""h (0-8, 10, 12, 14, 16, 20, 24)"""
+c.starts6,20,"RULES-6.md: ""1,500 steps, 20 starts"""
+c.models5,360,"DEVLOG.md: ""All 360 models rebuilt; the 280 from experiment 2"""
+c.models2,280,"DEVLOG.md: ""All 360 models rebuilt; the 280 from experiment 2"""
+c.wait,2.2,"RULES-5.md: ""about 2.2 microseconds of reading and feedback"""
+c.cohlo,100,"RULES-5.md: ""coherence time of 100 to 350 microseconds"""
+c.cohhi,350,"RULES-5.md: ""coherence time of 100 to 350 microseconds"""
+c.parc2,14,"count_parameters.txt: ""classical 2 states, sequences up to 5 steps: rank [(13, 0.002015980783500761, 1.1569753001493335e-16), (13, 0.008992492147970365, 1.8747867231954295e-16)]; rule-file count 14"""
+c.useq2,21,"count_parameters.txt: ""quantum 2 states, sequences up to 5 steps: rank [(21,"""
+c.useq3,51,"count_parameters.txt: ""quantum 3 states, sequences up to 5 steps: rank [(51,"""
+c.useq4,93,"count_parameters.txt: ""quantum 4 states, sequences up to 5 steps: rank [(93,"""
+c.usec2,13,"count_parameters.txt: ""classical 2 states, sequences up to 5 steps: rank [(13,"""
+c.usec3,29,"count_parameters.txt: ""classical 3 states, sequences up to 5 steps: rank [(29,"""
+c.usec4,51,"count_parameters.txt: ""classical 4 states, sequences up to 5 steps: rank [(51,"""
+c.usec5,79,"count_parameters.txt: ""classical 5 states, sequences up to 5 steps: rank [(79,"""
+c.v.python,3.13.18,"environment.txt: ""Python 3.13.18"""
+c.v.numpy,2.1.3,"environment.txt: ""numpy 2.1.3"""
+c.v.sklearn,1.6.1,"environment.txt: ""scikit-learn 1.6.1"""
+c.v.torch,2.14.0,"environment.txt: ""torch 2.14.0"""
+c.v.numba,0.61.0,"environment.txt: ""numba 0.61.0"""
+c.v.cirq,1.6.1,"environment.txt: ""cirq-core 1.6.1"""
+c.v.qiskit,2.2.3,"environment.txt: ""qiskit 2.2.3"""
+c.v.cpu,Intel Core i5-13450HX,"environment.txt: ""i5-13450HX"""
+c.seedsheld,11,"DEVLOG.md: ""The 50-case label is ""hurts"" under 11 of 12 other resampling seeds"""
+c.seedsall,12,"DEVLOG.md: ""The 50-case label is ""hurts"" under 11 of 12 other resampling seeds"""
+c.dev4.q0,0.034,"DEVLOG.md: ""Importance spread went from 0.034 to 0.037 (quantum), 0.030 to 0.023 (no entanglement), 0.057 to 0.042 (network)"""
+c.dev4.q1,0.037,"DEVLOG.md: ""Importance spread went from 0.034 to 0.037 (quantum), 0.030 to 0.023 (no entanglement), 0.057 to 0.042 (network)"""
+c.dev4.n0,0.057,"DEVLOG.md: ""0.057 to 0.042 (network)"""
+c.dev4.n1,0.042,"DEVLOG.md: ""0.057 to 0.042 (network)"""
+c.dev4.rivers,3,"DEVLOG.md: ""500 against 1,500 steps on three rivers, unpenalised setting"""
+c.runs3,1000,"RULES-5.md: ""Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"""
+c.runs4,10000,"RULES-5.md: ""Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"""
+c.runs5,100000,"RULES-5.md: ""Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"""
+c.runs6,1000000,"RULES-5.md: ""Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"""
+c.Million,One million,"RULES-5.md: ""Budgets: 100, 1,000, 10,000, 100,000, 1,000,000 and 10,000,000 runs per forecast"""
+c.two,2,"RULES-1-4-FINAL.md: ""leaving out the 40 rivers of experiments 2 and 3"""
+c.minusone,-1,sign change
+e2.neg2,-1.0079848522245196,sign change
+e6.neg4,-0.9281229574050986,sign change
+p.q2,1.208,pilot/down.txt
+p.c2,1.3217,pilot/down.txt
+p.w2,8,pilot/down.txt
+p.q3,1.0382,pilot/down.txt
+p.c3,1.0758,pilot/down.txt
+p.w3,8,pilot/down.txt
+p.q4,1.0072,pilot/down.txt
+p.c4,1.0088,pilot/down.txt
+p.w4,5,pilot/down.txt
+p.n,8,pilot/down.txt
+l.qt.trueC,0.1178,"qtlstm.txt, page 3"
+l.qt.missC,0.0247,"qtlstm.txt, page 3"
+l.qt.trueQ,0.1041,"qtlstm.txt, page 3"
+l.qt.missQ,0.0384,"qtlstm.txt, page 3"
+l.qt.mseC,38.02,"qtlstm.txt, page 3"
+l.qt.mseQ,475.91,"qtlstm.txt, page 3"
+l.qk.rmseQ,9.2,"qklstm.txt, page 6"
+l.qk.rmseC,15.94,"qklstm.txt, page 6"
+l.qk.r2Q,0.84,"qklstm.txt, page 6"
+l.qk.r2C,0.78,"qklstm.txt, page 6"
+l.wu.acc,0.97,"wupper.txt, page 16"
+l.wu.bal,0.5,"wupper.txt, page 16"
+l.wu.accC,0.998,"wupper.txt, page 15"
+l.br.testT,14,"brazil.txt, page 4"
+l.br.testW,5,"brazil.txt, page 10"
+l.br.maeQ,0.304,"brazil.txt, page 6"
+l.br.maeC,0.357,"brazil.txt, page 6"
+l.br.maeText,0.347,"brazil.txt, page 6"
+l.ra.csiQ,0.0922,"rainnet.txt, page 12"
+l.ra.csiC,0.082,"rainnet.txt, page 12"
+l.ra.csiQ15,0.1275,"rainnet.txt, page 12"
+l.ra.csiC15,0.1291,"rainnet.txt, page 12"
+l.dn.c20u,0.9658,"downscaling.txt, page 7"
+l.dn.q20u,0.925,"downscaling.txt, page 7"
+l.dn.c21u,0.9733,"downscaling.txt, page 10"
+l.dn.q21u,0.9871,"downscaling.txt, page 10"
+l.cl.n,10,"schwabe.txt, page 4"
+l.cl.r2Clo,0.92,"schwabe.txt, page 4"
+l.cl.r2Chi,0.94,"schwabe.txt, page 4"
+l.cl.r2Qlo,0.89,"schwabe.txt, page 4"
+l.cl.r2Qhi,0.91,"schwabe.txt, page 4"
+l.mi.r2Q,0.489,"herbort.txt, page 6"
+l.mi.r2C,0.585,"herbort.txt, page 6"
+l.mi.hoursQ,18,"herbort.txt, page 9"
+l.mi.minC,5,"herbort.txt, page 9"
+l.ns.nodes,10000,"ninespin.txt, page 5"
+l.ns.test,600,"ninespin.txt, page 4"
+l.ka.majority,0.91,"kalu.txt, page 15"
+l.ka.accQ,0.718,"kalu.txt, page 17"
+l.ka.accC,0.694,"kalu.txt, page 17"
+l.ka.accRF,0.903,"kalu.txt, page 17"
+l.pa.nse,0.88,"pamba.txt, page 1"
+l.fe.tasks,27,"fellner.txt, page 1"
+l.bo.models,12,"bowles.txt, page 1"
+l.bo.sets,160,"bowles.txt, page 1"
+l.ka2.papers,329,"kapoor.txt, page 1"
+l.ka2.fields,17,"kapoor.txt, page 1"
+l.dev.ion1,3e-05,"quantinuum_helios.txt, page 4"
+l.dev.ion2,0.0008,"quantinuum_helios.txt, page 4"
+l.dev.ionm,0.0005,"quantinuum_helios.txt, page 4"
+l.dev.ionw,0.0006,"quantinuum_helios.txt, page 4"
+l.dev.sc,0.0027,"mcmit.txt, page 3"
+l.dev.scm,0.004,"mcmit.txt, page 3"
+l.dev.sc1,0.0002,"mcmit.txt, page 3"
+l.dev.read,1560,"mcmit.txt, page 4"
+l.dev.gate,68,"mcmit.txt, page 4"
+l.dev.feed,500,"mcmit.txt, page 4"
+l.ma.shots,100000,"markov.txt, page 20"
+l.qt.parC,40451,"qtlstm.txt, page 3"
+l.qt.parQ,18830,"qtlstm.txt, page 3"
+l.qk.parQ,209,"qklstm.txt, page 6"
+l.qk.parC,1873,"qklstm.txt, page 6"
+l.br.runs,10,"brazil.txt, page 4"
+l.ka.ent,0.691,"kalu.txt, page 19"
+l.ns.train,600,"ninespin.txt, page 4"
+l.cl.parQ,200,"schwabe.txt, page 3"
+l.zh.qubits,60,"zhao.txt, page 1"
+l.mz.acc,0.919,"ar5iv version of arXiv:2302.08270, page Table I"
+l.mz.accQ,0.911,"ar5iv version of arXiv:2302.08270, page Table I"
+l.mz.rep,20,"ar5iv version of arXiv:2302.08270, page Sect. IV-B"
+l.bo.ent,yes,"bowles.txt, page 1"
+l.bo.out,yes,"bowles.txt, page 1"
+l.dn.text,yes,"downscaling.txt, page 10"
+l.th.text,yes,"thanasilp.txt, page 1"
+l.hu.text,yes,"powerdata.txt, page 1"
+l.el.text,yes,"elliott.txt, page 1"
+l.mk.text,yes,"markov.txt, page 1"
+l.fe.text,yes,"fellner.txt, page 1"
+l.cl.text,yes,"schwabe.txt, page 5"
+l.zh.text,yes,"zhao.txt, page 1"
+l.qk.def,yes,"qklstm.txt, page 5"
+l.mi.trial,yes,"herbort.txt, page 6"
+l.qt.none,0.8575,"qtlstm.txt, page 3"
+l.qt.slight,yes,"qtlstm.txt, page 3"
+l.ns.delhi,yes,"ninespin.txt, page 16"
+l.ra.copy,yes,"rainnet.txt, page 15"
+l.kr.basins,531,"hess.copernicus.org/articles/23/5089/2019, page abstract"
+l.ga.basins,516,"hess.copernicus.org/articles/25/2045/2021, page abstract"
+l.ne.lead,5,"arxiv.org/abs/2307.16104, page abstract"
+l.ra.seC,3146448,"rainnet.txt, page 7"
+l.ra.seQ,251032,"rainnet.txt, page 7"
+l.zb.test,60,"link.springer.com/article/10.1007/s00477-026-03383-z, page Sect. on experimental configurations"
+l.zb.qubits,4,"link.springer.com/article/10.1007/s00477-026-03383-z, page abstract"
+l.zb.seed,yes,"link.springer.com/article/10.1007/s00477-026-03383-z, page Sect. 2.7"
+l.zb.esn,yes,"link.springer.com/article/10.1007/s00477-026-03383-z, page abstract"
+l.zb.bpnn,yes,"link.springer.com/article/10.1007/s00477-026-03383-z, page abstract"
+l.zb.ablation,yes,"link.springer.com/article/10.1007/s00477-026-03383-z, page conclusions, future work"
+l.qk.mse,0.33311870581178793,"ratio of squared RMSE, Table I of arXiv:2412.08851"
+l.qk.unexplained,0.7272727272727275,"ratio of 1 - R2, same table"
+l.qt.shareC,0.1733333333333333,"missed / (missed + correct warnings), arXiv:2407.08617 page 3"
+l.qt.shareQ,0.2694736842105263,same
+l.qt.ratio,12.517359284587059,ratio of the two squared errors

@@ -1,0 +1,43 @@
+3 rivers, test windows per river 67-77, chain length chosen [0 0 1 1 1], quantum size chosen [0 0 3]
+
+mean bits per step (lower is better); average over all 20 starts
+quantum 2     1.1102   1.1110
+quantum 3     0.9346   0.9402
+quantum 4     0.8764   0.8943
+classical 2   1.2316   1.2344
+classical 3   0.9629   0.9629
+classical 4   0.9132   0.9153
+classical 5   0.8675   0.8756
+chain         0.9023
+best quantum  0.8764
+
+2A same memory size
+  quantum 2     minus classical 2 -0.1214 [-0.1596, -0.0717] quantum better 3/3  HELPS
+  quantum 3     minus classical 3 -0.0283 [-0.0426, -0.0172] quantum better 3/3  HELPS
+  quantum 4     minus classical 4 -0.0368 [-0.0559, -0.0197] quantum better 3/3  HELPS
+  all three together: HELPS
+
+2B same number of parameters
+  quantum 2     minus classical 3 +0.1473 [+0.1041, +0.1952] quantum better 0/3  HURTS
+  quantum 3     minus classical 4 +0.0213 [+0.0101, +0.0320] quantum better 0/3  HURTS
+  quantum 4     minus classical 5 +0.0090 [-0.0020, +0.0182] quantum better 0/3  NO CLEAR DIFFERENCE
+  all three together: HURTS
+
+2C against simple history
+  best quantum  minus chain       -0.0259 [-0.0558, +0.0001] quantum better 2/3  NO CLEAR DIFFERENCE
+
+noise per step, best start, not retrained: 1% 5% 10% 20%
+quantum 2     1.1102 | 1.1123 1.1230 1.1390 1.1760
+quantum 3     0.9346 | 0.9357 0.9493 0.9717 1.0242
+quantum 4     0.8764 | 0.8783 0.8957 0.9233 0.9863
+classical 2   1.2316 | 1.2310 1.2336 1.2416 1.2651
+classical 3   0.9629 | 0.9629 0.9709 0.9877 1.0317
+classical 4   0.9132 | 0.9130 0.9251 0.9474 1.0025
+classical 5   0.8675 | 0.8674 0.8812 0.9057 0.9651
+
+by river: quantum 2, quantum 3, quantum 4, classical 2, classical 3, classical 4, classical 5, chain, best quantum
+ERKM7         1.305 1.153 1.075 1.382 1.186 1.128 1.075 1.128 1.075  shares [0.35 0.47 0.13 0.04] 245s
+RMDV2         1.114 0.951 0.909 1.270 0.985 0.927 0.893 0.933 0.909  shares [0.34 0.51 0.1  0.05] 245s
+Chehalis      0.911 0.699 0.646 1.043 0.718 0.685 0.635 0.646 0.646  shares [0.31 0.54 0.12 0.03] 246s
+
+all 3 rivers finished, total 247 s
