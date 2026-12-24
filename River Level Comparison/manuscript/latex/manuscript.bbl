@@ -1,0 +1,358 @@
+\begin{thebibliography}{48}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Adhikary et~al.(2019)Adhikary, Srinivasan, Gordon, and
+  Boots]{adhikary2019}
+S.~Adhikary, S.~Srinivasan, G.~Gordon, and B.~Boots.
+\newblock {Expressiveness and learning of hidden quantum Markov models}.
+\newblock arXiv:1912.02098, 2019.
+\newblock URL \url{https://doi.org/10.48550/arXiv.1912.02098}.
+
+\bibitem[Bowles et~al.(2024)Bowles, Ahmed, and Schuld]{bowles2024}
+J.~Bowles, S.~Ahmed, and M.~Schuld.
+\newblock {Better than classical? The subtle art of benchmarking quantum
+  machine learning models}.
+\newblock arXiv:2403.07059, 2024.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2403.07059}.
+
+\bibitem[{Cirq Developers}(2025)]{cirq}
+{Cirq Developers}.
+\newblock {Cirq, version 1.6.1}.
+\newblock Zenodo, 2025.
+\newblock URL \url{https://doi.org/10.5281/zenodo.4062499}.
+
+\bibitem[da~Silva et~al.(2025)da~Silva, de~Jesus, Nascimento, da~Silva, and
+  Cruz]{dasilva2025}
+M.~H.~F. da~Silva, G.~F. de~Jesus, C.~M.~S. Nascimento, V.~L. da~Silva, and
+  C.~S. Cruz.
+\newblock {Exploring quantum machine learning for weather forecasting}.
+\newblock arXiv:2509.01422, 2025.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2509.01422}.
+
+\bibitem[Elliott et~al.(2020)Elliott, Yang, Binder, Garner, Thompson, and
+  Gu]{elliott2020}
+T.~J. Elliott, C.~Yang, F.~C. Binder, A.~J.~P. Garner, J.~Thompson, and M.~Gu.
+\newblock {Extreme dimensionality reduction with quantum modeling}.
+\newblock \emph{Phys Rev Lett}, 125:\penalty0 260501, 2020.
+\newblock \doi{10.1103/PhysRevLett.125.260501}.
+
+\bibitem[Fellner et~al.(2026)Fellner, Kreplin, Tovey, and Holm]{fellner2026}
+T.~Fellner, D.~Kreplin, S.~Tovey, and C.~Holm.
+\newblock {Quantum vs. classical: a comprehensive benchmark study for
+  predicting time series with variational quantum machine learning}.
+\newblock \emph{Mach Learn Sci Technol}, 7:\penalty0 010501, 2026.
+\newblock \doi{10.1088/2632-2153/ae365f}.
+
+\bibitem[Gauch et~al.(2021)Gauch, Kratzert, Klotz, Nearing, Lin, and
+  Hochreiter]{gauch2021}
+M.~Gauch, F.~Kratzert, D.~Klotz, G.~Nearing, J.~Lin, and S.~Hochreiter.
+\newblock {Rainfall--runoff prediction at multiple timescales with a single
+  Long Short-Term Memory network}.
+\newblock \emph{Hydrol Earth Syst Sci}, 25:\penalty0 2045--2062, 2021.
+\newblock \doi{10.5194/hess-25-2045-2021}.
+
+\bibitem[Giortamis et~al.(2026)Giortamis, Gust, Świerkowska, Stankovic,
+  Fulginiti, Chen, Guo, Lienhard, Schulz, and Bhatotia]{giortamis2026}
+E.~Giortamis, F.~Gust, A.~Świerkowska, S.~Stankovic, I.~Fulginiti, Y.~Chen,
+  X.~Guo, B.~Lienhard, M.~Schulz, and P.~Bhatotia.
+\newblock {MCMit: hardware-software co-design for mid-circuit measurement error
+  mitigation}.
+\newblock arXiv:2604.25863, 2026.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2604.25863}.
+
+\bibitem[Grzesiak and Thakkar(2024)]{grzesiak2024}
+M.~Grzesiak and P.~Thakkar.
+\newblock {Flood prediction using classical and quantum machine learning
+  models}.
+\newblock arXiv:2407.01001, 2024.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2407.01001}.
+
+\bibitem[Gu et~al.(2012)Gu, Wiesner, Rieper, and Vedral]{gu2012}
+M.~Gu, K.~Wiesner, E.~Rieper, and V.~Vedral.
+\newblock {Quantum mechanics can reduce the complexity of classical models}.
+\newblock \emph{Nat Commun}, 3:\penalty0 763, 2012.
+\newblock \doi{10.1038/ncomms1761}.
+
+\bibitem[Harrigan et~al.(2018)Harrigan, Prudhomme, Parry, Smith, and
+  Tanguy]{harrigan2018}
+S.~Harrigan, C.~Prudhomme, S.~Parry, K.~Smith, and M.~Tanguy.
+\newblock {Benchmarking ensemble streamflow prediction skill in the UK}.
+\newblock \emph{Hydrol Earth Syst Sci}, 22:\penalty0 2023--2039, 2018.
+\newblock \doi{10.5194/hess-22-2023-2018}.
+
+\bibitem[Harris et~al.(2020)Harris, Millman, van~der Walt, et~al.]{harris2020}
+C.~R. Harris, K.~J. Millman, S.~J. van~der Walt, et~al.
+\newblock {Array programming with NumPy}.
+\newblock \emph{Nature}, 585:\penalty0 357--362, 2020.
+\newblock \doi{10.1038/s41586-020-2649-2}.
+
+\bibitem[Havlíček et~al.(2019)Havlíček, Córcoles, Temme, Harrow, Kandala,
+  Chow, and Gambetta]{havlicek2019}
+V.~Havlíček, A.~D. Córcoles, K.~Temme, A.~W. Harrow, A.~Kandala, J.~M. Chow,
+  and J.~M. Gambetta.
+\newblock {Supervised learning with quantum-enhanced feature spaces}.
+\newblock \emph{Nature}, 567:\penalty0 209--212, 2019.
+\newblock \doi{10.1038/s41586-019-0980-2}.
+
+\bibitem[Herbort et~al.(2026)Herbort, Sarauer, {Ohl de Mello}, Christiansen,
+  Hien, Brügmann, Jaksch, Eyring, Kiffner, and Schwabe]{herbort2026}
+F.~Herbort, E.~Sarauer, D.~{Ohl de Mello}, P.~Christiansen, S.~Hien,
+  C.~Brügmann, D.~Jaksch, V.~Eyring, M.~Kiffner, and M.~Schwabe.
+\newblock {How hard is quantum advantage? A cloud microphysics stress test for
+  variational quantum models}.
+\newblock arXiv:2607.04915, 2026.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2607.04915}.
+
+\bibitem[Hou et~al.(2026)Hou, Hua, Wu, Xia, Chen, Li, Li, Peng, and
+  Du]{hou2026}
+Y.~Hou, J.~Hua, Z.~Wu, W.~Xia, Y.~Chen, X.~Li, Z.~Li, X.~Peng, and J.~Du.
+\newblock {High-accuracy temporal prediction via experimental quantum reservoir
+  computing in correlated spins}.
+\newblock \emph{Phys Rev Lett}, 136:\penalty0 120602, 2026.
+\newblock \doi{10.1103/r8ww-qw7j}.
+
+\bibitem[Hsu et~al.(2024)Hsu, Chen, Li, Lee, and Chen]{hsu2024}
+Y.-C. Hsu, N.-Y. Chen, T.-Y. Li, P.-H. Lee, and K.-C. Chen.
+\newblock {Quantum kernel-based long short-term memory for climate time-series
+  forecasting}.
+\newblock arXiv:2412.08851, 2024.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2412.08851}.
+
+\bibitem[Huang et~al.(2021)Huang, Broughton, Mohseni, Babbush, Boixo, Neven,
+  and McClean]{huang2021}
+H.-Y. Huang, M.~Broughton, M.~Mohseni, R.~Babbush, S.~Boixo, H.~Neven, and
+  J.~R. McClean.
+\newblock {Power of data in quantum machine learning}.
+\newblock \emph{Nat Commun}, 12:\penalty0 2631, 2021.
+\newblock \doi{10.1038/s41467-021-22539-9}.
+
+\bibitem[Javadi-Abhari et~al.(2024)Javadi-Abhari, Treinish, Krsulich,
+  et~al.]{qiskit2024}
+A.~Javadi-Abhari, M.~Treinish, K.~Krsulich, et~al.
+\newblock {Quantum computing with Qiskit}.
+\newblock arXiv:2405.08810, 2024.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2405.08810}.
+
+\bibitem[Kapoor and Narayanan(2022)]{kapoor2022}
+S.~Kapoor and A.~Narayanan.
+\newblock {Leakage and the reproducibility crisis in ML-based science}.
+\newblock arXiv:2207.07048, 2022.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2207.07048}.
+
+\bibitem[Kingma and Ba(2015)]{kingma2015}
+D.~P. Kingma and J.~Ba.
+\newblock {Adam: a method for stochastic optimization}.
+\newblock In \emph{International Conference on Learning Representations}, 2015.
+\newblock \doi{10.48550/arXiv.1412.6980}.
+\newblock arXiv:1412.6980.
+
+\bibitem[Kratzert et~al.(2019)Kratzert, Klotz, Shalev, Klambauer, Hochreiter,
+  and Nearing]{kratzert2019}
+F.~Kratzert, D.~Klotz, G.~Shalev, G.~Klambauer, S.~Hochreiter, and G.~Nearing.
+\newblock {Towards learning universal, regional, and local hydrological
+  behaviors via machine learning applied to large-sample datasets}.
+\newblock \emph{Hydrol Earth Syst Sci}, 23:\penalty0 5089--5110, 2019.
+\newblock \doi{10.5194/hess-23-5089-2019}.
+
+\bibitem[Künsch(1989)]{kunsch1989}
+H.~R. Künsch.
+\newblock {The jackknife and the bootstrap for general stationary
+  observations}.
+\newblock \emph{Ann Stat}, 17:\penalty0 1217--1241, 1989.
+\newblock \doi{10.1214/aos/1176347265}.
+
+\bibitem[Li et~al.(2026)Li, Chen, Tao, Zong, Gao, Chen, Qin, Wang, Wang, Fu,
+  Wang, and Sun]{li2026}
+Z.~Li, Y.~Chen, Y.~Tao, T.~Zong, J.~Gao, J.~Chen, X.~Qin, Q.~Wang, J.~Wang,
+  J.~Fu, S.~Wang, and H.~Sun.
+\newblock {Quantum-Enhanced RainNet: a hybrid quantum-classical framework for
+  pixel-level segmentation of hourly heavy-rainfall events}.
+\newblock arXiv:2612.00839, 2026.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2612.00839}.
+
+\bibitem[Lin et~al.(2024)Lin, Liu, and Chen]{lin2024}
+C.-H.~A. Lin, C.-Y. Liu, and K.-C. Chen.
+\newblock {Quantum-train long short-term memory: application on flood
+  prediction problem}.
+\newblock arXiv:2407.08617, 2024.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2407.08617}.
+
+\bibitem[Markov et~al.(2022)Markov, Rastunkov, Deshmukh, Fry, and
+  Stefanski]{markov2022}
+V.~Markov, V.~Rastunkov, A.~Deshmukh, D.~Fry, and C.~Stefanski.
+\newblock {Implementation and learning of quantum hidden Markov models}.
+\newblock arXiv:2212.03796, 2022.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2212.03796}.
+
+\bibitem[McClean et~al.(2018)McClean, Boixo, Smelyanskiy, Babbush, and
+  Neven]{mcclean2018}
+J.~R. McClean, S.~Boixo, V.~N. Smelyanskiy, R.~Babbush, and H.~Neven.
+\newblock {Barren plateaus in quantum neural network training landscapes}.
+\newblock \emph{Nat Commun}, 9:\penalty0 4812, 2018.
+\newblock \doi{10.1038/s41467-018-07090-4}.
+
+\bibitem[Miroszewski et~al.(2023)Miroszewski, Mielczarek, Czelusta, Szczepanek,
+  Grabowski, Le~Saux, and Nalepa]{miroszewski2023}
+A.~Miroszewski, J.~Mielczarek, G.~Czelusta, F.~Szczepanek, B.~Grabowski,
+  B.~Le~Saux, and J.~Nalepa.
+\newblock {Detecting clouds in multispectral satellite images using
+  quantum-kernel support vector machines}.
+\newblock arXiv:2302.08270, 2023.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2302.08270}.
+
+\bibitem[Monras et~al.(2011)Monras, Beige, and Wiesner]{monras2011}
+A.~Monras, A.~Beige, and K.~Wiesner.
+\newblock {Hidden quantum Markov models and non-adaptive read-out of many-body
+  states}.
+\newblock \emph{Appl Math Comput Sci}, 3:\penalty0 93--122, 2011.
+\newblock \doi{10.48550/arXiv.1002.2337}.
+\newblock arXiv:1002.2337.
+
+\bibitem[Nearing et~al.(2024)Nearing, Cohen, Dube, et~al.]{nearing2024}
+G.~Nearing, D.~Cohen, V.~Dube, et~al.
+\newblock {Global prediction of extreme floods in ungauged watersheds}.
+\newblock \emph{Nature}, 627:\penalty0 559--563, 2024.
+\newblock \doi{10.1038/s41586-024-07145-1}.
+
+\bibitem[Paszke et~al.(2019)Paszke, Gross, Massa, et~al.]{paszke2019}
+A.~Paszke, S.~Gross, F.~Massa, et~al.
+\newblock {PyTorch: an imperative style, high-performance deep learning
+  library}.
+\newblock In \emph{Advances in Neural Information Processing Systems 32}, 2019.
+\newblock \doi{10.48550/arXiv.1912.01703}.
+\newblock arXiv:1912.01703.
+
+\bibitem[Pedregosa et~al.(2011)Pedregosa, Varoquaux, Gramfort,
+  et~al.]{pedregosa2011}
+F.~Pedregosa, G.~Varoquaux, A.~Gramfort, et~al.
+\newblock {Scikit-learn: machine learning in Python}.
+\newblock \emph{J Mach Learn Res}, 12:\penalty0 2825--2830, 2011.
+\newblock URL \url{https://www.jmlr.org/papers/v12/pedregosa11a.html}.
+
+\bibitem[Pérez-Salinas et~al.(2020)Pérez-Salinas, Cervera-Lierta, Gil-Fuster,
+  and Latorre]{perezsalinas2020}
+A.~Pérez-Salinas, A.~Cervera-Lierta, E.~Gil-Fuster, and J.~I. Latorre.
+\newblock {Data re-uploading for a universal quantum classifier}.
+\newblock \emph{Quantum}, 4:\penalty0 226, 2020.
+\newblock \doi{10.22331/q-2020-02-06-226}.
+
+\bibitem[{Quantinuum}(2026)]{quantinuum2026}
+{Quantinuum}.
+\newblock {Quantinuum Helios product data sheet, version 1.2, 9 June 2026}.
+\newblock Quantinuum, 2026.
+\newblock URL
+  \url{https://docs.quantinuum.com/systems/data_sheets/Quantinuum%20Helios%20Product%20Data%20Sheet.pdf}.
+
+\bibitem[Rabiner(1989)]{rabiner1989}
+L.~R. Rabiner.
+\newblock {A tutorial on hidden Markov models and selected applications in
+  speech recognition}.
+\newblock \emph{Proc IEEE}, 77:\penalty0 257--286, 1989.
+\newblock \doi{10.1109/5.18626}.
+
+\bibitem[Roulston and Smith(2002)]{roulston2002}
+M.~S. Roulston and L.~A. Smith.
+\newblock {Evaluating probabilistic forecasts using information theory}.
+\newblock \emph{Mon Weather Rev}, 130:\penalty0 1653--1660, 2002.
+\newblock \doi{10.1175/1520-0493(2002)130<1653:EPFUIT>2.0.CO;2}.
+
+\bibitem[Saberian et~al.(2026)Saberian, Zafarmomen, Neupane, Panthi, and
+  Samadi]{saberian2026}
+M.~Saberian, N.~Zafarmomen, A.~Neupane, K.~Panthi, and V.~Samadi.
+\newblock {HydroQuantum: a new quantum-driven Python package for hydrological
+  simulation}.
+\newblock \emph{Environ Model Softw}, 195:\penalty0 106736, 2026.
+\newblock \doi{10.1016/j.envsoft.2025.106736}.
+
+\bibitem[Saito and Rehmsmeier(2015)]{saito2015}
+T.~Saito and M.~Rehmsmeier.
+\newblock {The precision-recall plot is more informative than the ROC plot when
+  evaluating binary classifiers on imbalanced datasets}.
+\newblock \emph{PLoS ONE}, 10\penalty0 (3):\penalty0 e0118432, 2015.
+\newblock \doi{10.1371/journal.pone.0118432}.
+
+\bibitem[Schuld(2021)]{schuld2021}
+M.~Schuld.
+\newblock {Supervised quantum machine learning models are kernel methods}.
+\newblock arXiv:2101.11020, 2021.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2101.11020}.
+
+\bibitem[Schwabe et~al.(2025)Schwabe, Pastori, Sarandrea, and
+  Eyring]{schwabe2025}
+M.~Schwabe, L.~Pastori, V.~Sarandrea, and V.~Eyring.
+\newblock {Quantum machine learning for climate modelling}.
+\newblock In \emph{2025 IEEE International Conference on Quantum Artificial
+  Intelligence (QAI), Naples, Italy}, pages 73--78, 2025.
+\newblock \doi{10.1109/QAI63978.2025.00019}.
+
+\bibitem[Shaydulin and Wild(2022)]{shaydulin2022}
+R.~Shaydulin and S.~M. Wild.
+\newblock {Importance of kernel bandwidth in quantum machine learning}.
+\newblock \emph{Phys Rev A}, 106:\penalty0 042407, 2022.
+\newblock \doi{10.1103/PhysRevA.106.042407}.
+
+\bibitem[Srinivasan et~al.(2017)Srinivasan, Gordon, and Boots]{srinivasan2017}
+S.~Srinivasan, G.~Gordon, and B.~Boots.
+\newblock {Learning hidden quantum Markov models}.
+\newblock arXiv:1710.09016, 2017.
+\newblock URL \url{https://doi.org/10.48550/arXiv.1710.09016}.
+
+\bibitem[Thanasilp et~al.(2024)Thanasilp, Wang, Cerezo, and
+  Holmes]{thanasilp2024}
+S.~Thanasilp, S.~Wang, M.~Cerezo, and Z.~Holmes.
+\newblock {Exponential concentration in quantum kernel methods}.
+\newblock arXiv:2208.11060, 2024.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2208.11060}.
+
+\bibitem[Tran(2025)]{tran2025data}
+V.~N. Tran.
+\newblock {CAMELSH: a large-sample hourly hydrometeorological dataset and
+  attributes at watershed-scale for contiguous United States, version 6 [data
+  set]}.
+\newblock Zenodo, 2025.
+\newblock URL \url{https://doi.org/10.5281/zenodo.16729675}.
+
+\bibitem[Tran et~al.(2025)Tran, Xu, Nguyen, Kim, and Ivanov]{tran2025}
+V.~N. Tran, D.~Xu, T.~V. Nguyen, T.~Kim, and V.~Y. Ivanov.
+\newblock {CAMELSH: a large-sample hourly hydrometeorological dataset and
+  attributes at watershed-scale for CONUS}.
+\newblock \emph{Sci Data}, 12:\penalty0 1307, 2025.
+\newblock \doi{10.1038/s41597-025-05612-6}.
+
+\bibitem[Ukwatta~Hewage et~al.(2026)Ukwatta~Hewage, Chakkravarthy, and
+  Abeysekara]{ukwatta2026}
+P.~N.~M. Ukwatta~Hewage, M.~Chakkravarthy, and R.~K. Abeysekara.
+\newblock {Variational quantum physics-informed neural networks for
+  hydrological PDE-constrained learning with inherent uncertainty
+  quantification}.
+\newblock arXiv:2604.09374, 2026.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2604.09374}.
+
+\bibitem[Wang et~al.(2026)Wang, Pasetto, Delilbasic, Riedel, Michielsen, and
+  Cavallaro]{wang2026}
+R.~Wang, E.~Pasetto, A.~Delilbasic, M.~Riedel, K.~Michielsen, and G.~Cavallaro.
+\newblock {Hybrid quantum-classical corrective diffusion modeling for
+  meteorological downscaling}.
+\newblock arXiv:2605.23403, 2026.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2605.23403}.
+
+\bibitem[Zhao et~al.(2026)Zhao, Zlokapa, Neven, Babbush, Preskill, McClean, and
+  Huang]{zhao2026}
+H.~Zhao, A.~Zlokapa, H.~Neven, R.~Babbush, J.~Preskill, J.~R. McClean, and
+  H.-Y. Huang.
+\newblock {Exponential quantum advantage in processing massive classical data}.
+\newblock arXiv:2604.07639, 2026.
+\newblock URL \url{https://doi.org/10.48550/arXiv.2604.07639}.
+
+\bibitem[Zhen and Bărbulescu(2026)]{zhen2026}
+L.~Zhen and A.~Bărbulescu.
+\newblock {An enhanced quantum reservoir computing framework for hydrological
+  time series modeling}.
+\newblock \emph{Stoch Environ Res Risk Assess}, 40:\penalty0 244, 2026.
+\newblock \doi{10.1007/s00477-026-03383-z}.
+
+\end{thebibliography}

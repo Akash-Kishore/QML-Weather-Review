@@ -1,0 +1,579 @@
+\documentclass[11pt,a4paper,landscape]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs,array,longtable}
+\usepackage{caption}
+\usepackage{microtype}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{labelfont=bf,labelsep=space,font=small,justification=raggedright,singlelinecheck=false}
+\renewcommand{\figurename}{Fig.}
+\setcitestyle{aysep={}}
+\setlength{\LTleft}{0pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.8}
+\providecommand{\doi}[1]{}
+\renewcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{https://doi.org/#1}}}
+\providecommand{\urlprefix}{}
+\renewcommand{\urlprefix}{}
+\urlstyle{same}
+
+\title{Online Resource 1\\[6pt]\large Gains and losses of quantum machine learning for river level prediction: a controlled comparison with classical models}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+All differences are quantum minus control. Ranges are 95\% ranges from 2,000 resamples. Every comparison made on the test rivers is listed, whichever way it went.
+
+\section*{S1\quad Tuning ranges}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.081\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.189\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.728\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Experiment} & \textbf{Model} & \textbf{Values tried} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Experiment} & \textbf{Model} & \textbf{Values tried} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+1 & Both circuit kernels & bandwidth c 0.03, 0.06, 0.1, 0.15, 0.2, 0.3, 0.6, 1.2; penalty C 0.3, 3, 30, 300 \\
+1 & Gaussian kernel & width parameter 0.003, 0.01, 0.05, 0.2, 0.8, 3.2; penalty C 0.3, 3, 30, 300 \\
+1 & Logistic regression & C 0.01, 0.1, 1, 10, 100 \\
+1 & Boosted trees & 3 or 7 leaves; 50 or 150 rounds; learning rate 0.1; at least 5 cases per leaf \\
+2, 6 & All memories & learning rate 0.03 (quantum) or 0.1 (classical), lowered along a cosine to one twentieth; 64 windows per step; best of 20 random starts \\
+2, 6 & History chain & last 1 to 5 steps; smoothing weight 4 toward the shorter history \\
+3 & Forecaster & boosted trees, absolute-error loss, 100 rounds, half the inputs tried per split, 127 value bins; not tuned \\
+3 & Correction & boosted trees, 50 rounds, at most 8 leaves; not tuned \\
+4 & Both circuits & angles started over the full circle or near zero; penalty on the six output weights 0 or 0.003 \\
+4 & Neural network & weight penalty 0, 0.001, 0.003, 0.01 \\
+5 & Limited runs & steps replayed 0--8, 10, 12, 14, 16, 20, 24; smoothing weight 1, 4, 16 toward the training shares \\
+\end{longtable}}
+
+\section*{S2\quad Rivers}
+
+River set A (station numbers of the United States Geological Survey): 06108000, 07238000, 14142500, 03212750, 07053810, 03272700, 03098600, 01434025, 12202300, 07050690, 11124500, 01463500, 02026000, 04164300, 14309500, 08178565, 03424730, 06885500, 01552000, 07019150, 11204100, 09413000, 09413200, 04296000, 05410490, 14314500, 01174500, 05078230, 14092500, 09470800, 06893562, 12451000, 06844500, 08056500, 11481000, 02150495, 08044000, 11475000, 02077200, 05481950
+
+River set B (station numbers of the United States Geological Survey): 05549000, 11023000, 06294000, 06342260, 12179900, 01122000, 01329490, 06915800, 06923940, 14165000, 0357479650, 03198000, 02330450, 08049700, 04060500, 01115630, 14034608, 14113200, 01632000, 07050700, 13309220, 05385000, 08055500, 04058200, 08121000, 11015000, 03276500, 09510200, 11042000, 14337500, 05556500, 12324200, 07030392, 02423414, 08169792, 11089500, 07258500, 07375800, 13066000, 10308789
+
+\section*{S3\quad Experiment 1: detection}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.106\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.295\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.232\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.141\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.225\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Labeled cases} & \textbf{Quantum kernel against} & \textbf{Difference in average precision} & \textbf{95\% range} & \textbf{Rivers where quantum is better} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Labeled cases} & \textbf{Quantum kernel against} & \textbf{Difference in average precision} & \textbf{95\% range} & \textbf{Rivers where quantum is better} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+50 & kernel without entanglement & $+0.0056$ & $-0.0238$ to $+0.0366$ & 25 of 40 \\
+50 & Gaussian kernel & $+0.0080$ & $-0.0234$ to $+0.0401$ & 28 of 40 \\
+50 & logistic regression & $-0.0029$ & $-0.0385$ to $+0.0297$ & 15 of 40 \\
+50 & boosted trees & $+0.0282$ & $-0.0144$ to $+0.0734$ & 31 of 40 \\
+50 & rule: level now & $-0.0086$ & $-0.0573$ to $+0.0335$ & 17 of 40 \\
+50 & rule: level and recent rise & $-0.0528$ & $-0.0960$ to $-0.0016$ & 7 of 40 \\
+100 & kernel without entanglement & $+0.0085$ & $-0.0175$ to $+0.0402$ & 29 of 40 \\
+100 & Gaussian kernel & $+0.0101$ & $-0.0189$ to $+0.0424$ & 26 of 40 \\
+100 & logistic regression & $+0.0110$ & $-0.0233$ to $+0.0434$ & 26 of 40 \\
+100 & boosted trees & $+0.0208$ & $-0.0187$ to $+0.0619$ & 28 of 40 \\
+100 & rule: level now & $+0.0195$ & $-0.0289$ to $+0.0612$ & 23 of 40 \\
+100 & rule: level and recent rise & $-0.0247$ & $-0.0659$ to $+0.0265$ & 8 of 40 \\
+250 & kernel without entanglement & $+0.0044$ & $-0.0153$ to $+0.0268$ & 30 of 40 \\
+250 & Gaussian kernel & $+0.0073$ & $-0.0145$ to $+0.0324$ & 31 of 40 \\
+250 & logistic regression & $+0.0204$ & $-0.0091$ to $+0.0556$ & 31 of 40 \\
+250 & boosted trees & $+0.0005$ & $-0.0354$ to $+0.0400$ & 17 of 40 \\
+250 & rule: level now & $+0.0416$ & $-0.0003$ to $+0.0811$ & 26 of 40 \\
+250 & rule: level and recent rise & $-0.0026$ & $-0.0398$ to $+0.0480$ & 13 of 40 \\
+1,000 & kernel without entanglement & $+0.0011$ & $-0.0134$ to $+0.0152$ & 23 of 40 \\
+1,000 & Gaussian kernel & $+0.0024$ & $-0.0159$ to $+0.0203$ & 21 of 40 \\
+1,000 & logistic regression & $+0.0305$ & $+0.0049$ to $+0.0592$ & 29 of 40 \\
+1,000 & boosted trees & $-0.0231$ & $-0.0505$ to $+0.0071$ & 9 of 40 \\
+1,000 & rule: level now & $+0.0632$ & $+0.0229$ to $+0.0988$ & 30 of 40 \\
+1,000 & rule: level and recent rise & $+0.0190$ & $-0.0157$ to $+0.0650$ & 19 of 40 \\
+100 & itself with 1,000 measurements per entry & $+0.0599$ & $+0.0301$ to $+0.0991$ & 40 of 40 \\
+\end{longtable}}
+
+The label belongs to the whole question at each size: 50 cases, hurts; 100 cases, no clear difference; 250 cases, no clear difference; 1,000 cases, no clear difference. The mean number of positive cases was 25, 50, 125 and 431; at 1,000 cases 15 rivers had fewer than 500 positive cases before 2021.
+
+\section*{S4\quad Experiments 2 and 6: small memories}
+
+\emph{Experiment 2, set A}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.176\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.215\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.140\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.135\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.185\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.145\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Quantum model} & \textbf{Control} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Quantum model} & \textbf{Control} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+quantum, 2 states & classical, 2 states & $-0.0357$ & $-0.0473$ to $-0.0248$ & 40 of 40 & Helps \\
+quantum, 3 states & classical, 3 states & $-0.0203$ & $-0.0251$ to $-0.0151$ & 37 of 40 & Helps \\
+quantum, 4 states & classical, 4 states & $-0.0166$ & $-0.0206$ to $-0.0128$ & 39 of 40 & Helps \\
+quantum, 2 states & classical, 3 states & $+0.0489$ & $+0.0377$ to $+0.0613$ & 2 of 40 & Hurts \\
+quantum, 3 states & classical, 4 states & $+0.0063$ & $+0.0024$ to $+0.0102$ & 10 of 40 & Hurts \\
+quantum, 4 states & classical, 5 states & $-0.0031$ & $-0.0069$ to $+0.0002$ & 24 of 40 & No clear difference \\
+best quantum size per river & history chain & $-0.0267$ & $-0.0328$ to $-0.0210$ & 40 of 40 & Helps \\
+quantum, 2 states & classical, 4 states (Experiment 5) & $+0.0755$ & $+0.0602$ to $+0.0917$ & 0 of 40 & Hurts \\
+quantum, 3 states & classical, 9 states (Experiment 5) & $+0.0378$ & $+0.0306$ to $+0.0457$ & 1 of 40 & Hurts \\
+quantum, 4 states & classical, 16 states (Experiment 5) & $+0.0288$ & $+0.0219$ to $+0.0376$ & 0 of 40 & Hurts \\
+\end{longtable}}
+
+\emph{Experiment 6, set B}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.201\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.152\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.139\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.139\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.221\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.146\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Quantum model} & \textbf{Control} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Quantum model} & \textbf{Control} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+quantum, 2 states & classical, 2 states & $-0.0343$ & $-0.0488$ to $-0.0211$ & 38 of 40 & Helps \\
+quantum, 3 states & classical, 3 states & $-0.0217$ & $-0.0284$ to $-0.0155$ & 35 of 40 & Helps \\
+quantum, 4 states & classical, 4 states & $-0.0147$ & $-0.0196$ to $-0.0098$ & 34 of 40 & Helps \\
+quantum, 2 states & classical, 3 states & $+0.0433$ & $+0.0286$ to $+0.0585$ & 4 of 40 & Hurts \\
+quantum, 3 states & classical, 4 states & $+0.0062$ & $+0.0012$ to $+0.0112$ & 10 of 40 & Hurts \\
+quantum, 4 states & classical, 5 states & $-0.0016$ & $-0.0057$ to $+0.0024$ & 22 of 40 & No clear difference \\
+best quantum size per river & history chain & $-0.0258$ & $-0.0327$ to $-0.0195$ & 37 of 40 & Helps \\
+quantum, 2 states & classical, 4 states & $+0.0712$ & $+0.0530$ to $+0.0904$ & 1 of 40 & Hurts \\
+quantum, 3 states & classical, 9 states & $+0.0401$ & $+0.0323$ to $+0.0479$ & 1 of 40 & Hurts \\
+quantum, 4 states & classical, 16 states & $+0.0262$ & $+0.0200$ to $+0.0326$ & 1 of 40 & Hurts \\
+\end{longtable}}
+
+\emph{Experiment 6, wide definition of the symbols}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.159\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.176\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.168\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.168\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.267\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.059\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Quantum model} & \textbf{Control} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Quantum model} & \textbf{Control} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+quantum, 2 states & classical, 2 states & $-0.0159$ & $-0.0234$ to $-0.0098$ & 36 of 40 & Helps \\
+quantum, 3 states & classical, 3 states & $-0.0074$ & $-0.0107$ to $-0.0044$ & 33 of 40 & Helps \\
+quantum, 4 states & classical, 4 states & $-0.0050$ & $-0.0073$ to $-0.0028$ & 34 of 40 & Helps \\
+\end{longtable}}
+
+\emph{Experiment 6, narrow definition}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.159\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.176\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.168\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.168\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.267\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.059\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Quantum model} & \textbf{Control} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Quantum model} & \textbf{Control} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+quantum, 2 states & classical, 2 states & $-0.0366$ & $-0.0478$ to $-0.0258$ & 38 of 40 & Helps \\
+quantum, 3 states & classical, 3 states & $-0.0193$ & $-0.0238$ to $-0.0147$ & 38 of 40 & Helps \\
+quantum, 4 states & classical, 4 states & $-0.0144$ & $-0.0219$ to $-0.0083$ & 30 of 40 & Helps \\
+\end{longtable}}
+
+\emph{Both river sets together, 80 rivers (descriptive)}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.142\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.164\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.149\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.149\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.238\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.156\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Quantum model} & \textbf{Control} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Quantum model} & \textbf{Control} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+quantum, 2 states & classical, 2 states & $-0.0350$ & $-0.0447$ to $-0.0266$ & 78 of 80 & Helps \\
+quantum, 3 states & classical, 3 states & $-0.0210$ & $-0.0254$ to $-0.0169$ & 72 of 80 & Helps \\
+quantum, 4 states & classical, 4 states & $-0.0157$ & $-0.0188$ to $-0.0126$ & 73 of 80 & Helps \\
+quantum, 2 states & classical, 3 states & $+0.0461$ & $+0.0369$ to $+0.0560$ & 6 of 80 & Hurts \\
+quantum, 3 states & classical, 4 states & $+0.0063$ & $+0.0031$ to $+0.0093$ & 20 of 80 & Hurts \\
+quantum, 4 states & classical, 5 states & $-0.0024$ & $-0.0050$ to $+0.0002$ & 46 of 80 & No clear difference \\
+quantum, 2 states & classical, 4 states & $+0.0733$ & $+0.0615$ to $+0.0860$ & 1 of 80 & Hurts \\
+quantum, 3 states & classical, 9 states & $+0.0390$ & $+0.0335$ to $+0.0443$ & 2 of 80 & Hurts \\
+quantum, 4 states & classical, 16 states & $+0.0275$ & $+0.0227$ to $+0.0326$ & 1 of 80 & Hurts \\
+\end{longtable}}
+
+\emph{Average over all 20 random starts, Experiment 2, in bits}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.141\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.214\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.128\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Model} & \textbf{Best start on validation years} & \textbf{Mean of 20 starts} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Model} & \textbf{Best start on validation years} & \textbf{Mean of 20 starts} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+quantum, 2 states & 0.9723 & 0.9798 \\
+quantum, 3 states & 0.9031 & 0.9166 \\
+quantum, 4 states & 0.8803 & 0.8948 \\
+classical, 2 states & 1.0080 & 1.0097 \\
+classical, 3 states & 0.9234 & 0.9266 \\
+classical, 4 states & 0.8968 & 0.9009 \\
+classical, 5 states & 0.8834 & 0.8875 \\
+\end{longtable}}
+
+\emph{Noise added to the memories, Experiment 2, in bits.} At every step the state was mixed with the uniform state by the share shown. The models were not retrained and there is no label
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.141\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.067\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.054\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.054\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.054\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.054\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Model} & \textbf{No noise} & \textbf{1\%} & \textbf{5\%} & \textbf{10\%} & \textbf{20\%} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Model} & \textbf{No noise} & \textbf{1\%} & \textbf{5\%} & \textbf{10\%} & \textbf{20\%} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+quantum, 2 states & 0.9723 & 0.9739 & 0.9845 & 1.0006 & 1.0358 \\
+quantum, 3 states & 0.9031 & 0.9046 & 0.9194 & 0.9421 & 0.9920 \\
+quantum, 4 states & 0.8803 & 0.8812 & 0.8977 & 0.9235 & 0.9799 \\
+classical, 2 states & 1.0080 & 1.0090 & 1.0177 & 1.0314 & 1.0627 \\
+classical, 3 states & 0.9234 & 0.9249 & 0.9370 & 0.9563 & 1.0005 \\
+classical, 4 states & 0.8968 & 0.8988 & 0.9129 & 0.9348 & 0.9838 \\
+classical, 5 states & 0.8834 & 0.8854 & 0.9004 & 0.9240 & 0.9767 \\
+\end{longtable}}
+
+\emph{Average over all 20 random starts, Experiment 6, original definition}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.143\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.157\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.150\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.150\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.239\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.157\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Quantum model} & \textbf{Control} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Quantum model} & \textbf{Control} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+quantum, 2 states & classical, 2 states & $-0.0288$ & $-0.0439$ to $-0.0149$ & 33 of 40 & Helps \\
+quantum, 3 states & classical, 3 states & $-0.0122$ & $-0.0182$ to $-0.0073$ & 33 of 40 & Helps \\
+quantum, 4 states & classical, 4 states & $-0.0050$ & $-0.0092$ to $-0.0011$ & 26 of 40 & No clear difference \\
+quantum, 2 states & classical, 3 states & $+0.0466$ & $+0.0326$ to $+0.0613$ & 3 of 40 & Hurts \\
+quantum, 3 states & classical, 4 states & $+0.0136$ & $+0.0093$ to $+0.0179$ & 5 of 40 & Hurts \\
+quantum, 4 states & classical, 5 states & $+0.0103$ & $+0.0070$ to $+0.0136$ & 7 of 40 & Hurts \\
+\end{longtable}}
+
+\emph{Free parameters.} Counts used in the rules, and the number of independent directions in which the parameters change the probabilities of all sequences of up to five steps (measured after Experiment 2 had been scored)
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.141\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.134\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.161\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Model} & \textbf{Count in the rules} & \textbf{Independent directions} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Model} & \textbf{Count in the rules} & \textbf{Independent directions} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+quantum, 2 states & 25 & 21 \\
+quantum, 3 states & 55 & 51 \\
+quantum, 4 states & 97 & 93 \\
+classical, 2 states & 14 & 13 \\
+classical, 3 states & 33 & 29 \\
+classical, 4 states & 60 & 51 \\
+classical, 5 states & 95 & 79 \\
+\end{longtable}}
+
+\section*{S5\quad Experiment 3: training data and correction}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.121\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.218\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.145\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.122\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.163\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.229\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Quantum addition} & \textbf{Control} & \textbf{Difference, all hours} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Difference in the largest 5\% of rises (95\% range)} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Quantum addition} & \textbf{Control} & \textbf{Difference, all hours} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Difference in the largest 5\% of rises (95\% range)} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+generated data & no addition & $+0.0098$ & $+0.0049$ to $+0.0143$ & 7 of 40 & $+0.0200$ ($+0.0141$ to $+0.0265$) \\
+generated data & data from classical memory, 3 states & $-0.0012$ & $-0.0026$ to $-0.0001$ & 28 of 40 & $+0.0017$ ($+0.0005$ to $+0.0031$) \\
+generated data & data from classical memory, 4 states & $-0.0022$ & $-0.0039$ to $-0.0008$ & 28 of 40 & $+0.0061$ ($+0.0042$ to $+0.0083$) \\
+generated data & repeated real big-rise periods & $-0.0383$ & $-0.0515$ to $-0.0284$ & 39 of 40 & $+0.0382$ ($+0.0308$ to $+0.0465$) \\
+correction & no addition & $+0.0008$ & $-0.0037$ to $+0.0060$ & 25 of 40 & $+0.0106$ ($+0.0062$ to $+0.0163$) \\
+correction & correction from classical memory, 3 states & $-0.0010$ & $-0.0027$ to $+0.0001$ & 22 of 40 & $-0.0006$ ($-0.0017$ to $+0.0010$) \\
+correction & correction from classical memory, 4 states & $-0.0019$ & $-0.0041$ to $-0.0005$ & 26 of 40 & $-0.0002$ ($-0.0014$ to $+0.0017$) \\
+correction & correction from the last eight 3-hour changes & $+0.0003$ & $-0.0026$ to $+0.0025$ & 13 of 40 & $+0.0025$ ($+0.0007$ to $+0.0047$) \\
+\end{longtable}}
+
+Labels: generated data, hurts; correction, no clear difference. Differences are shares of the no-change error.
+
+\emph{Steadiness of the forecaster (no label)}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.369\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.315\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.315\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Addition} & \textbf{Mean change in error from year to year} & \textbf{Spread of forecasts between 20 repeats} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Addition} & \textbf{Mean change in error from year to year} & \textbf{Spread of forecasts between 20 repeats} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+nothing added & 0.0403 & 0.0819 \\
+data from quantum memory, 3 states & 0.0392 & 0.0976 \\
+data from classical memory, 3 states & 0.0395 & 0.0988 \\
+data from classical memory, 4 states & 0.0413 & 0.1022 \\
+repeated real big-rise periods & 0.0603 & 0.1774 \\
+correction from quantum memory, 3 states & 0.0380 & 0.0897 \\
+correction from classical memory, 3 states & 0.0396 & 0.0834 \\
+correction from classical memory, 4 states & 0.0401 & 0.0871 \\
+correction from the last eight 3-hour changes & 0.0397 & 0.0804 \\
+\end{longtable}}
+
+\section*{S6\quad Experiment 4: steadiness of trained circuits}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.205\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.211\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.082\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.137\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.218\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.144\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Score} & \textbf{Control} & \textbf{Difference} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label for the score} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Score} & \textbf{Control} & \textbf{Difference} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label for the score} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+spread in reliance on inputs & circuit without entanglement & $-0.0013$ & $-0.0089$ to $+0.0062$ & 19 of 40 & No clear difference \\
+spread in reliance on inputs & neural network, tuned penalty & $+0.0048$ & $-0.0007$ to $+0.0101$ & 17 of 40 & No clear difference \\
+spread in reliance on inputs & neural network, no penalty & $-0.0036$ & $-0.0079$ to $+0.0013$ & 25 of 40 & No clear difference \\
+spread in forecasts & circuit without entanglement & $+0.1215$ & $+0.1022$ to $+0.1347$ & 0 of 40 & Hurts \\
+spread in forecasts & neural network, tuned penalty & $+0.1164$ & $+0.1011$ to $+0.1240$ & 0 of 40 & Hurts \\
+spread in forecasts & neural network, no penalty & $+0.0979$ & $+0.0833$ to $+0.1065$ & 0 of 40 & Hurts \\
+$R^{2}$ (higher is better) & circuit without entanglement & $-0.0287$ & $-0.0370$ to $-0.0210$ & 5 of 40 & Hurts \\
+$R^{2}$ (higher is better) & neural network, tuned penalty & $-0.0324$ & $-0.0406$ to $-0.0249$ & 4 of 40 & Hurts \\
+$R^{2}$ (higher is better) & neural network, no penalty & $-0.0312$ & $-0.0394$ to $-0.0239$ & 3 of 40 & Hurts \\
+\end{longtable}}
+
+\emph{Every setting tried, mean over 40 rivers. The setting with the lowest validation error was used for each river}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.165\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.144\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.061\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.115\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.118\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.125\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.048\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.103\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.116\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{Model} & \textbf{Start} & \textbf{Penalty} & \textbf{Rivers that used it} & \textbf{Spread in reliance} & \textbf{Spread in forecasts} & \textbf{$R^{2}$} & \textbf{Training error} & \textbf{Validation error} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Model} & \textbf{Start} & \textbf{Penalty} & \textbf{Rivers that used it} & \textbf{Spread in reliance} & \textbf{Spread in forecasts} & \textbf{$R^{2}$} & \textbf{Training error} & \textbf{Validation error} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+quantum circuit & start over the full circle & 0 & 19 & 0.042 & 0.192 & 0.122 & 0.821 & 1.060 \\
+quantum circuit & start over the full circle & 0.003 & 2 & 0.045 & 0.176 & 0.113 & 0.859 & 1.080 \\
+quantum circuit & start near zero & 0 & 6 & 0.040 & 0.191 & 0.121 & 0.824 & 1.061 \\
+quantum circuit & start near zero & 0.003 & 13 & 0.038 & 0.161 & 0.122 & 0.842 & 1.066 \\
+circuit without entanglement & start over the full circle & 0 & 27 & 0.037 & 0.057 & 0.155 & 0.832 & 1.039 \\
+circuit without entanglement & start over the full circle & 0.003 & 3 & 0.065 & 0.089 & 0.142 & 0.846 & 1.055 \\
+circuit without entanglement & start near zero & 0 & 10 & 0.045 & 0.051 & 0.151 & 0.833 & 1.043 \\
+circuit without entanglement & start near zero & 0.003 & 0 & 0.113 & 0.102 & 0.121 & 0.866 & 1.081 \\
+neural network & standard start & 0 & 19 & 0.044 & 0.080 & 0.156 & 0.820 & 1.029 \\
+neural network & standard start & 0.001 & 16 & 0.031 & 0.048 & 0.158 & 0.828 & 1.030 \\
+neural network & standard start & 0.003 & 5 & 0.021 & 0.033 & 0.153 & 0.838 & 1.038 \\
+neural network & standard start & 0.01 & 0 & 0.013 & 0.021 & 0.136 & 0.859 & 1.063 \\
+\end{longtable}}
+
+\section*{S7\quad Experiment 5: hardware errors and circuit runs}
+
+\emph{Hardware errors, unlimited runs, against the error-free classical memory with the same number of states}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.062\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.222\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.153\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.153\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.161\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{States} & \textbf{Errors} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{States} & \textbf{Errors} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+2 & no error & $-0.0357$ & $-0.0475$ to $-0.0251$ & 40 of 40 & Helps \\
+2 & error rate 0.0003 & $-0.0354$ & $-0.0472$ to $-0.0248$ & 40 of 40 & Helps \\
+2 & error rate 0.001 & $-0.0341$ & $-0.0457$ to $-0.0234$ & 40 of 40 & Helps \\
+2 & error rate 0.003 & $-0.0285$ & $-0.0397$ to $-0.0177$ & 37 of 40 & Helps \\
+2 & error rate 0.01 & $-0.0027$ & $-0.0147$ to $+0.0092$ & 12 of 40 & No clear difference \\
+2 & error rate 0.03 & $+0.0834$ & $+0.0664$ to $+0.1001$ & 5 of 40 & Hurts \\
+2 & ion trap & $-0.0349$ & $-0.0466$ to $-0.0242$ & 40 of 40 & Helps \\
+2 & superconducting, better end & $-0.0281$ & $-0.0394$ to $-0.0174$ & 36 of 40 & Helps \\
+2 & superconducting, poorer end & $+0.0278$ & $+0.0147$ to $+0.0408$ & 9 of 40 & Hurts \\
+3 & no error & $-0.0203$ & $-0.0254$ to $-0.0154$ & 37 of 40 & Helps \\
+3 & error rate 0.0003 & $-0.0216$ & $-0.0268$ to $-0.0168$ & 39 of 40 & Helps \\
+3 & error rate 0.001 & $-0.0157$ & $-0.0211$ to $-0.0106$ & 31 of 40 & Helps \\
+3 & error rate 0.003 & $+0.0057$ & $-0.0007$ to $+0.0122$ & 16 of 40 & No clear difference \\
+3 & error rate 0.01 & $+0.0851$ & $+0.0739$ to $+0.0967$ & 0 of 40 & Hurts \\
+3 & error rate 0.03 & $+0.2890$ & $+0.2612$ to $+0.3165$ & 0 of 40 & Hurts \\
+3 & ion trap & $-0.0188$ & $-0.0240$ to $-0.0138$ & 36 of 40 & Helps \\
+3 & superconducting, better end & $+0.0037$ & $-0.0027$ to $+0.0102$ & 16 of 40 & No clear difference \\
+3 & superconducting, poorer end & $+0.1424$ & $+0.1270$ to $+0.1580$ & 0 of 40 & Hurts \\
+4 & no error & $-0.0166$ & $-0.0206$ to $-0.0128$ & 39 of 40 & Helps \\
+4 & error rate 0.0003 & $-0.0164$ & $-0.0203$ to $-0.0126$ & 39 of 40 & Helps \\
+4 & error rate 0.001 & $-0.0113$ & $-0.0155$ to $-0.0072$ & 34 of 40 & Helps \\
+4 & error rate 0.003 & $+0.0096$ & $+0.0040$ to $+0.0150$ & 13 of 40 & No clear difference \\
+4 & error rate 0.01 & $+0.0942$ & $+0.0821$ to $+0.1060$ & 0 of 40 & Hurts \\
+4 & error rate 0.03 & $+0.3264$ & $+0.2924$ to $+0.3587$ & 0 of 40 & Hurts \\
+4 & ion trap & $-0.0140$ & $-0.0180$ to $-0.0102$ & 36 of 40 & Helps \\
+4 & superconducting, better end & $+0.0076$ & $+0.0021$ to $+0.0129$ & 13 of 40 & No clear difference \\
+4 & superconducting, poorer end & $+0.1545$ & $+0.1374$ to $+0.1712$ & 0 of 40 & Hurts \\
+\end{longtable}}
+
+With three states the smallest error rate gave a slightly better mean than no error ($-0.0014$ bits). It made 76\% of the 6,054 test windows worse, but a minority of windows improved by more.
+
+\emph{Limited runs per forecast. The last three columns describe the setting chosen on the validation years}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.054\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.149\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.081\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.104\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.089\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.109\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.106\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.103\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.088\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.113\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{States} & \textbf{Errors} & \textbf{Runs} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} & \textbf{Steps replayed, mean} & \textbf{Runs kept, median} & \textbf{Forecasts with no run kept} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{States} & \textbf{Errors} & \textbf{Runs} & \textbf{Difference in bits} & \textbf{95\% range} & \textbf{Rivers where quantum is better} & \textbf{Label} & \textbf{Steps replayed, mean} & \textbf{Runs kept, median} & \textbf{Forecasts with no run kept} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+2 & no error & 100 & $+0.0987$ & $+0.0830$ to $+0.1139$ & 2 of 40 & Hurts & 2.4 & 36 & 6.1\% \\
+2 & no error & 1,000 & $+0.0326$ & $+0.0165$ to $+0.0485$ & 8 of 40 & Hurts & 2.5 & 365 & 2.3\% \\
+2 & no error & 10,000 & $-0.0054$ & $-0.0210$ to $+0.0095$ & 14 of 40 & No clear difference & 2.6 & 3,190 & 0.0\% \\
+2 & no error & 100,000 & $-0.0204$ & $-0.0345$ to $-0.0074$ & 26 of 40 & No clear difference & 3.4 & 16,235 & 0.0\% \\
+2 & no error & 1,000,000 & $-0.0271$ & $-0.0403$ to $-0.0151$ & 30 of 40 & Helps & 4.2 & 64,418 & 0.0\% \\
+2 & no error & 10,000,000 & $-0.0313$ & $-0.0436$ to $-0.0202$ & 36 of 40 & Helps & 5.3 & 313,836 & 0.0\% \\
+2 & ion trap & 100 & $+0.1016$ & $+0.0854$ to $+0.1180$ & 2 of 40 & Hurts & 2.6 & 36 & 7.5\% \\
+2 & ion trap & 1,000 & $+0.0354$ & $+0.0188$ to $+0.0517$ & 8 of 40 & Hurts & 2.1 & 370 & 1.5\% \\
+2 & ion trap & 10,000 & $-0.0031$ & $-0.0190$ to $+0.0122$ & 13 of 40 & No clear difference & 2.8 & 3,082 & 0.1\% \\
+2 & ion trap & 100,000 & $-0.0198$ & $-0.0340$ to $-0.0070$ & 24 of 40 & No clear difference & 3.4 & 15,651 & 0.0\% \\
+2 & ion trap & 1,000,000 & $-0.0262$ & $-0.0395$ to $-0.0143$ & 29 of 40 & No clear difference & 4.3 & 56,000 & 0.0\% \\
+2 & ion trap & 10,000,000 & $-0.0303$ & $-0.0426$ to $-0.0193$ & 35 of 40 & Helps & 5.2 & 293,548 & 0.0\% \\
+2 & superconducting, better end & 100 & $+0.1082$ & $+0.0923$ to $+0.1235$ & 2 of 40 & Hurts & 2.7 & 35 & 7.1\% \\
+2 & superconducting, better end & 1,000 & $+0.0413$ & $+0.0249$ to $+0.0574$ & 8 of 40 & Hurts & 2.0 & 366 & 0.1\% \\
+2 & superconducting, better end & 10,000 & $+0.0018$ & $-0.0135$ to $+0.0163$ & 13 of 40 & No clear difference & 2.6 & 2,963 & 0.0\% \\
+2 & superconducting, better end & 100,000 & $-0.0138$ & $-0.0269$ to $-0.0012$ & 20 of 40 & No clear difference & 3.4 & 15,662 & 0.0\% \\
+2 & superconducting, better end & 1,000,000 & $-0.0202$ & $-0.0329$ to $-0.0084$ & 25 of 40 & No clear difference & 4.4 & 53,936 & 0.0\% \\
+2 & superconducting, better end & 10,000,000 & $-0.0238$ & $-0.0356$ to $-0.0127$ & 30 of 40 & Helps & 5.2 & 306,805 & 0.0\% \\
+3 & no error & 100 & $+0.1356$ & $+0.1249$ to $+0.1471$ & 0 of 40 & Hurts & 3.0 & 29 & 8.5\% \\
+3 & no error & 1,000 & $+0.0610$ & $+0.0527$ to $+0.0695$ & 0 of 40 & Hurts & 2.4 & 285 & 0.7\% \\
+3 & no error & 10,000 & $+0.0215$ & $+0.0141$ to $+0.0293$ & 7 of 40 & Hurts & 3.4 & 1,755 & 0.1\% \\
+3 & no error & 100,000 & $+0.0033$ & $-0.0032$ to $+0.0101$ & 18 of 40 & No clear difference & 4.2 & 13,908 & 0.0\% \\
+3 & no error & 1,000,000 & $-0.0067$ & $-0.0124$ to $-0.0007$ & 27 of 40 & No clear difference & 5.5 & 21,966 & 0.0\% \\
+3 & no error & 10,000,000 & $-0.0136$ & $-0.0191$ to $-0.0081$ & 34 of 40 & Helps & 7.0 & 95,556 & 0.0\% \\
+3 & ion trap & 100 & $+0.1411$ & $+0.1296$ to $+0.1528$ & 0 of 40 & Hurts & 2.8 & 28 & 7.2\% \\
+3 & ion trap & 1,000 & $+0.0657$ & $+0.0571$ to $+0.0749$ & 0 of 40 & Hurts & 2.5 & 275 & 1.4\% \\
+3 & ion trap & 10,000 & $+0.0245$ & $+0.0172$ to $+0.0323$ & 3 of 40 & Hurts & 3.2 & 1,975 & 0.1\% \\
+3 & ion trap & 100,000 & $+0.0055$ & $-0.0012$ to $+0.0124$ & 16 of 40 & No clear difference & 4.6 & 8,850 & 0.0\% \\
+3 & ion trap & 1,000,000 & $-0.0038$ & $-0.0100$ to $+0.0027$ & 23 of 40 & No clear difference & 5.6 & 19,910 & 0.0\% \\
+3 & ion trap & 10,000,000 & $-0.0103$ & $-0.0158$ to $-0.0045$ & 31 of 40 & Helps & 6.8 & 102,613 & 0.0\% \\
+3 & superconducting, better end & 100 & $+0.1573$ & $+0.1443$ to $+0.1702$ & 0 of 40 & Hurts & 3.3 & 28 & 9.8\% \\
+3 & superconducting, better end & 1,000 & $+0.0754$ & $+0.0664$ to $+0.0843$ & 0 of 40 & Hurts & 2.7 & 264 & 2.6\% \\
+3 & superconducting, better end & 10,000 & $+0.0381$ & $+0.0300$ to $+0.0465$ & 2 of 40 & Hurts & 3.6 & 1,747 & 2.2\% \\
+3 & superconducting, better end & 100,000 & $+0.0208$ & $+0.0139$ to $+0.0279$ & 6 of 40 & Hurts & 4.5 & 5,431 & 0.0\% \\
+3 & superconducting, better end & 1,000,000 & $+0.0126$ & $+0.0060$ to $+0.0194$ & 11 of 40 & No clear difference & 5.4 & 18,429 & 0.0\% \\
+3 & superconducting, better end & 10,000,000 & $+0.0075$ & $+0.0009$ to $+0.0142$ & 14 of 40 & No clear difference & 7.0 & 85,586 & 0.0\% \\
+4 & no error & 100 & $+0.1632$ & $+0.1502$ to $+0.1760$ & 0 of 40 & Hurts & 2.9 & 25 & 6.1\% \\
+4 & no error & 1,000 & $+0.0832$ & $+0.0749$ to $+0.0917$ & 0 of 40 & Hurts & 3.1 & 227 & 1.5\% \\
+4 & no error & 10,000 & $+0.0389$ & $+0.0324$ to $+0.0461$ & 1 of 40 & Hurts & 3.5 & 1,833 & 0.1\% \\
+4 & no error & 100,000 & $+0.0167$ & $+0.0110$ to $+0.0224$ & 7 of 40 & Hurts & 4.8 & 6,550 & 0.0\% \\
+4 & no error & 1,000,000 & $+0.0046$ & $-0.0004$ to $+0.0099$ & 14 of 40 & No clear difference & 5.9 & 16,299 & 0.0\% \\
+4 & no error & 10,000,000 & $-0.0056$ & $-0.0104$ to $-0.0010$ & 26 of 40 & No clear difference & 7.5 & 76,765 & 0.0\% \\
+4 & ion trap & 100 & $+0.1672$ & $+0.1540$ to $+0.1807$ & 0 of 40 & Hurts & 3.3 & 25 & 8.1\% \\
+4 & ion trap & 1,000 & $+0.0882$ & $+0.0794$ to $+0.0973$ & 0 of 40 & Hurts & 3.0 & 246 & 1.5\% \\
+4 & ion trap & 10,000 & $+0.0421$ & $+0.0355$ to $+0.0492$ & 1 of 40 & Hurts & 3.4 & 1,831 & 0.0\% \\
+4 & ion trap & 100,000 & $+0.0196$ & $+0.0143$ to $+0.0254$ & 5 of 40 & Hurts & 4.7 & 7,853 & 0.0\% \\
+4 & ion trap & 1,000,000 & $+0.0081$ & $+0.0032$ to $+0.0133$ & 11 of 40 & No clear difference & 6.1 & 15,334 & 0.0\% \\
+4 & ion trap & 10,000,000 & $-0.0021$ & $-0.0067$ to $+0.0025$ & 25 of 40 & No clear difference & 7.6 & 54,708 & 0.0\% \\
+4 & superconducting, better end & 100 & $+0.1849$ & $+0.1701$ to $+0.1988$ & 0 of 40 & Hurts & 3.8 & 24 & 10.4\% \\
+4 & superconducting, better end & 1,000 & $+0.1025$ & $+0.0929$ to $+0.1121$ & 0 of 40 & Hurts & 3.1 & 208 & 1.5\% \\
+4 & superconducting, better end & 10,000 & $+0.0585$ & $+0.0513$ to $+0.0660$ & 0 of 40 & Hurts & 3.6 & 1,590 & 0.1\% \\
+4 & superconducting, better end & 100,000 & $+0.0361$ & $+0.0300$ to $+0.0425$ & 2 of 40 & Hurts & 4.7 & 6,973 & 0.0\% \\
+4 & superconducting, better end & 1,000,000 & $+0.0260$ & $+0.0200$ to $+0.0320$ & 4 of 40 & Hurts & 6.0 & 12,584 & 0.0\% \\
+4 & superconducting, better end & 10,000,000 & $+0.0178$ & $+0.0122$ to $+0.0236$ & 5 of 40 & Hurts & 7.5 & 63,209 & 0.0\% \\
+\end{longtable}}
+
+\emph{Circuit size and computing time}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.111\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.287\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.253\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.175\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.172\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+\textbf{States} & \textbf{Measure-and-adapt circuit: qubits, two-qubit gates} & \textbf{Single-block circuit: qubits, two-qubit gates} & \textbf{Time per step on one core, ns} & \textbf{Time to train 20 starts, s} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{States} & \textbf{Measure-and-adapt circuit: qubits, two-qubit gates} & \textbf{Single-block circuit: qubits, two-qubit gates} & \textbf{Time per step on one core, ns} & \textbf{Time to train 20 starts, s} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+quantum, 2 & 2, 2 & 3, 10 & 89.6 & 14 \\
+quantum, 3 & 3, 10 & 4, 57 & 153.7 & 27 \\
+quantum, 4 & 3, 10 & 4, 57 & 326.4 & 43 \\
+classical, 2 &  &  & 82.5 & 11 \\
+classical, 3 &  &  & 87.5 & 14 \\
+classical, 4 &  &  & 93.7 & 16 \\
+classical, 5 &  &  & 95.0 & not measured \\
+classical, 9 &  &  & 148.8 & not measured \\
+classical, 16 &  &  & 311.6 & not measured \\
+\end{longtable}}
+
+\section*{S8\quad Pilot, checks and events}
+
+\begin{itemize}
+\item Before the rules: Experiments 2 and 4 followed a pilot on the eight development rivers, with four random starts per memory model. With two, three and four states the quantum memory scored 1.208, 1.038 and 1.007~bits against 1.322, 1.076 and 1.009 for the classical one, and was better on 8, 8 and 5 of 8 rivers. None of the 80 test rivers was among them.
+\item Experiment 4: scoring was stopped once after 195 of 480 parts and continued with more parallel processes. No score had been displayed. Six parts from before and after the stop were rerun and were identical.
+\item Experiment 1: the 50-case label stayed the same under 11 of 12 other resampling seeds; the other three labels never changed.
+\item Experiments 2 to 5: separately written programs recomputed the tables and gave the same labels. For Experiment 5 all 84 labels were the same.
+\item Experiment 5: all 360 memory models were rebuilt; the 280 already used in Experiment 2 matched their saved scores to within 0.000001~bits.
+\item Experiment 6: a separately written program rebuilt the symbols and windows from the hourly levels and reproduced all 16 comparisons made with the best starts. For two rivers all 42 models were fitted again, with identical scores. The averages over 20 starts, and the row with 1,000 measurements in Experiment 1, were tabulated again from the saved scores by another program, which gave the same differences and river counts.
+\item The number of independent parameter directions (S4) was measured after Experiment 2 had been scored. It does not change any score or label.
+\item Units and time stamps of the archive were compared with separate records of two gauges from our earlier work (05480500 and 05464500, not among the test rivers). Over 21,006 and 24,710 hours, the 3-hour changes agreed at zero time shift.
+\end{itemize}
+
+\end{document}
