@@ -1,0 +1,40 @@
+{
+  "test": {
+    "scheduled_issues": 43800,
+    "complete_hourly_history": 40533,
+    "eligible": 39955,
+    "first": "2021-01-01T00:00:00+00:00",
+    "last": "2025-12-27T13:00:00+00:00",
+    "years": {
+      "2021": 8757,
+      "2022": 7903,
+      "2023": 8150,
+      "2024": 8222,
+      "2025": 6923
+    },
+    "cadences": {
+      "15": 39955
+    },
+    "issue_sha256": "3e856aed4fac5c293a39a7d6ad240300f8eaac784a5d2add983fdd6cf9ae5904"
+  },
+  "float_checks": {
+    "11": {
+      "shared_encoded_input_sha256": "fa13d6e50b96f224e0f3e2623e70bf2f6638f7099b095f88f62fb403ce7ef808",
+      "nll_jacobian_max_abs": 1.2989609388114332e-14,
+      "generated_materialized_max_abs": 9.5367431640625e-07,
+      "all_arms_use_same_issue_index": true
+    },
+    "23": {
+      "shared_encoded_input_sha256": "29e29eb5ca0f60f5b6eda36a5cdc7eece294786ceaeeaf42a3d8197da8c48c5b",
+      "nll_jacobian_max_abs": 8.104628079763643e-15,
+      "generated_materialized_max_abs": 1.430511474609375e-06,
+      "all_arms_use_same_issue_index": true
+    },
+    "37": {
+      "shared_encoded_input_sha256": "eb79242422ff74c5c9d891b3124e03a0939b8ad5ab5b45766ff7a9387882dbad",
+      "nll_jacobian_max_abs": 8.992806499463768e-15,
+      "generated_materialized_max_abs": 1.430511474609375e-06,
+      "all_arms_use_same_issue_index": true
+    }
+  }
+}
