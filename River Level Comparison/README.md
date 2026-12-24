@@ -24,7 +24,7 @@ This works on a temporary copy (about 550 MB) and changes nothing in the folder.
 
 `python -B run_checks.py quick` does steps 1, 2 and 5 only.
 
-On Zenodo, this folder is split into 16 ordinary zip files. Unpack all of them into the same place, and they fill one folder, `code-and-results`.
+On Zenodo, this folder is split into many small, ordinary zip files. Unpack all of them into the same place, and they fill one folder, `code-and-results`.
 
 Some large files are stored in parts (`.part1`, `.part2` and so on): `experiments/fresh-rivers/features.npz` on GitHub, which takes no file above 100 MiB, and on Zenodo also `experiments/fresh-rivers/fresh_hourly.npz` and `experiments/new-rivers/new_hourly.npz`. `run_checks.py` reads the parts as they are. Run `python -B join_parts.py` once before you use the scripts of the experiments yourself.
 
