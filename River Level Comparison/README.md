@@ -83,6 +83,6 @@ The first command selects river set A, the second selects river set B and builds
 - The CAMELSH archive (see above).
 - The texts of the cited papers, which are under copyright. `facts.py` therefore reads the published values from `published.json` and says so. With the texts in `paper/sources`, it would also look for the exact words on the stated page.
 - The levels of the eight development rivers, which belong to earlier unpublished work of the author. The scripts that read them (`rivers.py`, `dev_series.py`, `exp1.py`, `exp1_wide.py`, `exp4.py`, `check_exp3.py`, `verify_units_time.py` and `pilot/*.py`) are here to be read; their saved results are included.
-- The text of the paper.
+- The text of the paper. On GitHub it is in the folder `manuscript`; the Zenodo copy does not hold it.
 
 The dates of the files and the log show the order of events. They were not lodged with a public registry.

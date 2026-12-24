@@ -16,9 +16,9 @@ The public research files include the [16-page manuscript](Iowa%20Flood%20Replay
 | [Cedar Rapids Benchmark](Cedar%20Rapids%20Benchmark) | Two-gage continuous-stage comparison, GRU and compression-gate experiments, and ungated diagnostics |
 | [Offline Flood Learning](Offline%20Flood%20Learning) | Follow-up on analogue weighting, classical exact-circuit control, and frozen vs. refreshed forecasts |
 | [Flood Event Library](Flood%20Event%20Library) | Follow-up on held-out event retrieval, precipitation availability, and the blocked forecast-transfer gate |
-| [River Level Comparison](River%20Level%20Comparison) | Later separate study: six controlled comparisons of small quantum and classical models on hourly levels of 80 United States rivers, with rules, code, results and checks |
+| [River Level Comparison](River%20Level%20Comparison) | Later separate study: six controlled comparisons of small quantum and classical models on hourly levels of 80 United States rivers, with the unpublished [manuscript](River%20Level%20Comparison/manuscript), rules, code, results and checks |
 
-River Level Comparison has its own [README](River%20Level%20Comparison/README.md), checksums and check program. Its [license files](River%20Level%20Comparison/LICENSES.md) (MIT for code, CC BY 4.0 for results) cover that folder only.
+River Level Comparison has its own [README](River%20Level%20Comparison/README.md), checksums and check program. Its [license files](River%20Level%20Comparison/LICENSES.md) (MIT for code, CC BY 4.0 for results) cover that folder only. Its manuscript is not under an open license.
 
 The follow-up experiments are reported under their own protocols. Their endpoints, periods, and eligible examples differ. In the primary replay the nominal Brier losses were 0.00127 for boosted trees, 0.00248 for the Fourier pool and 0.00273 for the HQCNN pool. The paired HQCNN-minus-Fourier interval spans zero. The measured configuration did not establish a quantum advantage. Exact values, evaluation cohorts, and the negative and inconclusive follow-up results are linked in the [evidence map](EVIDENCE.md).
 
