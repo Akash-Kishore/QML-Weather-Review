@@ -1,0 +1,45 @@
+eligible 3184
+after leaving out rivers of experiments 2 and 3 3144
+05549000 events before/after 2021 [123, 62] usable rows [0.85 0.9 ] positive share in test years 0.069
+11023000 events before/after 2021 [75, 37] usable rows [0.99 1.  ] positive share in test years 0.0312
+06294000 events before/after 2021 [36, 14] usable rows [0.93 0.85] positive share in test years 0.0181
+06342260 events before/after 2021 [37, 11] usable rows [0.86 0.8 ] positive share in test years 0.0085
+12179900 events before/after 2021 [101, 31] usable rows [0.96 0.94] positive share in test years 0.0299
+01122000 events before/after 2021 [62, 40] usable rows [0.99 1.  ] positive share in test years 0.0395
+01329490 events before/after 2021 [57, 33] usable rows [0.98 0.99] positive share in test years 0.0252
+06915800 events before/after 2021 [70, 28] usable rows [0.99 0.79] positive share in test years 0.0282
+06923940 events before/after 2021 [78, 37] usable rows [0.98 0.96] positive share in test years 0.0303
+14165000 events before/after 2021 [44, 21] usable rows [0.99 0.99] positive share in test years 0.0193
+0357479650 events before/after 2021 [133, 51] usable rows [0.94 0.95] positive share in test years 0.0515
+03198000 events before/after 2021 [58, 13] usable rows [0.98 1.  ] positive share in test years 0.0092
+02330450 events before/after 2021 [124, 58] usable rows [0.97 0.96] positive share in test years 0.0528
+08049700 events before/after 2021 [165, 77] usable rows [0.99 0.98] positive share in test years 0.0783
+04060500 events before/after 2021 [79, 13] usable rows [0.9  0.92] positive share in test years 0.0095
+01115630 events before/after 2021 [97, 45] usable rows [1. 1.] positive share in test years 0.0388
+14034608 events before/after 2021 [20, 7] usable rows [0.97 0.96] positive share in test years 0.0048
+14113200 events before/after 2021 [23, 13] usable rows [1.   0.99] positive share in test years 0.0093
+01632000 events before/after 2021 [76, 26] usable rows [0.99 0.99] positive share in test years 0.0213
+07050700 events before/after 2021 [91, 42] usable rows [0.99 0.94] positive share in test years 0.0348
+13309220 events before/after 2021 [17, 8] usable rows [0.99 0.96] positive share in test years 0.006
+05385000 events before/after 2021 [60, 11] usable rows [0.98 0.98] positive share in test years 0.0079
+08055500 events before/after 2021 [40, 12] usable rows [0.99 1.  ] positive share in test years 0.0101
+04058200 events before/after 2021 [44, 11] usable rows [0.98 0.99] positive share in test years 0.0079
+08121000 events before/after 2021 [52, 20] usable rows [0.98 0.98] positive share in test years 0.0198
+11015000 events before/after 2021 [32, 12] usable rows [0.98 0.99] positive share in test years 0.0093
+03276500 events before/after 2021 [81, 39] usable rows [0.99 1.  ] positive share in test years 0.0326
+09510200 events before/after 2021 [44, 17] usable rows [0.92 0.89] positive share in test years 0.0153
+11042000 events before/after 2021 [32, 18] usable rows [0.97 0.99] positive share in test years 0.013
+14337500 events before/after 2021 [40, 11] usable rows [0.98 0.99] positive share in test years 0.0125
+05556500 events before/after 2021 [77, 22] usable rows [0.93 0.97] positive share in test years 0.018
+12324200 events before/after 2021 [26, 8] usable rows [0.96 0.97] positive share in test years 0.0056
+07030392 events before/after 2021 [70, 44] usable rows [0.98 0.96] positive share in test years 0.037
+02423414 events before/after 2021 [78, 36] usable rows [0.98 0.99] positive share in test years 0.03
+08169792 events before/after 2021 [59, 11] usable rows [0.99 0.99] positive share in test years 0.009
+11089500 events before/after 2021 [116, 72] usable rows [0.99 0.99] positive share in test years 0.0929
+07258500 events before/after 2021 [100, 50] usable rows [0.94 0.97] positive share in test years 0.0417
+07375800 events before/after 2021 [77, 42] usable rows [0.97 0.99] positive share in test years 0.0334
+13066000 events before/after 2021 [23, 9] usable rows [0.99 0.97] positive share in test years 0.01
+10308789 events before/after 2021 [27, 25] usable rows [0.98 0.99] positive share in test years 0.0334
+opened 40 gauges: 0 had too many gaps, 0 had too few events, 40 taken
+by prefix {'01': 4, '02': 2, '03': 3, '04': 2, '05': 3, '06': 4, '07': 4, '08': 4, '09': 1, '10': 1, '11': 4, '12': 2, '13': 2, '14': 4}
+4 s

@@ -1,0 +1,112 @@
+4 rivers, 359 test windows. Bits per 3-hour step, lower is better.
+
+5D same stored numbers, no error, unlimited runs
+  quantum 2 against classical 4 (3 numbers each): 1.1031 against 0.9332  +0.1698 [+0.0762, +0.2627] quantum better 0/4  HURTS
+  quantum 3 against classical 9 (8 numbers each): 0.9741 against 0.8869  +0.0872 [+0.0676, +0.1065] quantum better 0/4  HURTS
+  quantum 4 against classical 16 (15 numbers each): 0.9383 against 0.8849  +0.0534 [+0.0367, +0.0730] quantum better 0/4  HURTS
+  all memories: quantum 2 1.1031, quantum 3 0.9741, quantum 4 0.9383, classical 2 1.1918, classical 3 0.9798, classical 4 0.9332, classical 5 0.9071, classical 9 0.8869, classical 16 0.8849
+
+5B hardware error, unlimited runs, against the noise-free classical memory with the same number of states
+ 2 states
+  no error              1.1031 against 1.1918  -0.0888 [-0.1331, -0.0334] quantum better 4/4  HELPS
+  e=0.0003              1.1038 against 1.1918  -0.0881 [-0.1316, -0.0338] quantum better 4/4  HELPS
+  e=0.001               1.1059 against 1.1918  -0.0859 [-0.1285, -0.0340] quantum better 4/4  HELPS
+  e=0.003               1.1132 against 1.1918  -0.0786 [-0.1184, -0.0319] quantum better 4/4  HELPS
+  e=0.01                1.1430 against 1.1918  -0.0488 [-0.0821, -0.0147] quantum better 4/4  HELPS
+  e=0.03                1.2355 against 1.1918  +0.0437 [+0.0183, +0.0699] quantum better 0/4  HURTS
+  ion trap              1.1046 against 1.1918  -0.0872 [-0.1303, -0.0341] quantum better 4/4  HELPS
+  superconducting good  1.1138 against 1.1918  -0.0780 [-0.1175, -0.0317] quantum better 4/4  HELPS
+  superconducting poor  1.1788 against 1.1918  -0.0130 [-0.0407, +0.0124] quantum better 3/4  NO CLEAR DIFFERENCE
+ 3 states
+  no error              0.9741 against 0.9798  -0.0058 [-0.0207, +0.0048] quantum better 3/4  NO CLEAR DIFFERENCE
+  e=0.0003              0.9734 against 0.9798  -0.0065 [-0.0197, +0.0035] quantum better 3/4  NO CLEAR DIFFERENCE
+  e=0.001               0.9781 against 0.9798  -0.0018 [-0.0141, +0.0092] quantum better 2/4  NO CLEAR DIFFERENCE
+  e=0.003               0.9988 against 0.9798  +0.0190 [+0.0015, +0.0339] quantum better 1/4  HURTS
+  e=0.01                1.0861 against 0.9798  +0.1062 [+0.0612, +0.1381] quantum better 0/4  HURTS
+  e=0.03                1.3220 against 0.9798  +0.3421 [+0.2228, +0.4229] quantum better 0/4  HURTS
+  ion trap              0.9755 against 0.9798  -0.0044 [-0.0168, +0.0060] quantum better 2/4  NO CLEAR DIFFERENCE
+  superconducting good  0.9967 against 0.9798  +0.0169 [-0.0000, +0.0314] quantum better 1/4  NO CLEAR DIFFERENCE
+  superconducting poor  1.1487 against 0.9798  +0.1688 [+0.1029, +0.2127] quantum better 0/4  HURTS
+ 4 states
+  no error              0.9383 against 0.9332  +0.0050 [-0.0090, +0.0232] quantum better 2/4  NO CLEAR DIFFERENCE
+  e=0.0003              0.9391 against 0.9332  +0.0058 [-0.0077, +0.0245] quantum better 2/4  NO CLEAR DIFFERENCE
+  e=0.001               0.9452 against 0.9332  +0.0120 [-0.0015, +0.0329] quantum better 0/4  NO CLEAR DIFFERENCE
+  e=0.003               0.9689 against 0.9332  +0.0356 [+0.0165, +0.0624] quantum better 0/4  HURTS
+  e=0.01                1.0650 against 0.9332  +0.1317 [+0.0904, +0.1745] quantum better 0/4  HURTS
+  e=0.03                1.3345 against 0.9332  +0.4012 [+0.2898, +0.4759] quantum better 0/4  HURTS
+  ion trap              0.9419 against 0.9332  +0.0087 [-0.0047, +0.0286] quantum better 2/4  NO CLEAR DIFFERENCE
+  superconducting good  0.9668 against 0.9332  +0.0335 [+0.0150, +0.0597] quantum better 0/4  HURTS
+  superconducting poor  1.1343 against 0.9332  +0.2011 [+0.1422, +0.2511] quantum better 0/4  HURTS
+
+5C circuit runs per forecast, against the exact classical memory with the same number of states
+ 2 states, no error
+         100 runs  1.2385 against 1.1918  +0.0467 [-0.0037, +0.0891] quantum better 1/4  NO CLEAR DIFFERENCE | steps replayed 1.5 (1-3), kept runs (median) 32, forecasts with none kept 1.4%
+       1,000 runs  1.1501 against 1.1918  -0.0417 [-0.0857, +0.0027] quantum better 3/4  NO CLEAR DIFFERENCE | steps replayed 1.8 (1-2), kept runs (median) 273, forecasts with none kept 0.0%
+      10,000 runs  1.1171 against 1.1918  -0.0747 [-0.1232, -0.0176] quantum better 3/4  HELPS | steps replayed 2.5 (2-3), kept runs (median) 1728, forecasts with none kept 0.0%
+     100,000 runs  1.1092 against 1.1918  -0.0826 [-0.1296, -0.0252] quantum better 4/4  HELPS | steps replayed 2.8 (2-4), kept runs (median) 10019, forecasts with none kept 0.0%
+   1,000,000 runs  1.1065 against 1.1918  -0.0853 [-0.1315, -0.0281] quantum better 4/4  HELPS | steps replayed 4.0 (2-5), kept runs (median) 75857, forecasts with none kept 0.0%
+  10,000,000 runs  1.1057 against 1.1918  -0.0861 [-0.1321, -0.0291] quantum better 4/4  HELPS | steps replayed 4.5 (2-6), kept runs (median) 721803, forecasts with none kept 0.0%
+ 2 states, ion trap
+         100 runs  1.2367 against 1.1918  +0.0449 [+0.0029, +0.0808] quantum better 1/4  HURTS | steps replayed 1.5 (1-3), kept runs (median) 32, forecasts with none kept 1.4%
+       1,000 runs  1.1535 against 1.1918  -0.0383 [-0.0846, +0.0099] quantum better 3/4  NO CLEAR DIFFERENCE | steps replayed 2.0 (2-2), kept runs (median) 209, forecasts with none kept 0.0%
+      10,000 runs  1.1196 against 1.1918  -0.0722 [-0.1214, -0.0160] quantum better 3/4  HELPS | steps replayed 2.5 (2-3), kept runs (median) 1718, forecasts with none kept 0.0%
+     100,000 runs  1.1114 against 1.1918  -0.0804 [-0.1258, -0.0253] quantum better 4/4  HELPS | steps replayed 3.0 (2-4), kept runs (median) 9990, forecasts with none kept 0.0%
+   1,000,000 runs  1.1080 against 1.1918  -0.0838 [-0.1290, -0.0283] quantum better 4/4  HELPS | steps replayed 4.0 (2-5), kept runs (median) 74978, forecasts with none kept 0.0%
+  10,000,000 runs  1.1068 against 1.1918  -0.0850 [-0.1300, -0.0294] quantum better 4/4  HELPS | steps replayed 4.5 (2-6), kept runs (median) 713103, forecasts with none kept 0.0%
+ 2 states, superconducting good
+         100 runs  1.2446 against 1.1918  +0.0528 [+0.0091, +0.0893] quantum better 0/4  HURTS | steps replayed 1.5 (1-3), kept runs (median) 32, forecasts with none kept 1.3%
+       1,000 runs  1.1657 against 1.1918  -0.0261 [-0.0692, +0.0156] quantum better 3/4  NO CLEAR DIFFERENCE | steps replayed 2.0 (1-3), kept runs (median) 219, forecasts with none kept 0.0%
+      10,000 runs  1.1279 against 1.1918  -0.0639 [-0.1090, -0.0134] quantum better 3/4  HELPS | steps replayed 2.2 (2-3), kept runs (median) 1673, forecasts with none kept 0.0%
+     100,000 runs  1.1209 against 1.1918  -0.0709 [-0.1136, -0.0224] quantum better 4/4  HELPS | steps replayed 2.8 (2-4), kept runs (median) 9873, forecasts with none kept 0.0%
+   1,000,000 runs  1.1171 against 1.1918  -0.0747 [-0.1165, -0.0263] quantum better 4/4  HELPS | steps replayed 3.8 (2-5), kept runs (median) 71396, forecasts with none kept 0.0%
+  10,000,000 runs  1.1161 against 1.1918  -0.0757 [-0.1165, -0.0283] quantum better 4/4  HELPS | steps replayed 4.2 (2-6), kept runs (median) 712905, forecasts with none kept 0.0%
+ 3 states, no error
+         100 runs  1.1276 against 0.9798  +0.1477 [+0.1161, +0.1819] quantum better 0/4  HURTS | steps replayed 1.5 (1-2), kept runs (median) 27, forecasts with none kept 0.3%
+       1,000 runs  1.0360 against 0.9798  +0.0562 [+0.0207, +0.0898] quantum better 0/4  HURTS | steps replayed 2.5 (2-4), kept runs (median) 171, forecasts with none kept 0.5%
+      10,000 runs  1.0036 against 0.9798  +0.0237 [-0.0026, +0.0441] quantum better 1/4  NO CLEAR DIFFERENCE | steps replayed 3.5 (3-4), kept runs (median) 766, forecasts with none kept 0.0%
+     100,000 runs  0.9855 against 0.9798  +0.0056 [-0.0143, +0.0241] quantum better 1/4  NO CLEAR DIFFERENCE | steps replayed 4.8 (4-6), kept runs (median) 2788, forecasts with none kept 0.1%
+   1,000,000 runs  0.9817 against 0.9798  +0.0018 [-0.0168, +0.0175] quantum better 2/4  NO CLEAR DIFFERENCE | steps replayed 6.0 (5-7), kept runs (median) 28018, forecasts with none kept 0.0%
+  10,000,000 runs  0.9765 against 0.9798  -0.0034 [-0.0200, +0.0103] quantum better 2/4  NO CLEAR DIFFERENCE | steps replayed 7.0 (6-8), kept runs (median) 87247, forecasts with none kept 0.0%
+ 3 states, ion trap
+         100 runs  1.1365 against 0.9798  +0.1566 [+0.1261, +0.1923] quantum better 0/4  HURTS | steps replayed 2.0 (1-3), kept runs (median) 16, forecasts with none kept 1.6%
+       1,000 runs  1.0315 against 0.9798  +0.0516 [+0.0182, +0.0796] quantum better 0/4  HURTS | steps replayed 2.2 (2-3), kept runs (median) 176, forecasts with none kept 0.0%
+      10,000 runs  1.0023 against 0.9798  +0.0224 [-0.0006, +0.0429] quantum better 1/4  NO CLEAR DIFFERENCE | steps replayed 3.2 (3-4), kept runs (median) 748, forecasts with none kept 0.0%
+     100,000 runs  0.9893 against 0.9798  +0.0094 [-0.0080, +0.0250] quantum better 1/4  NO CLEAR DIFFERENCE | steps replayed 4.8 (4-5), kept runs (median) 3014, forecasts with none kept 0.0%
+   1,000,000 runs  0.9823 against 0.9798  +0.0024 [-0.0142, +0.0173] quantum better 2/4  NO CLEAR DIFFERENCE | steps replayed 5.2 (4-6), kept runs (median) 37900, forecasts with none kept 0.0%
+  10,000,000 runs  0.9782 against 0.9798  -0.0016 [-0.0160, +0.0113] quantum better 2/4  NO CLEAR DIFFERENCE | steps replayed 6.5 (6-7), kept runs (median) 113222, forecasts with none kept 0.0%
+ 3 states, superconducting good
+         100 runs  1.1614 against 0.9798  +0.1815 [+0.1479, +0.2176] quantum better 0/4  HURTS | steps replayed 1.5 (1-3), kept runs (median) 30, forecasts with none kept 1.2%
+       1,000 runs  1.0543 against 0.9798  +0.0745 [+0.0431, +0.1095] quantum better 0/4  HURTS | steps replayed 2.5 (2-4), kept runs (median) 165, forecasts with none kept 0.3%
+      10,000 runs  1.0209 against 0.9798  +0.0410 [+0.0219, +0.0616] quantum better 0/4  HURTS | steps replayed 3.2 (3-4), kept runs (median) 683, forecasts with none kept 0.0%
+     100,000 runs  1.0086 against 0.9798  +0.0287 [+0.0097, +0.0490] quantum better 0/4  HURTS | steps replayed 4.8 (4-6), kept runs (median) 3443, forecasts with none kept 0.0%
+   1,000,000 runs  1.0017 against 0.9798  +0.0218 [+0.0058, +0.0380] quantum better 0/4  HURTS | steps replayed 5.5 (4-6), kept runs (median) 33908, forecasts with none kept 0.0%
+  10,000,000 runs  0.9973 against 0.9798  +0.0175 [+0.0003, +0.0342] quantum better 1/4  HURTS | steps replayed 6.2 (4-8), kept runs (median) 298092, forecasts with none kept 0.0%
+ 4 states, no error
+         100 runs  1.1017 against 0.9332  +0.1685 [+0.1294, +0.2227] quantum better 0/4  HURTS | steps replayed 2.2 (2-3), kept runs (median) 14, forecasts with none kept 1.8%
+       1,000 runs  1.0029 against 0.9332  +0.0696 [+0.0349, +0.1136] quantum better 0/4  HURTS | steps replayed 2.2 (2-3), kept runs (median) 156, forecasts with none kept 0.0%
+      10,000 runs  0.9697 against 0.9332  +0.0364 [+0.0146, +0.0638] quantum better 0/4  HURTS | steps replayed 3.8 (3-5), kept runs (median) 824, forecasts with none kept 0.1%
+     100,000 runs  0.9514 against 0.9332  +0.0181 [+0.0010, +0.0408] quantum better 1/4  HURTS | steps replayed 5.0 (4-6), kept runs (median) 5647, forecasts with none kept 0.1%
+   1,000,000 runs  0.9446 against 0.9332  +0.0114 [-0.0039, +0.0322] quantum better 2/4  NO CLEAR DIFFERENCE | steps replayed 6.0 (5-7), kept runs (median) 47172, forecasts with none kept 0.0%
+  10,000,000 runs  0.9421 against 0.9332  +0.0088 [-0.0064, +0.0302] quantum better 2/4  NO CLEAR DIFFERENCE | steps replayed 6.5 (5-8), kept runs (median) 110818, forecasts with none kept 0.0%
+ 4 states, ion trap
+         100 runs  1.1129 against 0.9332  +0.1797 [+0.1445, +0.2294] quantum better 0/4  HURTS | steps replayed 2.2 (2-3), kept runs (median) 14, forecasts with none kept 1.8%
+       1,000 runs  1.0056 against 0.9332  +0.0724 [+0.0389, +0.1184] quantum better 0/4  HURTS | steps replayed 2.5 (2-3), kept runs (median) 148, forecasts with none kept 0.1%
+      10,000 runs  0.9744 against 0.9332  +0.0411 [+0.0196, +0.0713] quantum better 0/4  HURTS | steps replayed 3.5 (3-5), kept runs (median) 808, forecasts with none kept 0.1%
+     100,000 runs  0.9568 against 0.9332  +0.0236 [+0.0055, +0.0495] quantum better 0/4  HURTS | steps replayed 4.8 (4-6), kept runs (median) 5749, forecasts with none kept 0.0%
+   1,000,000 runs  0.9488 against 0.9332  +0.0155 [-0.0004, +0.0395] quantum better 0/4  NO CLEAR DIFFERENCE | steps replayed 6.0 (5-7), kept runs (median) 44900, forecasts with none kept 0.0%
+  10,000,000 runs  0.9462 against 0.9332  +0.0130 [-0.0018, +0.0351] quantum better 1/4  NO CLEAR DIFFERENCE | steps replayed 6.5 (5-8), kept runs (median) 104834, forecasts with none kept 0.0%
+ 4 states, superconducting good
+         100 runs  1.1358 against 0.9332  +0.2026 [+0.1647, +0.2600] quantum better 0/4  HURTS | steps replayed 2.5 (2-4), kept runs (median) 14, forecasts with none kept 4.2%
+       1,000 runs  1.0292 against 0.9332  +0.0959 [+0.0627, +0.1444] quantum better 0/4  HURTS | steps replayed 2.5 (2-4), kept runs (median) 146, forecasts with none kept 0.3%
+      10,000 runs  0.9948 against 0.9332  +0.0615 [+0.0380, +0.0978] quantum better 0/4  HURTS | steps replayed 3.2 (3-4), kept runs (median) 950, forecasts with none kept 0.0%
+     100,000 runs  0.9772 against 0.9332  +0.0440 [+0.0230, +0.0753] quantum better 0/4  HURTS | steps replayed 4.8 (4-5), kept runs (median) 5410, forecasts with none kept 0.0%
+   1,000,000 runs  0.9728 against 0.9332  +0.0396 [+0.0202, +0.0687] quantum better 0/4  HURTS | steps replayed 5.8 (4-7), kept runs (median) 36578, forecasts with none kept 0.0%
+  10,000,000 runs  0.9703 against 0.9332  +0.0370 [+0.0182, +0.0653] quantum better 0/4  HURTS | steps replayed 7.8 (7-8), kept runs (median) 46784, forecasts with none kept 0.0%
+
+by river, bits at 2 states: classical 2, quantum exact, then runs 100 to 10,000,000 without error
+CedarRapids   1.432 1.423 1.526 1.451 1.441 1.432 1.429 1.429
+Chehalis      1.032 0.911 1.074 0.972 0.923 0.916 0.913 0.912
+FortDodge     1.091 0.987 1.155 1.055 1.010 0.997 0.992 0.990
+KINN7         1.211 1.091 1.199 1.121 1.095 1.092 1.091 1.091
+
+all 4 rivers finished, 14 s

@@ -1,0 +1,85 @@
+40 rivers, 6046 test windows; bits per 3-hour step, lower is better; quantum size chosen [ 0  3 37]
+
+6A-1 same number of states
+  quantum 2     against classical 2  0.9993 1.0337  -0.0343 [-0.0488, -0.0211] quantum better 38/40  HELPS
+  quantum 3     against classical 3  0.9343 0.9560  -0.0217 [-0.0284, -0.0155] quantum better 35/40  HELPS
+  quantum 4     against classical 4  0.9134 0.9281  -0.0147 [-0.0196, -0.0098] quantum better 34/40  HELPS
+6A-2 similar number of parameters
+  quantum 2     against classical 3  0.9993 0.9560  +0.0433 [+0.0286, +0.0585] quantum better 4/40  HURTS
+  quantum 3     against classical 4  0.9343 0.9281  +0.0062 [+0.0012, +0.0112] quantum better 10/40  HURTS
+  quantum 4     against classical 5  0.9134 0.9150  -0.0016 [-0.0057, +0.0024] quantum better 22/40  NO CLEAR DIFFERENCE
+6A-3 against simple history
+  best quantum  against chain        0.9136 0.9394  -0.0258 [-0.0327, -0.0195] quantum better 37/40  HELPS
+6A-4 same stored numbers when simulated
+  quantum 2     against classical 4  0.9993 0.9281  +0.0712 [+0.0530, +0.0904] quantum better 1/40  HURTS
+  quantum 3     against classical 9  0.9343 0.8943  +0.0401 [+0.0323, +0.0479] quantum better 1/40  HURTS
+  quantum 4     against classical 16 0.9134 0.8872  +0.0262 [+0.0200, +0.0326] quantum better 1/40  HURTS
+average over all 20 starts, same states and similar parameters (secondary)
+  quantum 2     against classical 2  1.0065 1.0353  -0.0288 [-0.0439, -0.0149] quantum better 33/40  HELPS
+  quantum 3     against classical 3  0.9477 0.9599  -0.0122 [-0.0182, -0.0073] quantum better 33/40  HELPS
+  quantum 4     against classical 4  0.9291 0.9341  -0.0050 [-0.0092, -0.0011] quantum better 26/40  NO CLEAR DIFFERENCE
+  quantum 2     against classical 3  1.0065 0.9599  +0.0466 [+0.0326, +0.0613] quantum better 3/40  HURTS
+  quantum 3     against classical 4  0.9477 0.9341  +0.0136 [+0.0093, +0.0179] quantum better 5/40  HURTS
+  quantum 4     against classical 5  0.9291 0.9188  +0.0103 [+0.0070, +0.0136] quantum better 7/40  HURTS
+6B wide: steady within 0.05 ft, big rise above percentile 90
+  quantum 2     against classical 2  0.4939 0.5098  -0.0159 [-0.0234, -0.0098] quantum better 36/40  HELPS
+  quantum 3     against classical 3  0.4576 0.4650  -0.0074 [-0.0107, -0.0044] quantum better 33/40  HELPS
+  quantum 4     against classical 4  0.4482 0.4532  -0.0050 [-0.0073, -0.0028] quantum better 34/40  HELPS
+   share of steps (fall, steady, rise, big rise) [0.085 0.848 0.061 0.006]
+6B narrow: steady within 0.01 ft, big rise above percentile 50
+  quantum 2     against classical 2  1.4510 1.4875  -0.0366 [-0.0478, -0.0258] quantum better 38/40  HELPS
+  quantum 3     against classical 3  1.3857 1.4050  -0.0193 [-0.0238, -0.0147] quantum better 38/40  HELPS
+  quantum 4     against classical 4  1.3675 1.3819  -0.0144 [-0.0219, -0.0083] quantum better 30/40  HELPS
+   share of steps (fall, steady, rise, big rise) [0.367 0.422 0.116 0.095]
+all 80 rivers together (descriptive)
+  quantum 2     against classical 2  0.9858 1.0208  -0.0350 [-0.0447, -0.0266] quantum better 78/80  HELPS
+  quantum 3     against classical 3  0.9187 0.9397  -0.0210 [-0.0254, -0.0169] quantum better 72/80  HELPS
+  quantum 4     against classical 4  0.8968 0.9125  -0.0157 [-0.0188, -0.0126] quantum better 73/80  HELPS
+  quantum 2     against classical 3  0.9858 0.9397  +0.0461 [+0.0369, +0.0560] quantum better 6/80  HURTS
+  quantum 3     against classical 4  0.9187 0.9125  +0.0063 [+0.0031, +0.0093] quantum better 20/80  HURTS
+  quantum 4     against classical 5  0.8968 0.8992  -0.0024 [-0.0050, +0.0002] quantum better 46/80  NO CLEAR DIFFERENCE
+  quantum 2     against classical 4  0.9858 0.9125  +0.0733 [+0.0615, +0.0860] quantum better 1/80  HURTS
+  quantum 3     against classical 9  0.9187 0.8798  +0.0390 [+0.0335, +0.0443] quantum better 2/80  HURTS
+  quantum 4     against classical 16 0.8968 0.8693  +0.0275 [+0.0227, +0.0326] quantum better 1/80  HURTS
+
+by river: quantum 2, quantum 3, quantum 4, classical 2, classical 3, classical 4, classical 5, classical 9, classical 16, chain, best quantum
+01115630      0.877 0.796 0.773 0.928 0.815 0.790 0.778 0.765 0.759 0.791 0.773
+01122000      1.378 1.326 1.325 1.421 1.359 1.323 1.309 1.284 1.276 1.321 1.325
+01329490      1.112 0.975 0.941 1.229 1.007 0.969 0.936 0.899 0.895 0.948 0.941
+01632000      0.766 0.669 0.637 0.810 0.692 0.657 0.641 0.621 0.618 0.673 0.637
+02330450      0.819 0.773 0.760 0.840 0.808 0.772 0.762 0.742 0.739 0.784 0.760
+02423414      1.276 1.234 1.232 1.319 1.244 1.221 1.214 1.188 1.175 1.236 1.232
+03198000      1.712 1.689 1.674 1.745 1.719 1.708 1.691 1.660 1.665 1.689 1.674
+03276500      1.290 1.222 1.191 1.323 1.252 1.212 1.200 1.170 1.174 1.258 1.191
+0357479650    0.815 0.753 0.739 0.839 0.772 0.747 0.741 0.726 0.723 0.771 0.739
+04058200      0.718 0.698 0.683 0.728 0.707 0.689 0.678 0.674 0.666 0.701 0.683
+04060500      1.717 1.670 1.665 1.667 1.712 1.693 1.662 1.657 1.664 1.709 1.665
+05385000      1.282 1.175 1.158 1.300 1.203 1.178 1.168 1.141 1.130 1.198 1.158
+05549000      1.444 1.391 1.371 1.420 1.369 1.426 1.357 1.332 1.319 1.393 1.371
+05556500      1.230 1.186 1.162 1.240 1.197 1.140 1.133 1.080 1.093 1.175 1.162
+06294000      1.314 1.282 1.268 1.327 1.300 1.268 1.263 1.243 1.238 1.300 1.268
+06342260      0.587 0.584 0.571 0.588 0.590 0.574 0.576 0.573 0.571 0.596 0.584
+06915800      1.131 0.893 0.828 1.293 0.931 0.844 0.815 0.801 0.793 0.819 0.828
+06923940      0.737 0.610 0.569 0.771 0.631 0.590 0.568 0.550 0.545 0.578 0.569
+07030392      1.148 0.995 0.957 1.290 1.025 0.983 0.957 0.938 0.937 0.979 0.957
+07050700      1.358 1.279 1.236 1.429 1.328 1.260 1.239 1.204 1.192 1.282 1.236
+07258500      0.784 0.669 0.618 0.820 0.691 0.640 0.620 0.597 0.591 0.652 0.618
+07375800      0.851 0.694 0.668 0.895 0.718 0.696 0.677 0.646 0.642 0.684 0.668
+08049700      0.844 0.801 0.783 0.866 0.821 0.801 0.789 0.775 0.776 0.810 0.783
+08055500      1.549 1.500 1.484 1.647 1.537 1.501 1.490 1.473 1.466 1.501 1.484
+08121000      0.670 0.628 0.618 0.682 0.652 0.622 0.620 0.610 0.611 0.639 0.618
+08169792      1.490 1.431 1.417 1.616 1.539 1.445 1.456 1.390 1.335 1.410 1.417
+09510200      0.469 0.436 0.410 0.478 0.440 0.434 0.434 0.407 0.404 0.457 0.410
+10308789      0.949 0.915 0.896 0.960 0.932 0.923 0.921 0.884 0.880 0.925 0.896
+11015000      0.543 0.486 0.472 0.561 0.504 0.475 0.473 0.461 0.425 0.527 0.472
+11023000      0.573 0.528 0.512 0.588 0.548 0.515 0.508 0.501 0.488 0.518 0.512
+11042000      0.403 0.386 0.383 0.408 0.384 0.384 0.384 0.373 0.372 0.403 0.383
+11089500      0.351 0.344 0.341 0.356 0.340 0.339 0.340 0.336 0.335 0.347 0.341
+12179900      1.175 1.064 1.013 1.197 1.102 1.051 1.024 0.982 0.970 1.045 1.013
+12324200      0.945 0.945 0.948 0.949 0.942 0.935 0.935 0.933 0.932 0.971 0.945
+13066000      1.118 1.106 1.095 1.129 1.105 1.096 1.094 1.086 1.085 1.140 1.095
+13309220      1.157 1.094 1.082 1.177 1.114 1.089 1.077 1.062 1.052 1.122 1.082
+14034608      0.476 0.474 0.473 0.483 0.480 0.480 0.478 0.474 0.470 0.497 0.474
+14113200      1.186 1.158 1.127 1.211 1.169 1.156 1.150 1.129 1.089 1.226 1.127
+14165000      1.072 0.926 0.881 1.139 0.953 0.910 0.873 0.845 0.831 0.905 0.881
+14337500      0.660 0.591 0.572 0.680 0.608 0.590 0.570 0.564 0.562 0.594 0.572

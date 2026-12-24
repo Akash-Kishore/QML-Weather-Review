@@ -1,0 +1,13 @@
+R CedarRapids 300 quantum 65 0.3927 0.0348 0.048 0.2699
+R CedarRapids 300 no-entangle 65 0.4152 0.0064 0.0548 0.0918
+R CedarRapids 300 sine 67 0.4363 0.0118 0.0915 0.1419
+R CedarRapids 300 tanh 67 0.4206 0.0081 0.0746 0.076
+R CedarRapids 300 tanh+L2 67 0.4072 0.0044 0.0443 0.043
+R CedarRapids 300 relu 67 0.4129 0.0206 0.1052 0.1047
+R CedarRapids 6000 quantum 65 0.4331 0.0118 0.0417 0.1684
+R CedarRapids 6000 no-entangle 65 0.4272 0.0052 0.0436 0.0647
+R CedarRapids 6000 sine 67 0.4459 0.006 0.0713 0.0909
+R CedarRapids 6000 tanh 67 0.4335 0.0079 0.0542 0.0717
+R CedarRapids 6000 tanh+L2 67 0.4211 0.0053 0.0437 0.0493
+R CedarRapids 6000 relu 67 0.4425 0.0152 0.0817 0.0916
+T CedarRapids 275.1

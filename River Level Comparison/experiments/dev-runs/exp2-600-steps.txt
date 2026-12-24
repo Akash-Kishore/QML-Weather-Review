@@ -1,0 +1,48 @@
+8 rivers, test windows per river 67-103, chain length chosen [0 1 2 4 1], quantum size chosen [0 0 8]
+
+mean bits per step (lower is better); average over all 20 starts
+quantum 2     1.1693   1.1730
+quantum 3     1.0182   1.0303
+quantum 4     0.9773   0.9953
+classical 2   1.2638   1.2789
+classical 3   1.0491   1.0549
+classical 4   0.9891   0.9976
+classical 5   0.9605   0.9714
+chain         0.9848
+best quantum  0.9773
+
+2A same memory size
+  quantum 2     minus classical 2 -0.0945 [-0.1307, -0.0582] quantum better 8/8  HELPS
+  quantum 3     minus classical 3 -0.0309 [-0.0437, -0.0195] quantum better 8/8  HELPS
+  quantum 4     minus classical 4 -0.0118 [-0.0277, +0.0049] quantum better 5/8  NO CLEAR DIFFERENCE
+  all three together: NO CLEAR DIFFERENCE
+
+2B same number of parameters
+  quantum 2     minus classical 3 +0.1202 [+0.0664, +0.1692] quantum better 0/8  HURTS
+  quantum 3     minus classical 4 +0.0292 [+0.0153, +0.0468] quantum better 0/8  HURTS
+  quantum 4     minus classical 5 +0.0168 [+0.0058, +0.0277] quantum better 1/8  HURTS
+  all three together: HURTS
+
+2C against simple history
+  best quantum  minus chain       -0.0075 [-0.0233, +0.0051] quantum better 5/8  NO CLEAR DIFFERENCE
+
+noise per step, best start, not retrained: 1% 5% 10% 20%
+quantum 2     1.1693 | 1.1718 1.1840 1.2016 1.2406
+quantum 3     1.0182 | 1.0204 1.0358 1.0592 1.1121
+quantum 4     0.9773 | 0.9773 0.9924 1.0181 1.0782
+classical 2   1.2638 | 1.2643 1.2702 1.2815 1.3098
+classical 3   1.0491 | 1.0500 1.0598 1.0777 1.1221
+classical 4   0.9891 | 0.9902 1.0033 1.0256 1.0796
+classical 5   0.9605 | 0.9613 0.9748 0.9976 1.0516
+
+by river: quantum 2, quantum 3, quantum 4, classical 2, classical 3, classical 4, classical 5, chain, best quantum
+FortDodge     0.978 0.896 0.877 1.008 0.905 0.870 0.839 0.882 0.877  shares [0.15 0.73 0.09 0.02] 96s
+CedarRapids   1.410 1.374 1.377 1.430 1.394 1.370 1.350 1.370 1.377  shares [0.25 0.55 0.16 0.04] 99s
+ERKM7         1.330 1.146 1.079 1.382 1.186 1.128 1.078 1.128 1.079  shares [0.35 0.47 0.13 0.04] 93s
+KINN7         1.090 0.867 0.797 1.218 0.904 0.820 0.801 0.807 0.797  shares [0.34 0.39 0.22 0.05] 93s
+MRRM6         1.071 0.830 0.742 1.201 0.874 0.755 0.734 0.743 0.742  shares [0.46 0.3  0.18 0.06] 87s
+WTVO1         1.448 1.381 1.380 1.559 1.429 1.358 1.353 1.369 1.380  shares [0.42 0.32 0.21 0.05] 86s
+RMDV2         1.115 0.953 0.915 1.269 0.985 0.927 0.892 0.933 0.915  shares [0.34 0.51 0.1  0.05] 86s
+Chehalis      0.911 0.700 0.650 1.043 0.717 0.684 0.636 0.646 0.650  shares [0.31 0.54 0.12 0.03] 85s
+
+all 8 rivers finished, total 185 s

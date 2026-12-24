@@ -1,0 +1,1 @@
+wide (0.05, 0.9) 40 rivers, 240 models ready, 826 s

@@ -1,0 +1,89 @@
+
+=== 50 labelled cases (25 positive on average): mean average precision, higher is better
+quantum               0.1837  
+no-entangle           0.1781  quantum minus this +0.0056 [-0.0238, +0.0366] quantum better 25/40
+rbf                   0.1757  quantum minus this +0.0080 [-0.0234, +0.0401] quantum better 28/40
+logistic              0.1866  quantum minus this -0.0029 [-0.0385, +0.0297] quantum better 15/40
+trees                 0.1555  quantum minus this +0.0282 [-0.0144, +0.0734] quantum better 31/40
+level now             0.1923  quantum minus this -0.0086 [-0.0573, +0.0335] quantum better 17/40
+level + trend         0.2365  quantum minus this -0.0528 [-0.0960, -0.0016] quantum better 7/40
+label: HURTS
+quantum bandwidth chosen {0.03: 97, 0.06: 96, 0.1: 84, 0.15: 91, 0.2: 119, 0.3: 204, 0.6: 73, 1.2: 36}
+
+=== 100 labelled cases (50 positive on average): mean average precision, higher is better
+quantum               0.2118  
+no-entangle           0.2033  quantum minus this +0.0085 [-0.0175, +0.0402] quantum better 29/40
+rbf                   0.2017  quantum minus this +0.0101 [-0.0189, +0.0424] quantum better 26/40
+logistic              0.2008  quantum minus this +0.0110 [-0.0233, +0.0434] quantum better 26/40
+trees                 0.1910  quantum minus this +0.0208 [-0.0187, +0.0619] quantum better 28/40
+level now             0.1923  quantum minus this +0.0195 [-0.0289, +0.0612] quantum better 23/40
+level + trend         0.2365  quantum minus this -0.0247 [-0.0659, +0.0265] quantum better 8/40
+quantum, 1,000 shots  0.1519  quantum minus this +0.0599 [+0.0301, +0.0991] quantum better 40/40
+label: NO CLEAR DIFFERENCE
+quantum bandwidth chosen {0.03: 58, 0.06: 102, 0.1: 119, 0.15: 103, 0.2: 135, 0.3: 229, 0.6: 34, 1.2: 20}
+
+=== 250 labelled cases (125 positive on average): mean average precision, higher is better
+quantum               0.2339  
+no-entangle           0.2295  quantum minus this +0.0044 [-0.0153, +0.0268] quantum better 30/40
+rbf                   0.2266  quantum minus this +0.0073 [-0.0145, +0.0324] quantum better 31/40
+logistic              0.2135  quantum minus this +0.0204 [-0.0091, +0.0556] quantum better 31/40
+trees                 0.2334  quantum minus this +0.0005 [-0.0354, +0.0400] quantum better 17/40
+level now             0.1923  quantum minus this +0.0416 [-0.0003, +0.0811] quantum better 26/40
+level + trend         0.2365  quantum minus this -0.0026 [-0.0398, +0.0480] quantum better 13/40
+label: NO CLEAR DIFFERENCE
+quantum bandwidth chosen {0.03: 59, 0.06: 134, 0.1: 117, 0.15: 119, 0.2: 148, 0.3: 202, 0.6: 18, 1.2: 3}
+
+=== 1000 labelled cases (431 positive on average): mean average precision, higher is better
+quantum               0.2555  
+no-entangle           0.2544  quantum minus this +0.0011 [-0.0134, +0.0152] quantum better 23/40
+rbf                   0.2531  quantum minus this +0.0024 [-0.0159, +0.0203] quantum better 21/40
+logistic              0.2250  quantum minus this +0.0305 [+0.0049, +0.0592] quantum better 29/40
+trees                 0.2786  quantum minus this -0.0231 [-0.0505, +0.0071] quantum better 9/40
+level now             0.1923  quantum minus this +0.0632 [+0.0229, +0.0988] quantum better 30/40
+level + trend         0.2365  quantum minus this +0.0190 [-0.0157, +0.0650] quantum better 19/40
+label: NO CLEAR DIFFERENCE
+quantum bandwidth chosen {0.03: 83, 0.06: 158, 0.1: 134, 0.15: 139, 0.2: 152, 0.3: 129, 0.6: 5, 1.2: 0}
+
+by river at 100 cases: quantum, no-entangle, rbf, logistic, trees, level now, level + trend
+05549000    0.190 0.192 0.196 0.189 0.180 0.229 0.242
+11023000    0.114 0.111 0.117 0.101 0.096 0.162 0.221
+06294000    0.476 0.467 0.451 0.423 0.488 0.584 0.363
+06342260    0.107 0.095 0.087 0.084 0.077 0.113 0.133
+12179900    0.204 0.200 0.192 0.197 0.203 0.257 0.269
+01122000    0.264 0.262 0.248 0.242 0.236 0.210 0.285
+01329490    0.265 0.250 0.253 0.274 0.214 0.154 0.327
+06915800    0.332 0.317 0.325 0.291 0.298 0.214 0.480
+06923940    0.334 0.298 0.336 0.349 0.265 0.151 0.366
+14165000    0.318 0.286 0.323 0.337 0.276 0.214 0.394
+0357479650  0.100 0.106 0.106 0.110 0.113 0.131 0.196
+03198000    0.220 0.213 0.183 0.200 0.188 0.155 0.350
+02330450    0.136 0.138 0.124 0.157 0.139 0.133 0.181
+08049700    0.116 0.122 0.122 0.137 0.126 0.146 0.182
+04060500    0.371 0.294 0.310 0.365 0.240 0.258 0.149
+01115630    0.167 0.164 0.161 0.167 0.152 0.125 0.204
+14034608    0.088 0.086 0.073 0.078 0.091 0.094 0.092
+14113200    0.285 0.230 0.238 0.252 0.227 0.215 0.456
+01632000    0.137 0.116 0.117 0.125 0.117 0.101 0.197
+07050700    0.237 0.229 0.225 0.230 0.199 0.110 0.244
+13309220    0.311 0.316 0.290 0.332 0.316 0.374 0.439
+05385000    0.234 0.228 0.238 0.247 0.198 0.110 0.235
+08055500    0.162 0.161 0.168 0.160 0.109 0.223 0.106
+04058200    0.283 0.254 0.222 0.157 0.221 0.240 0.178
+08121000    0.092 0.085 0.083 0.087 0.098 0.046 0.125
+11015000    0.145 0.165 0.153 0.140 0.166 0.154 0.180
+03276500    0.150 0.153 0.153 0.165 0.145 0.111 0.182
+09510200    0.172 0.165 0.158 0.163 0.142 0.162 0.222
+11042000    0.072 0.070 0.067 0.056 0.089 0.106 0.151
+14337500    0.279 0.248 0.257 0.247 0.221 0.244 0.286
+05556500    0.198 0.187 0.179 0.186 0.186 0.105 0.206
+12324200    0.456 0.449 0.462 0.291 0.396 0.550 0.200
+07030392    0.311 0.326 0.326 0.327 0.313 0.226 0.421
+02423414    0.073 0.071 0.078 0.073 0.071 0.068 0.085
+08169792    0.040 0.039 0.036 0.035 0.041 0.059 0.032
+11089500    0.178 0.185 0.174 0.189 0.169 0.241 0.189
+07258500    0.166 0.170 0.168 0.186 0.155 0.135 0.235
+07375800    0.239 0.240 0.228 0.253 0.258 0.188 0.387
+13066000    0.205 0.196 0.204 0.202 0.189 0.275 0.099
+10308789    0.246 0.245 0.235 0.230 0.232 0.321 0.172
+
+all 160 jobs finished; seconds per river {50: 33, 100: 54, 250: 51, 1000: 181}; total 4252 s

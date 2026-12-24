@@ -1,0 +1,20 @@
+rivers kept ['FortDodge', 'CedarRapids', 'ERKM7', 'WTVO1', 'RMDV2', 'Chehalis']
+fits done 433 s
+
+=== 100 labelled cases: mean average precision, and quantum minus control [95%], rivers where quantum is better
+quantum                0.3346     by river 0.535 0.440 0.258 0.226 0.227 0.320
+no-entangle            0.3286  +0.0059 [-0.0499,+0.0980] 4/6   by river 0.507 0.451 0.252 0.239 0.216 0.306
+rbf                    0.3179  +0.0166 [-0.0639,+0.1187] 5/6   by river 0.523 0.442 0.233 0.207 0.211 0.292
+level now              0.2456  +0.0890 [-0.0397,+0.2073] 5/6   by river 0.317 0.324 0.294 0.119 0.144 0.277
+level + trend          0.3919  -0.0573 [-0.1744,+0.0784] 2/6   by river 0.533 0.324 0.460 0.308 0.292 0.435
+quantum, 1,000 shots   0.2344  +0.1002 [+0.0134,+0.2202] 6/6   by river 0.318 0.296 0.205 0.149 0.182 0.256
+quantum settings chosen {'(0.03, 30)': 4, '(0.03, 300)': 8, '(0.06, 3)': 2, '(0.06, 30)': 7, '(0.06, 300)': 6, '(0.1, 3)': 1, '(0.1, 30)': 3, '(0.1, 300)': 5, '(0.15, 0.3)': 2, '(0.15, 3)': 7, '(0.15, 30)': 5, '(0.15, 300)': 6, '(0.2, 0.3)': 2, '(0.2, 3)': 9, '(0.2, 30)': 7, '(0.2, 300)': 6, '(0.3, 0.3)': 16, '(0.3, 3)': 10, '(0.3, 30)': 8, '(0.3, 300)': 2, '(0.6, 0.3)': 1, '(0.6, 3)': 3}
+kernel circuit runs at 1,000 shots: training 4950000 | one river of test years about 593633333 | per forecast 100000
+
+=== 1000 labelled cases: mean average precision, and quantum minus control [95%], rivers where quantum is better
+quantum                0.3730     by river 0.530 0.509 0.334 0.258 0.251 0.355
+no-entangle            0.3774  -0.0044 [-0.0543,+0.0419] 3/6   by river 0.540 0.516 0.326 0.257 0.250 0.375
+rbf                    0.3661  +0.0069 [-0.0554,+0.0815] 4/6   by river 0.518 0.533 0.294 0.253 0.243 0.356
+level now              0.2456  +0.1274 [+0.0084,+0.2275] 6/6   by river 0.317 0.324 0.294 0.119 0.144 0.277
+level + trend          0.3919  -0.0189 [-0.1226,+0.1030] 1/6   by river 0.533 0.324 0.460 0.308 0.292 0.435
+total 450 s
